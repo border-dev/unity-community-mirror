@@ -80,6 +80,11 @@
       "id": "length-bound-link-fixture",
       "pattern": "^src/main/google/google-docs-markdown-link-parentheses\\.test\\.ts$",
       "reason": "Upstream test whose expected character offsets are the length of the word in its sample link text: kept byte-identical (with its real Wikipedia URL), since renaming the word would change the offsets without a reviewed rewrite."
+    },
+    {
+      "id": "git-fork-sync-remote-fixtures",
+      "pattern": "^src/shared/git/remotes/git-fork-sync\\.test\\.ts$",
+      "reason": "A generic git test whose fixtures are third-party remote URLs (forks of the upstream repository in https, scp and SSH-alias forms, GitHub, GHES and Bitbucket) compared with each other: partial mapping would make the forms disagree, so the bytes stay."
     }
   ],
   "tokenExceptions": [
@@ -127,6 +132,11 @@
       "id": "third-party-plugin-tools-repository",
       "pattern": "github\\.com/brennanb2025/orca-plugins(?![A-Za-z0-9_.-])",
       "reason": "A third-party account's real repository that upstream plugin READMEs cite for their build tools (stablyai/orca-plugins catppuccin-theme, material-icons): a sync or rename never renames it; the URL keeps its bytes (DC_03)."
+    },
+    {
+      "id": "lsof-self-process-fixture",
+      "pattern": "\\\\ncorca\\\\n",
+      "reason": "lsof -F fixture: the c field glues the command name to its tag; the self PID line is filtered by PID, so the bytes stay (host-tree-removal-failure test)."
     }
   ],
   "serviceAppIdentities": {
@@ -175,7 +185,9 @@
       "alice/orca": "rename: fictitious test fixture",
       "fork-owner/orca": "rename: fictitious test fixture",
       "Fork-Owner/orca": "rename: fictitious test fixture",
-      "someone-else/orca": "rename: fictitious test fixture"
+      "someone-else/orca": "rename: fictitious test fixture",
+      "example-org/orca": "rename: fictitious test fixture",
+      "Acme/Orca": "rename: fictitious test fixture"
     },
     "packages": {
       "orca": "rename: this product's plugin SDK module",
@@ -343,7 +355,14 @@
       "github.com/alice/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
       "github.com/fork-owner/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
       "github.com/someone-else/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "gitlab.com/someone/weunity": "fixture: sample data in tests, fixtures or docs; never fetched"
+      "gitlab.com/someone/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "example.r2.cloudflarestorage.com/unity-signpath-pe-cache": "fixture: sample data in tests, fixtures or docs; never fetched (fictitious R2 endpoint in the Windows signed-PE cache test)",
+      "github.com/orbty-ai/unity-private": "fixture: sample data in tests, fixtures or docs; never fetched (release publication test of the legacy Windows manifests)",
+      "github.com/example-org/weunity": "fixture: sample data in tests, fixtures or docs; never fetched (mobile mock RPC server)",
+      "github.com/weunity": "fixture: sample data in tests, fixtures or docs; never fetched (browser history reader test)",
+      "www.google.com/search": "external: a third-party search page in a test fixture; only its query word follows the rename",
+      "github.com/$%7brepo%7d/releases/download": "owned: this product's own release assets (Bun AOT runtime download) in this product's release repository; the release pipeline must publish the runtime under the product's name",
+      "t.me/newbot/UnitySetupBot": "fixture: sample data in tests, fixtures or docs; never fetched (fake Telegram pairing; the real deep link comes from the cloud service, which this product keeps off)"
     }
   },
   "contextualOverrides": {

@@ -1,10 +1,10 @@
 {
   "repository": "orbty-ai/unity",
-  "commit": "0dc3e9516d16d1113416d6183fd562c2bc65c9c1",
+  "commit": "78403e16851f3e8fab4107ea28aacc562d0160f7",
   "hostVersion": "1.5.5",
   "files": {
     "scripts/unity/upstream-sync/port/generic-rename.mjs": "f5241d2615d82d0244a1391ad56a3f155164c0bc39b6df08a2bc73318e2ae2bd",
-    "scripts/unity/upstream-sync/port/generic-rename.json": "913ee615336e26dcfab00bdab5c42e3b97edb92f5c7312d659341d91574ac5b0",
+    "scripts/unity/upstream-sync/port/generic-rename.json": "1ec15077ae4a74020a4c00a9b8026c0a2028c22b26c3beb15578ebec728c9687",
     "scripts/unity/upstream-sync/port/generic-rename-lexer.mjs": "754a7c2514c9334a090a5a12c005e912f4ced7727a0a41f98780d6e9a55d0122",
     "scripts/unity/upstream-sync/port/generic-rename-tree.mjs": "7f651e9106349799687354ab9579b44b741d15e103c8300ba88d60d4b016ada4",
     "scripts/unity/upstream-sync/port/generic-rename-path-plan.mjs": "97546fee67ce0461b29b4edac5fb34a52024e904c58ee65a01330eac6bab1661",
@@ -19,7 +19,7 @@
     "scripts/unity/upstream-sync/port/bundled-plugin-hashes.mjs": "0077e33d513984babb2f8d90d6615a2b40e75ebbc656673c44a148dbc392719d",
     "scripts/unity/upstream-sync/port/bundled-skill-hashes.mjs": "5d97000065179a6d5fac7797a1c7bdf46e26f2bec47bfffc67e5484c7444e2a2",
     "scripts/unity/upstream-sync/port/lockfile-content-hashes.mjs": "c7e785c03679a01af8d33452f60a3f5e908b4dfd80624d315e351be9725cd9d1",
-    "scripts/unity/upstream-sync/rules.json": "3d1da13cf3e306446680a4629b38cb1fc8c24c08b8612a761729a5d2c3e21eb2",
+    "scripts/unity/upstream-sync/rules.json": "0ed4e8769631fb2dfa0f2cedee82046cd535edce9b03ad9e45b1954e12709084",
     "src/shared/unity/branding/product-identity.json": "7b5b865e593e9565a189143e273d3205dd6a94b85d0e1270186f830b7a2acc6f",
     "LICENSE": "ff1b611f80580d49f4b97e93a97b24eb050b0671b26b8afe16341fab699112f3",
     "src/shared/text/display-text-safety.ts": "8861f3bb46c11652ef501dfa7ac0ed8b0cb699937016fcc4ce4f75da0d6dae1f",
@@ -98,7 +98,7 @@
     "src/shared/plugins/contributions/plugin-file-type.ts": "0053561236b0ed9c893e5cce89b8506af98c0bc7d7238ec0d41b207a0753dfc4",
     "src/shared/plugins/catalog/plugin-catalog-release.ts": "e41f9657b7a5fee01606059214c46fc3f1d513302afc82be3cd5c2822056e4eb",
     "src/shared/plugins/catalog/plugin-publisher-reservation.ts": "0bbd8fb462372487b4fbe5965cd13222a01ad297837cf2093987e18f8951fa69",
-    "src/shared/plugins/catalog/plugin-marketplace.ts": "4930588bb70f59fcb4cb59ecc12ca6f43cd62c30a5aa203cb357502b21c30b39",
+    "src/shared/plugins/catalog/plugin-marketplace.ts": "7695fec6cc6313c321c1e80b0952094513b76b7783bfb6cba01ac9ff141fc084",
     "src/shared/plugins/catalog/plugin-kill-list.ts": "d0d23241ce3d785bdbe3b36386369bee2063510b21dc38800db2a32f7863ae76",
     "src/shared/plugins/catalog/plugin-catalog.ts": "537fa5d84bcf54ff2e298e6a99e3196f33d88f4beaf26f6993f03d8ed83c489a",
     "src/main/plugins/catalog/plugin-marketplace-provenance.ts": "9726c9316724c99973845abc854a0b68f06aaa03da5db39926818d8d89f252c4",
@@ -124,7 +124,7 @@
     "src/main/filesystem/windows-rename-retry.ts": "6a6b7f72f81d840ff6239394abfed23af9c53b0f84f94add547e6c57fe1977e7",
     "src/shared/app-lifecycle/identity/app-version.ts": "695a5a5f74e5fa09a78495154160c2f93da581b1a5ba98057f969b107e061554",
     "src/shared/unity-profiles/unity-cloud-team-policy.ts": "e18b29e92b5becc7a178daabb41f7ae2ba50240ee179160e8a87c30de32a901a",
-    "src/shared/plugins/catalog/plugin-install-link.ts": "39982f4738f01aaf670bf8d337a9e17261ea400013dae240a6f57dcfce3bbf46",
+    "src/shared/plugins/catalog/plugin-install-link.ts": "5eb47b1b56a9998cd06f45190860dc8b1297cc57744001b0307d13570439474b",
     "src/main/plugins/installation/plugin-atomic-file-write.ts": "e5edf91696d2aa21a99e836b7951de93fd868b55124c74c67f70f3c850c52e90",
     "src/main/plugins/catalog/plugin-marketplace-store.ts": "a317d8218033f0442270f5bf40d4fbaa3343f19259231b7b851b82612e6ac4ef",
     "src/main/plugins/catalog/plugin-marketplace-team-policy.ts": "410e8479004af0d3ac8d41d93947a0d2431743b41bf5bc69366a73e3f7a2578f",
@@ -143,6 +143,6 @@
     "src/shared/copy-path.ts": "fc1c8497a2a553bde7f8ed60f868f371d9b94abc711d55d7711dd6692d614daf",
     "src/main/plugins/installation/plugin-install-staging.ts": "5b24e0a64bd5254e238a49206154d43e3072a35f260647761869dd3dd12fa07e"
   },
-  "bundleHash": "539e2c568c157df5b85f62a4a41e3a5620b964f7ad4a96119fda873f6fa369c9",
+  "bundleHash": "acf569773a829187d6782ed948bd63110dc322bd7164f3eb2b6c08c42e107a7f",
   "upstreamHash": "a03ea399f2de35764d79c9e6a6ca26076001856944dcc10cf78726da5ff2b6b2"
 }
