@@ -1374,7 +1374,8 @@
           "rejectedValue": "The {{productName}} app is not on any of your repositories yet.",
           "role": "E-connector",
           "callee": "t",
-          "removedUnityFallback": ""
+          "removedUnityFallback": "",
+          "absentAtRevisions": ["793dd75aa78902f328be633ec0dff17550b74cb3"]
         },
         {
           "key": "bots.github.connect.requested",
@@ -1382,7 +1383,37 @@
           "rejectedValue": "An owner of the organization has been asked to approve the {{productName}} app.",
           "role": "E-connector",
           "callee": "t",
-          "removedUnityFallback": ""
+          "removedUnityFallback": "",
+          "absentAtRevisions": ["793dd75aa78902f328be633ec0dff17550b74cb3"]
+        }
+      ]
+    },
+    {
+      "path": "src/renderer/src/components/bots/github/bot-github-copy.ts",
+      "sha256": "104e1535f6581c168bab6724f77582b0e48322bfd6b6f462c68380caea143e64",
+      "replacements": [],
+      "sourceIdentities": [
+        {
+          "key": "bots.github.connect.notInstalled",
+          "value": "The Orca app is not on any of your repositories yet.",
+          "rejectedValue": "The {{productName}} app is not on any of your repositories yet.",
+          "role": "E-connector",
+          "callee": "translate",
+          "absentAtRevisions": [
+            "9cc3ce4f5b974578bc39a907e20bb0e3631e7b3a",
+            "0ac67a2e8af58483e6d47ebd1b40605b1abf0668"
+          ]
+        },
+        {
+          "key": "bots.github.connect.requested",
+          "value": "An owner of the organization has been asked to approve the Orca app.",
+          "rejectedValue": "An owner of the organization has been asked to approve the {{productName}} app.",
+          "role": "E-connector",
+          "callee": "translate",
+          "absentAtRevisions": [
+            "9cc3ce4f5b974578bc39a907e20bb0e3631e7b3a",
+            "0ac67a2e8af58483e6d47ebd1b40605b1abf0668"
+          ]
         }
       ]
     },
