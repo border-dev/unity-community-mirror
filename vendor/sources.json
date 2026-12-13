@@ -1,6 +1,6 @@
 {
   "repository": "orbty-ai/unity",
-  "commit": "e75b1665be8380950391a8070f2b36c17fe8a573",
+  "commit": "78403e16851f3e8fab4107ea28aacc562d0160f7",
   "hostVersion": "1.5.5",
   "files": {
     "scripts/unity/upstream-sync/port/generic-rename.mjs": "f5241d2615d82d0244a1391ad56a3f155164c0bc39b6df08a2bc73318e2ae2bd",
@@ -143,6 +143,6 @@
     "src/shared/copy-path.ts": "fc1c8497a2a553bde7f8ed60f868f371d9b94abc711d55d7711dd6692d614daf",
     "src/main/plugins/installation/plugin-install-staging.ts": "5b24e0a64bd5254e238a49206154d43e3072a35f260647761869dd3dd12fa07e"
   },
-  "bundleHash": "66e3d80d45a5eaf3cb6187fb3d71195bdbe06872d497a746eb7781560fc52613",
+  "bundleHash": "acf569773a829187d6782ed948bd63110dc322bd7164f3eb2b6c08c42e107a7f",
   "upstreamHash": "a03ea399f2de35764d79c9e6a6ca26076001856944dcc10cf78726da5ff2b6b2"
 }
