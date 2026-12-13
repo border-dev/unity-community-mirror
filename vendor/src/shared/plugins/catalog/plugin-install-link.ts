@@ -12,7 +12,7 @@ const PLUGIN_INSTALL_LINK_PREFIX = 'weunity://plugins'
 
 export const COMMUNITY_MARKETPLACE_GIT_SOURCE: PluginMarketplaceGitSource = {
   kind: 'git',
-  url: 'https://github.com/orbty-ai/unity-community-plugins.git',
+  url: 'https://github.com/border-dev/unity-community-plugins.git',
   ref: 'main'
 }
 
