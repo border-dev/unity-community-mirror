@@ -15,7 +15,7 @@ permissions:
   actions: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2404
     timeout-minutes: 20
     outputs:
       idle: ${{ steps.busy.outputs.idle }}
@@ -76,7 +76,7 @@ jobs:
   publish:
     needs: validate
     if: needs.validate.outputs.changed == 'true' && needs.validate.outputs.idle == 'true' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.dry_run == false)
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2404
     timeout-minutes: 20
     permissions:
       contents: write
