@@ -110,6 +110,8 @@ export function mirrorNames(document) {
       bindings.upstreamRepository === undefined ? null : binding(bindings, "upstreamRepository", REPOSITORY),
     appRepository: binding(bindings, "appRepository", REPOSITORY),
     bindings: Object.freeze({ ...bindings }),
+    // Community catalog header; derived, so a snapshot written under an earlier identity is relabelled.
+    catalogHeader: Object.freeze({ name: `${destination.visibleName} Community Plugins`, owner }),
     pluginIdPrefix: `${owner}.${d}-`,
     manifest: `${d}-plugin.json`,
     originManifest: `${o}-plugin.json`,

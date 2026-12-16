@@ -10,7 +10,7 @@ test('per-repository time and aggregate tree byte budgets stop admission',async(
  await Promise.all([{repoMilliseconds:0},{repoBytes:0}].map(async override=>{const f=await fixture();try{f.add('1.0.0');const s=await intake({...f,limits:{...LIMITS,...override}});assert.equal(s.active.length,0);assert.match(JSON.stringify(s.status),/Repository (time|byte) budget/);}finally{await f.cleanup();}}));
 });
 test('official look-alike publisher held before mirroring',async()=>{
- const f=await fixture('orbty-a1');try{f.add('1.0.0');const s=await intake(f);assert.equal(s.active.length,0);assert.match(s.status[f.repo.full_name].releases[0].reason,/resembles reserved/);}finally{await f.cleanup();}
+ const f=await fixture('border-dev1');try{f.add('1.0.0');const s=await intake(f);assert.equal(s.active.length,0);assert.match(s.status[f.repo.full_name].releases[0].reason,/resembles reserved/);}finally{await f.cleanup();}
 });
 test('a different repository cannot claim another community identity',async()=>{
  const f=await fixture();try{f.add('1.0.0');const s=await intake(f);f.repo.id=7777;f.repo.name='other';f.repo.full_name='fixture-author/other';f.releases.length=0;f.add('1.1.0',{omitDeprecated:true});const next=await intake(f);assert.equal(next.active.length,0);assert.match(next.status[f.repo.full_name].releases[0].reason,/Identity already bound/);assert.deepEqual(next.locks,s.locks);}finally{await f.cleanup();}

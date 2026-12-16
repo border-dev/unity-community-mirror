@@ -98,7 +98,8 @@ export async function materialize(api,repo,commit,dir){
 }
 export async function intake({root=process.cwd(),api,limits=LIMITS,incremental=false,control={}}={}){
  const quota=budget(limits);api??=apiClient(process.env.GH_TOKEN,quota,control.etags??=( {} ),control.metrics={});
- const state=await json(path.join(root,'snapshot.json'),{catalog:{catalogVersion:2,name:product+' Community Plugins',owner:naming.owner,plugins:[]},identities:{},locks:{},status:{},directory:{directoryVersion:1,plugins:[]}});
+ const state=await json(path.join(root,'snapshot.json'),{catalog:{catalogVersion:2,...naming.catalogHeader,plugins:[]},identities:{},locks:{},status:{},directory:{directoryVersion:1,plugins:[]}});
+ Object.assign(state.catalog,naming.catalogHeader); // header follows the current identity; plugins, locks and decisions are kept
  const confirmations=await json(path.join(root,'identity-confirmations.json'),{});
  const found=incremental?await incrementalCandidates(api,state,control,discover):state.discoveryPending?.length?state.discoveryPending:await discover(api,{pendingRanges:state.discoveryRanges||[]});
  if(!incremental&&found.pendingRanges)state.discoveryRanges=found.pendingRanges;

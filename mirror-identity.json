@@ -17,18 +17,18 @@
   "destinationIdentity": {
     "id": "CURRENT",
     "role": "DESTINATION",
-    "visibleName": "Unity",
-    "identifierRoot": "unity",
-    "internalName": "weunity",
+    "visibleName": "Border",
+    "identifierRoot": "border",
+    "internalName": "border",
     "productIdentity": {
-      "name": "Unity",
-      "stateDirectory": ".weunity"
+      "name": "Border",
+      "stateDirectory": ".border"
     }
   },
   "bindings": {
-    "owner": "orbty-ai",
-    "repository": "orbty-ai/unity-community-mirror",
-    "catalogRepository": "orbty-ai/unity-community-plugins",
-    "appRepository": "orbty-ai/unity"
+    "owner": "border-dev",
+    "repository": "border-dev/border-community-mirror",
+    "catalogRepository": "border-dev/border-community-plugins",
+    "appRepository": "border-dev/border"
   }
 }

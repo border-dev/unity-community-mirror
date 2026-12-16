@@ -40,26 +40,29 @@ test('SCOPE: no script that imports the identity redeclares its binding',()=>{
 
 test('PRESET: the current identities give exactly the names the scripts used as literals',()=>{
  const n=loadMirrorNames();
- assert.equal(MIRROR,'https://github.com/orbty-ai/unity-community-mirror.git');
- assert.equal(CATALOG,'https://github.com/orbty-ai/unity-community-plugins.git');
- assert.equal(TOPIC,'weunity-plugin');
- assert.equal(n.manifest,'unity-plugin.json');
- assert.equal(n.catalog,'unity-catalog.json');
- assert.equal(n.marketplace,'unity-marketplace.json');
- assert.equal(n.destination.internalName,'weunity');
+ assert.equal(MIRROR,'https://github.com/border-dev/border-community-mirror.git');
+ assert.equal(CATALOG,'https://github.com/border-dev/border-community-plugins.git');
+ assert.equal(TOPIC,'border-plugin');
+ assert.equal(n.manifest,'border-plugin.json');
+ assert.equal(n.catalog,'border-catalog.json');
+ assert.equal(n.marketplace,'border-marketplace.json');
+ assert.equal(n.destination.internalName,'border');
  assert.equal(n.origin.internalName,'orca');
- assert.equal(n.destination.visibleName+' Community Plugins','Unity Community Plugins');
- assert.equal(n.owner,'orbty-ai');
- assert.equal(n.temp('intake'),'unity-intake-');
- assert.equal(n.temp('proof'),'unity-proof-');
- assert.equal(n.appSyncDirectory,'scripts/unity/upstream-sync/');
- assert.equal(n.appProductIdentity,'src/shared/unity/branding/product-identity.json');
- assert.equal(n.appRepository,'orbty-ai/unity');
- assert.equal(n.sourceCondition,'unity-source');
- for(const login of ['orbty-ai','OrbtyAI','orbtyal','orbty_ai'])assert.equal(resemblesOfficial(login),true,login);
+ assert.equal(n.destination.visibleName+' Community Plugins','Border Community Plugins');
+ assert.equal(n.owner,'border-dev');
+ assert.equal(n.temp('intake'),'border-intake-');
+ assert.equal(n.temp('proof'),'border-proof-');
+ assert.equal(n.appSyncDirectory,'scripts/border/upstream-sync/');
+ assert.equal(n.appProductIdentity,'src/shared/border/branding/product-identity.json');
+ assert.equal(n.appRepository,'border-dev/border');
+ assert.equal(n.sourceCondition,'border-source');
+ for(const login of ['border-dev','BorderDev','borderdeu','border_dev'])assert.equal(resemblesOfficial(login),true,login);
  for(const login of ['someone','orbit-ai-labs'])assert.equal(resemblesOfficial(login),false,login);
- const files=generate({catalog:{catalogVersion:2,name:'Unity Community Plugins',owner:'orbty-ai',plugins:[]},active:[],identities:{},locks:{},status:{},directory:{directoryVersion:1,plugins:[]}},{version:1,generatedAt:'2026-01-01T00:00:00.000Z',plugins:[]});
- assert.deepEqual(Object.keys(files),['unity-catalog.json','unity-marketplace.json','identities.json','releases.lock.json','status.json','directory.json']);
+ const files=generate({catalog:{catalogVersion:2,name:'Border Community Plugins',owner:'border-dev',plugins:[]},active:[],identities:{},locks:{},status:{},directory:{directoryVersion:1,plugins:[]}},{version:1,generatedAt:'2026-01-01T00:00:00.000Z',plugins:[]});
+ assert.deepEqual(n.catalogHeader,{name:'Border Community Plugins',owner:'border-dev'});
+ const legacy=generate({catalog:{catalogVersion:2,name:'Earlier Community Plugins',owner:'earlier-owner',plugins:[]},active:[],identities:{},locks:{},status:{},directory:{directoryVersion:1,plugins:[]}},{version:1,generatedAt:'2026-01-01T00:00:00.000Z',plugins:[]});
+ assert.deepEqual([legacy['border-catalog.json'].name,legacy['border-catalog.json'].owner,legacy['border-marketplace.json'].name,legacy['border-marketplace.json'].owner],['Border Community Plugins','border-dev','Border Community Plugins','border-dev']);
+ assert.deepEqual(Object.keys(files),['border-catalog.json','border-marketplace.json','identities.json','releases.lock.json','status.json','directory.json']);
 });
 
 test('PRESET: the destination agrees with the vendored product identity',()=>{
@@ -70,7 +73,7 @@ test('PRESET: the destination agrees with the vendored product identity',()=>{
 
 test('PRESET: the upstream verifier source equals the earlier literal replacement, byte for byte',()=>{
  const source=fs.readFileSync(path.join(root,'vendor/src/main/plugins/artifacts/plugin-content-hash.ts'),'utf8');
- const earlier=source.replaceAll('unity-plugin-tree-v1','orca-plugin-tree-v1').replaceAll("'.weunity'","'.orca'");
+ const earlier=source.replaceAll('border-plugin-tree-v1','orca-plugin-tree-v1').replaceAll("'.border'","'.orca'");
  assert.notEqual(earlier,source);
  assert.equal(upstreamHashSource(source,names),earlier);
 });

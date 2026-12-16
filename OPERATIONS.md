@@ -1,6 +1,6 @@
 # Community intake operations
 
-**STATUS: DISABLED by owner decision.** Do not enable schedules until explicitly approved. Compute is expected to cost USD 0 while both repositories remain public and use standard GitHub-hosted runners; this is not an approval for larger runners, private-repository usage, or increased retention.
+**STATUS: DISABLED by owner decision.** Do not enable schedules until explicitly approved. Compute is expected to cost USD 0 while both repositories remain public and use the `blacksmith-2vcpu-ubuntu-2404` runner; this is not an approval for larger runners, private-repository usage, or increased retention.
 
 | ID | CATEGORY | POLICY |
 |---|---|---|
@@ -22,23 +22,23 @@ The catalog reads the mirror snapshot and applies local revocations even if that
 Confirm that the published app version (planned 1.5.3) contains PR 56's community revocation consumer; a merged PR alone is insufficient. Confirm green app contract checks, reviewed vendor pins, branch protection, private vulnerability reporting, and capacity/retention ownership. Enabling a workflow also enables its cron immediately: supervise the validation window.
 
 ```sh
-gh workflow enable mirror.yml -R orbty-ai/unity-community-mirror
-gh workflow run mirror.yml -R orbty-ai/unity-community-mirror --ref main -f dry_run=true -f validation_id=activation-check
+gh workflow enable mirror.yml -R border-dev/border-community-mirror
+gh workflow run mirror.yml -R border-dev/border-community-mirror --ref main -f dry_run=true -f validation_id=activation-check
 # Verify the exact run; then publish and inspect snapshot:
-gh workflow run mirror.yml -R orbty-ai/unity-community-mirror --ref main -f dry_run=false -f validation_id=activation-publish
-gh workflow enable catalog.yml -R orbty-ai/unity-community-plugins
-gh workflow run catalog.yml -R orbty-ai/unity-community-plugins --ref main -f dry_run=true -f validation_id=activation-check
+gh workflow run mirror.yml -R border-dev/border-community-mirror --ref main -f dry_run=false -f validation_id=activation-publish
+gh workflow enable catalog.yml -R border-dev/border-community-plugins
+gh workflow run catalog.yml -R border-dev/border-community-plugins --ref main -f dry_run=true -f validation_id=activation-check
 # Require successful generation AND installation proof before publishing:
-gh workflow run catalog.yml -R orbty-ai/unity-community-plugins --ref main -f dry_run=false -f validation_id=activation-publish
+gh workflow run catalog.yml -R border-dev/border-community-plugins --ref main -f dry_run=false -f validation_id=activation-publish
 ```
 
 Disable on failure or owner request; disabling does not cancel an already-running job:
 
 ```sh
-gh workflow disable mirror.yml -R orbty-ai/unity-community-mirror
-gh workflow disable catalog.yml -R orbty-ai/unity-community-plugins
-gh api repos/orbty-ai/unity-community-mirror/actions/workflows/mirror.yml --jq .state
-gh api repos/orbty-ai/unity-community-plugins/actions/workflows/catalog.yml --jq .state
+gh workflow disable mirror.yml -R border-dev/border-community-mirror
+gh workflow disable catalog.yml -R border-dev/border-community-plugins
+gh api repos/border-dev/border-community-mirror/actions/workflows/mirror.yml --jq .state
+gh api repos/border-dev/border-community-plugins/actions/workflows/catalog.yml --jq .state
 ```
 
 ## Five-line monthly review
@@ -89,13 +89,13 @@ Revocation publication depends only on catalog generation, never on planning, in
 | INC_06 | COMMITS | Catalog commits use “community catalog from <snapshot SHA256>”, identifying the exact snapshot JSON used, not an upstream repository commit. Checkpoints do not create commits. |
 | INC_07 | PERMISSIONS | Busy checks need actions:read; validators retain contents:read. Only independent publication and proof-persistence jobs have contents:write. No plugin process runs in either. |
 
-The API summary counts successful REST response bodies, not total wire traffic, Git packs, cache/artifact transfers, or protocol headers. Installation proofs separately report packed Git bytes, tree bytes and elapsed milliseconds. Budget alerts: >300 intake calls/run, >800/hour including overhead, pending daily reconciliation at the next UTC day, or search saturation. Public repositories on standard GitHub-hosted runners still have free compute; larger runners and private usage change the billing model. See https://docs.github.com/en/billing/concepts/product-billing/github-actions.
+The API summary counts successful REST response bodies, not total wire traffic, Git packs, cache/artifact transfers, or protocol headers. Installation proofs separately report packed Git bytes, tree bytes and elapsed milliseconds. Budget alerts: >300 intake calls/run, >800/hour including overhead, pending daily reconciliation at the next UTC day, or search saturation. Public repositories on the `blacksmith-2vcpu-ubuntu-2404` runner still have free compute; larger runners and private usage change the billing model. See https://docs.github.com/en/billing/concepts/product-billing/github-actions.
 
 ## Known failure mode: dispatched runs that never plan (observed 2026-12-05/06)
 
 **Symptom.** A `workflow_dispatch` run is created and stays `queued` forever. It has **zero jobs**, and its run name is never resolved (it shows the workflow name, not `Intake <validation_id>` / `Catalog <validation_id>`). `gh run cancel` answers "Cannot cancel a workflow run that is completed". `POST /actions/runs/{id}/force-cancel` answers 409 "Cannot cancel a workflow run that has not been queued yet". The run never starts, writes nothing and holds no artifacts.
 
-**Observed runs (still queued at 2026-12-06T02:57Z).**
+**Observed runs (still queued at 2026-12-06T02:57Z).** Historical record: repository names are the pre-rename names under which the runs were created, kept verbatim as evidence; the current repositories are `border-dev/border-community-plugins` and `border-dev/border-community-mirror`.
 
 | ID | REPOSITORY | RUN | REF | CREATED (UTC) |
 |---|---|---|---|---|
@@ -118,11 +118,11 @@ Counts: 2 in `unity-community-plugins`, 6 in `unity-community-mirror`. F02 was d
 
 **Detection.** A run of these workflows with no job **10 minutes** after creation is frozen (`gh api repos/<owner>/<repo>/actions/runs/<id>/jobs --jq .total_count` returns 0, `status` is `queued`). Generation and validation jobs have 5–20 minute timeouts, so a healthy run has jobs within a minute. Do not treat a frozen dispatch as a pass or as a failure of the code under test: dispatch a new run and record both ids.
 
-**When the robots are turned on.** Enabling a workflow is not enough. For **each** workflow (`mirror.yml` here, `catalog.yml` in unity-community-plugins), confirm that the **first scheduled run actually starts (has jobs) and completes**. Until it does, the robots are **not** on: a schedule that only creates frozen runs silently stops intake, the catalog and revocation publishing. If the first scheduled run freezes, disable the workflow, record the run id here, and escalate to the owner.
+**When the robots are turned on.** Enabling a workflow is not enough. For **each** workflow (`mirror.yml` here, `catalog.yml` in border-community-plugins), confirm that the **first scheduled run actually starts (has jobs) and completes**. Until it does, the robots are **not** on: a schedule that only creates frozen runs silently stops intake, the catalog and revocation publishing. If the first scheduled run freezes, disable the workflow, record the run id here, and escalate to the owner.
 
 ## Identities (agnostic scripts)
 
-No script names a product or an organisation. `mirror-identity.json` holds the identities in the rename core's inputs contract (`schemaVersion` 3, `executionMode` `SYNC`) and the bindings (owner, this repository, the catalog repository, the app repository); `scripts/identity.mjs` (the same file as in orbty-ai/unity-plugins) derives the topic, manifest and catalog file names, engine keys, messages, temporary names and the vendor layout from it. With the current identities every derived value equals the earlier literal (`scripts/identity.test.mjs`); the rename core's fictitious sets give coherent names without any current one. The verifier fingerprint covers `scripts/identity.mjs` and `mirror-identity.json`, so changing the identity forces a full installation review, like a vendor change.
+No script names a product or an organisation. `mirror-identity.json` holds the identities in the rename core's inputs contract (`schemaVersion` 3, `executionMode` `SYNC`) and the bindings (owner, this repository, the catalog repository, the app repository); `scripts/identity.mjs` (the same file as in border-dev/border-plugins) derives the topic, manifest and catalog file names, engine keys, messages, temporary names and the vendor layout from it. With the current identities every derived value equals the earlier literal (`scripts/identity.test.mjs`); the rename core's fictitious sets give coherent names without any current one. The verifier fingerprint covers `scripts/identity.mjs` and `mirror-identity.json`, so changing the identity forces a full installation review, like a vendor change.
 
 ## Identity projection
 

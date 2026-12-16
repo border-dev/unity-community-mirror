@@ -9,7 +9,7 @@ import c from '../vendor/contracts.cjs';
 import {plan,merge,key,fingerprint} from './verification.mjs';
 import {verifyShard} from './verify-catalog.mjs';
 import {generate} from './catalog.mjs';
-function fixture(n){const plugins=[],locks={};for(let i=0;i<n;i++){const id='author.plugin'+i,r={version:'1.0.0',commit:'a'.repeat(40),contentHash:'b'.repeat(64)};plugins.push({id,source:{kind:'git',url:'https://github.com/orbty-ai/unity-community-mirror.git',ref:'author/repo'+i+'/1.0.0'},releases:[r]});locks[i]={pluginId:id,...r};}return {catalog:{plugins},locks};}
+function fixture(n){const plugins=[],locks={};for(let i=0;i<n;i++){const id='author.plugin'+i,r={version:'1.0.0',commit:'a'.repeat(40),contentHash:'b'.repeat(64)};plugins.push({id,source:{kind:'git',url:'https://github.com/border-dev/border-community-mirror.git',ref:'author/repo'+i+'/1.0.0'},releases:[r]});locks[i]={pluginId:id,...r};}return {catalog:{plugins},locks};}
 const proof=(e,fp)=>({key:key(e,fp),fingerprint:fp,commit:e.release.commit,contentHash:e.release.contentHash,installed:true});
 function complete(f,fp='fp'){let state=null;for(;;){const p=plan(f.catalog,f.locks,state,fp,{event:'workflow_dispatch'});state=merge(f.catalog,f.locks,state,p,p.shards.flatMap(s=>s.entries.map(e=>proof(e,fp))));if(!state.fullPending)return state;}}
 test('unchanged 0/100/1000 catalogs verify zero; measured planner only',()=>{for(const n of [0,100,1000]){const f=fixture(n),state=complete(f),start=performance.now(),p=plan(f.catalog,f.locks,state,'fp');assert.equal(p.selected,0);console.log(JSON.stringify({scenario:n,plannerMs:performance.now()-start,recordBytes:Buffer.byteLength(JSON.stringify(state)),installs:p.selected}));}});
@@ -20,16 +20,16 @@ test('real shallow tag fetch and installer, moved tag/failure, independent revoc
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'verification-integration-'));const git=(...a)=>execFileSync('git',['-C',root,...a],{encoding:'utf8'}).trim();
  try{
   git('init');git('config','user.name','Fixture');git('config','user.email','fixture@example.invalid');
-  const manifest={manifestVersion:2,id:'fixture',publisher:'author',name:'Fixture',description:'Synthetic',version:'1.0.0',execution:'data',license:'MIT',repository:'https://github.com/author/repo',engines:{weunity:'>=1.4.246'},contributes:{syntaxes:[{id:'fixture',title:'Fixture',scopeName:'source.fixture',path:'syntax.json',extensions:['.fixture']}]},capabilities:[]};
-  await fs.writeFile(path.join(root,'unity-plugin.json'),JSON.stringify(manifest));await fs.writeFile(path.join(root,'syntax.json'),JSON.stringify({scopeName:'source.fixture',patterns:[]}));
+  const manifest={manifestVersion:2,id:'fixture',publisher:'author',name:'Fixture',description:'Synthetic',version:'1.0.0',execution:'data',license:'MIT',repository:'https://github.com/author/repo',engines:{border:'>=1.4.246'},contributes:{syntaxes:[{id:'fixture',title:'Fixture',scopeName:'source.fixture',path:'syntax.json',extensions:['.fixture']}]},capabilities:[]};
+  await fs.writeFile(path.join(root,'border-plugin.json'),JSON.stringify(manifest));await fs.writeFile(path.join(root,'syntax.json'),JSON.stringify({scopeName:'source.fixture',patterns:[]}));
   const h=await c.hash.hashPluginTree(root);assert.equal(h.ok,true);git('add','.');git('commit','-m','fixture');const commit=git('rev-parse','HEAD');git('tag','author/repo/1.0.0');
   const f=fixture(1),plugin=f.catalog.plugins[0];plugin.id='author.fixture';plugin.source.ref='author/repo/1.0.0';plugin.releases=[{...c.release.pluginCatalogReleaseEntry(c.manifest.pluginManifestSchema.parse(manifest),{commit,contentHash:h.hash}),license:'MIT',repository:manifest.repository}];f.locks[0]={pluginId:plugin.id,...plugin.releases[0]};
   const p=plan(f.catalog,f.locks,null,'fp',{event:'workflow_dispatch'}),result=await verifyShard(p,0,{remote:'file://'+root});assert.equal(result.failures.length,0,JSON.stringify(result));assert.equal(result.proofs.length,1);assert.ok(result.packBytes>0);console.log(JSON.stringify({integrationBytes:result.packBytes,treeBytes:result.treeBytes,installerMs:result.milliseconds}));
   const state=merge(f.catalog,f.locks,null,p,result.proofs);assert.equal(plan(f.catalog,f.locks,state,'fp').selected,0);
   const failed=await verifyShard(p,0,{remote:'file://'+root,install:async()=>({ok:false,error:'Forced installer failure'})});assert.equal(failed.proofs.length,0);assert.equal(failed.failures.length,1);
-  const snapshot={catalog:{catalogVersion:2,name:'Community',owner:'orbty-ai',plugins:[plugin]},active:[plugin.id],status:{},locks:f.locks,identities:{},directory:{plugins:[]}};
+  const snapshot={catalog:{catalogVersion:2,name:'Community',owner:'border-dev',plugins:[plugin]},active:[plugin.id],status:{},locks:f.locks,identities:{},directory:{plugins:[]}};
   // Catalog generation never consumes verifier state or outcome.
-  const kills={version:1,generatedAt:new Date().toISOString(),plugins:[{pluginKey:plugin.id,reason:'Fixture revocation'}]};assert.equal(generate(snapshot,kills)['unity-catalog.json'].plugins.length,0);
+  const kills={version:1,generatedAt:new Date().toISOString(),plugins:[{pluginKey:plugin.id,reason:'Fixture revocation'}]};assert.equal(generate(snapshot,kills)['border-catalog.json'].plugins.length,0);
   git('commit','--allow-empty','-m','moved');git('tag','-f','author/repo/1.0.0');const moved=await verifyShard(p,0,{remote:'file://'+root});assert.match(moved.failures[0].error,/Moved/);
  }finally{await fs.rm(root,{recursive:true,force:true});}
 });
