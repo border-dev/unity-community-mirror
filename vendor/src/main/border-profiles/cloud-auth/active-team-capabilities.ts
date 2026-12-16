@@ -1,16 +1,16 @@
-import type { UnityCloudCapabilities } from '../../../shared/unity-profiles/unity-cloud-capabilities'
+import type { BorderCloudCapabilities } from '../../../shared/border-profiles/border-cloud-capabilities'
 import {
   getGoverningTeamCapabilities,
-  type UnityCloudTeamFeatureFlag
-} from '../../../shared/unity-profiles/unity-cloud-team-policy'
-import type { UnityProfileSummary } from '../../../shared/unity-profiles/unity-profiles'
-import type { UnityCloudSession } from '../cloud-session/profile-cloud-session-store'
+  type BorderCloudTeamFeatureFlag
+} from '../../../shared/border-profiles/border-cloud-team-policy'
+import type { BorderProfileSummary } from '../../../shared/border-profiles/border-profiles'
+import type { BorderCloudSession } from '../cloud-session/profile-cloud-session-store'
 import { sessionBelongsToProfile } from '../cloud-session/profile-cloud-session-identity'
 
 type ActiveTeamProfile = {
   root: string
-  profile: UnityProfileSummary
-  session: Pick<UnityCloudSession, 'identity' | 'capabilities' | 'organizations'> | undefined
+  profile: BorderProfileSummary
+  session: Pick<BorderCloudSession, 'identity' | 'capabilities' | 'organizations'> | undefined
   sessionRevision: number
 }
 
@@ -24,7 +24,7 @@ function getActiveCloudSession(): ActiveTeamProfile['session'] {
   return cloud && session && sessionBelongsToProfile(session, cloud) ? session : undefined
 }
 
-export function getActiveTeamCapabilities(): UnityCloudCapabilities | undefined {
+export function getActiveTeamCapabilities(): BorderCloudCapabilities | undefined {
   return getGoverningTeamCapabilities(getActiveCloudSession()?.capabilities)
 }
 
@@ -56,8 +56,8 @@ export function getActiveTeamProfileScope():
 
 export function initializeActiveTeamProfile(
   root: string,
-  profile: UnityProfileSummary
-): (session: UnityCloudSession | undefined) => void {
+  profile: BorderProfileSummary
+): (session: BorderCloudSession | undefined) => void {
   const candidate: ActiveTeamProfile = { root, profile, session: undefined, sessionRevision: 0 }
   active = candidate
   return (session) => {
@@ -67,7 +67,7 @@ export function initializeActiveTeamProfile(
   }
 }
 
-export function observeActiveTeamProfile(root: string, profile: UnityProfileSummary): void {
+export function observeActiveTeamProfile(root: string, profile: BorderProfileSummary): void {
   if (active?.root !== root) {
     return
   }
@@ -82,7 +82,7 @@ export function observeActiveTeamProfile(root: string, profile: UnityProfileSumm
 export function observeActiveTeamSession(
   root: string,
   profileId: string,
-  session: UnityCloudSession | undefined
+  session: BorderCloudSession | undefined
 ): void {
   if (active?.root !== root || active.profile.id !== profileId) {
     return
@@ -118,12 +118,12 @@ export function onTeamCapabilitiesInvalidated(listener: () => void): () => void 
   }
 }
 
-export function isTeamFeatureBlocked(flag: UnityCloudTeamFeatureFlag): boolean {
+export function isTeamFeatureBlocked(flag: BorderCloudTeamFeatureFlag): boolean {
   return getActiveTeamCapabilities()?.flags[flag] === false
 }
 
 export function onTeamFeatureBlockChanged(
-  flag: UnityCloudTeamFeatureFlag,
+  flag: BorderCloudTeamFeatureFlag,
   listener: (blocked: boolean) => void
 ): () => void {
   let blocked = isTeamFeatureBlocked(flag)

@@ -8,7 +8,7 @@ import {
   resolvePluginPanelPathIcon
 } from '../contributions/plugin-panel-path-icon'
 import { stripUnsafeDisplayCharacters } from '../../text/display-text-safety'
-import { unityEngineRangeSchema, satisfiesUnityEngineRange } from './plugin-manifest-engine-range'
+import { borderEngineRangeSchema, satisfiesBorderEngineRange } from './plugin-manifest-engine-range'
 import { isPluginJsonObject } from './plugin-json-object'
 import { PLUGIN_PANEL_PATH_ICON_SINCE } from './plugin-schema-field-docs'
 
@@ -87,7 +87,7 @@ function legacyPanelIconWarnings(raw: unknown): string[] {
   })
 }
 
-/** Drops format 2 panel icons Unity cannot draw, so the panel shows `puzzle` instead of the
+/** Drops format 2 panel icons Border cannot draw, so the panel shows `puzzle` instead of the
  *  whole plugin failing to load, and warns about format 1 icons it drops on its own. */
 export function withDrawablePluginPanelIcons(raw: unknown): { raw: unknown; warnings: string[] } {
   if (!isPluginJsonObject(raw) || raw.manifestVersion !== 2) {
@@ -121,17 +121,17 @@ export function withDrawablePluginPanelIcons(raw: unknown): { raw: unknown; warn
     : { raw, warnings }
 }
 
-/** Why from the raw manifest: a dropped icon never reaches the engine-floor walk, yet Unity
+/** Why from the raw manifest: a dropped icon never reaches the engine-floor walk, yet Border
  *  before the path icon release refuses any object or `.svg` icon, failing the whole plugin. */
 export function pluginPanelIconEngineFloorError(raw: unknown): string | null {
   if (!isPluginJsonObject(raw) || raw.manifestVersion !== 2 || !isPluginJsonObject(raw.engines)) {
     return null
   }
-  const declared = raw.engines.weunity
-  if (typeof declared !== 'string' || !unityEngineRangeSchema.safeParse(declared).success) {
+  const declared = raw.engines.border
+  if (typeof declared !== 'string' || !borderEngineRangeSchema.safeParse(declared).success) {
     return null
   }
-  if (satisfiesUnityEngineRange(declared.slice(2), `>=${PLUGIN_PANEL_PATH_ICON_SINCE}`)) {
+  if (satisfiesBorderEngineRange(declared.slice(2), `>=${PLUGIN_PANEL_PATH_ICON_SINCE}`)) {
     return null
   }
   const index = rawPanels(raw).findIndex(
@@ -139,5 +139,5 @@ export function pluginPanelIconEngineFloorError(raw: unknown): string | null {
   )
   return index === -1
     ? null
-    : `engines.weunity: must be at least >=${PLUGIN_PANEL_PATH_ICON_SINCE}, because contributes.panels[${index}].icon needs Unity ${PLUGIN_PANEL_PATH_ICON_SINCE}`
+    : `engines.border: must be at least >=${PLUGIN_PANEL_PATH_ICON_SINCE}, because contributes.panels[${index}].icon needs Border ${PLUGIN_PANEL_PATH_ICON_SINCE}`
 }

@@ -9,7 +9,7 @@ import {
   PLUGIN_MANIFEST_V2_SINCE,
   PLUGIN_SCHEMA_SINCE_V1
 } from '../manifest/plugin-schema-field-docs'
-import { PRODUCT_NAME } from '../../unity/branding/product-identity'
+import { PRODUCT_NAME } from '../../border/branding/product-identity'
 
 /** Closed v0 capabilities fail unknown kinds instead of silently granting nothing. Consent binds capabilities and worker trust;
  * host boundaries enforce them across desktop, headless serve and relay. Scoped kinds remain future work. */
@@ -34,7 +34,7 @@ export const PLUGIN_CAPABILITY_KINDS = [
 
 export type PluginCapabilityKind = (typeof PLUGIN_CAPABILITY_KINDS)[number]
 
-/** The release each capability arrived in; engines.weunity must cover every one a plugin asks for. */
+/** The release each capability arrived in; engines.border must cover every one a plugin asks for. */
 export const PLUGIN_CAPABILITY_SINCE: Record<PluginCapabilityKind, string> = {
   'workspace:read': PLUGIN_SCHEMA_SINCE_V1,
   'workspace:write': PLUGIN_HOST_ACTIONS_SINCE,
@@ -80,7 +80,7 @@ export const PLUGIN_CAPABILITY_DESCRIPTIONS: Record<PluginCapabilityKind, string
   'workspace:read':
     'Read your projects and workspaces (names, branches, paths and agent status) and the terminals in them, and get notified when they change',
   'workspace:write':
-    'Open and rename your workspaces, hide projects from the sidebar or show them again, focus their terminals, open their files in Unity, and run its built-in commands',
+    'Open and rename your workspaces, hide projects from the sidebar or show them again, focus their terminals, open their files in Border, and run its built-in commands',
   'agent:read': 'Get notified when agent status changes',
   'agent:launch': 'Start and resume agents in your workspaces, local and SSH',
   'terminal:send':

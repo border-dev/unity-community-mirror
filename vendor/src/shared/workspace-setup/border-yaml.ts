@@ -1,17 +1,17 @@
 import { parseDocument } from 'yaml'
-import { isUnityYamlConversionWithinLimit } from './unity-yaml-merge-expansion'
+import { isBorderYamlConversionWithinLimit } from './border-yaml-merge-expansion'
 import type {
-  UnityDefaultTabTemplate,
-  UnityHooks,
-  UnityVmRecipe,
-  UnityVmRecipeDiagnostic
-} from './unity-yaml-hook-types'
+  BorderDefaultTabTemplate,
+  BorderHooks,
+  BorderVmRecipe,
+  BorderVmRecipeDiagnostic
+} from './border-yaml-hook-types'
 import {
-  isUnityYamlFieldWithinLimit,
-  isUnityYamlTextWithinLimit,
-  MAX_UNITY_YAML_ALIAS_COUNT,
-  MAX_UNITY_YAML_COLLECTION_ENTRIES
-} from './unity-yaml-file-limit'
+  isBorderYamlFieldWithinLimit,
+  isBorderYamlTextWithinLimit,
+  MAX_BORDER_YAML_ALIAS_COUNT,
+  MAX_BORDER_YAML_COLLECTION_ENTRIES
+} from './border-yaml-file-limit'
 import { parseEphemeralVmRecipeTimeoutSeconds } from '../remote-runtime/ephemeral-vm-recipes/ephemeral-vm-recipe-timeouts'
 import { parseRecipePassEnv } from '../remote-runtime/ephemeral-vm-recipes/ephemeral-vm-recipe-env'
 
@@ -22,7 +22,7 @@ function asRecord(value: unknown): Record<string, unknown> | null {
 }
 
 function asTrimmedString(value: unknown): string | undefined {
-  if (typeof value !== 'string' || !isUnityYamlFieldWithinLimit(value)) {
+  if (typeof value !== 'string' || !isBorderYamlFieldWithinLimit(value)) {
     return undefined
   }
   const trimmed = value.trim()
@@ -30,8 +30,8 @@ function asTrimmedString(value: unknown): string | undefined {
 }
 
 const DEFAULT_TAB_COLOR_RE = /^#[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?$/
-export const UNITY_VM_RECIPE_ID_PATTERN = /^[a-z0-9][a-z0-9._-]{0,63}$/
-export const UNITY_VM_RECIPE_ID_RULE =
+export const BORDER_VM_RECIPE_ID_PATTERN = /^[a-z0-9][a-z0-9._-]{0,63}$/
+export const BORDER_VM_RECIPE_ID_RULE =
   'Use 1-64 lowercase letters, numbers, dots, underscores, or hyphens, starting with a letter or number.'
 
 // Bound work requested by one repository file.
@@ -68,8 +68,8 @@ function normalizeSharedDirectories(value: unknown): string[] {
   return Array.from(seen)
 }
 
-function normalizeDefaultTabs(value: unknown): UnityDefaultTabTemplate[] {
-  if (!Array.isArray(value) || value.length > MAX_UNITY_YAML_COLLECTION_ENTRIES) {
+function normalizeDefaultTabs(value: unknown): BorderDefaultTabTemplate[] {
+  if (!Array.isArray(value) || value.length > MAX_BORDER_YAML_COLLECTION_ENTRIES) {
     return []
   }
 
@@ -92,26 +92,26 @@ function normalizeDefaultTabs(value: unknown): UnityDefaultTabTemplate[] {
         ...(command ? { command } : {})
       }
     })
-    .filter((entry): entry is UnityDefaultTabTemplate => entry !== null)
+    .filter((entry): entry is BorderDefaultTabTemplate => entry !== null)
 }
 
 type VmRecipeParseResult = {
-  recipes: UnityVmRecipe[]
-  diagnostics: UnityVmRecipeDiagnostic[]
+  recipes: BorderVmRecipe[]
+  diagnostics: BorderVmRecipeDiagnostic[]
 }
 
 function normalizeVmRecipes(value: unknown): VmRecipeParseResult {
-  const diagnostics: UnityVmRecipeDiagnostic[] = []
+  const diagnostics: BorderVmRecipeDiagnostic[] = []
   if (!Array.isArray(value)) {
     return { recipes: [], diagnostics }
   }
-  if (value.length > MAX_UNITY_YAML_COLLECTION_ENTRIES) {
+  if (value.length > MAX_BORDER_YAML_COLLECTION_ENTRIES) {
     return {
       recipes: [],
       diagnostics: [
         {
-          index: MAX_UNITY_YAML_COLLECTION_ENTRIES,
-          message: `At most ${MAX_UNITY_YAML_COLLECTION_ENTRIES} environment recipes are supported.`
+          index: MAX_BORDER_YAML_COLLECTION_ENTRIES,
+          message: `At most ${MAX_BORDER_YAML_COLLECTION_ENTRIES} environment recipes are supported.`
         }
       ]
     }
@@ -135,11 +135,11 @@ function normalizeVmRecipes(value: unknown): VmRecipeParseResult {
         diagnostics.push({ index, field: 'id', message: 'Recipe id is required.' })
         return null
       }
-      if (!UNITY_VM_RECIPE_ID_PATTERN.test(id)) {
+      if (!BORDER_VM_RECIPE_ID_PATTERN.test(id)) {
         diagnostics.push({
           index,
           field: 'id',
-          message: `Invalid recipe id "${id}". ${UNITY_VM_RECIPE_ID_RULE}`
+          message: `Invalid recipe id "${id}". ${BORDER_VM_RECIPE_ID_RULE}`
         })
         return null
       }
@@ -162,11 +162,11 @@ function normalizeVmRecipes(value: unknown): VmRecipeParseResult {
       seenIds.add(id)
       const description = asTrimmedString(record.description)
       const checkoutMode = asTrimmedString(record.checkoutMode)
-      if (checkoutMode && checkoutMode !== 'unity-worktree' && checkoutMode !== 'provisioned-root') {
+      if (checkoutMode && checkoutMode !== 'border-worktree' && checkoutMode !== 'provisioned-root') {
         diagnostics.push({
           index,
           field: 'checkoutMode',
-          message: `Recipe "${id}" checkoutMode must be "unity-worktree" or "provisioned-root".`
+          message: `Recipe "${id}" checkoutMode must be "border-worktree" or "provisioned-root".`
         })
         return null
       }
@@ -211,12 +211,12 @@ function normalizeVmRecipes(value: unknown): VmRecipeParseResult {
         ...(passEnv ? { passEnv } : {})
       }
     })
-    .filter((entry): entry is UnityVmRecipe => entry !== null)
+    .filter((entry): entry is BorderVmRecipe => entry !== null)
   return { recipes, diagnostics }
 }
 
-export function parseUnityYaml(content: string): UnityHooks | null {
-  if (!isUnityYamlTextWithinLimit(content)) {
+export function parseBorderYaml(content: string): BorderHooks | null {
+  if (!isBorderYamlTextWithinLimit(content)) {
     return null
   }
 
@@ -229,10 +229,10 @@ export function parseUnityYaml(content: string): UnityHooks | null {
       prettyErrors: false,
       uniqueKeys: true
     })
-    if (document.errors.length > 0 || !isUnityYamlConversionWithinLimit(document)) {
+    if (document.errors.length > 0 || !isBorderYamlConversionWithinLimit(document)) {
       return null
     }
-    root = document.toJS({ maxAliasCount: MAX_UNITY_YAML_ALIAS_COUNT })
+    root = document.toJS({ maxAliasCount: MAX_BORDER_YAML_ALIAS_COUNT })
   } catch {
     return null
   }

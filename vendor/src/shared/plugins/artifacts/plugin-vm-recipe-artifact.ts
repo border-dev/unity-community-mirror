@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import { lazyZodSchema } from '../../schema/lazy-zod-schema'
-import { UNITY_VM_RECIPE_ID_PATTERN, UNITY_VM_RECIPE_ID_RULE } from '../../workspace-setup/unity-yaml'
-import type { UnityVmRecipe } from '../../workspace-setup/unity-yaml-hook-types'
+import { BORDER_VM_RECIPE_ID_PATTERN, BORDER_VM_RECIPE_ID_RULE } from '../../workspace-setup/border-yaml'
+import type { BorderVmRecipe } from '../../workspace-setup/border-yaml-hook-types'
 
 const recipeCommandSchema = lazyZodSchema(() =>
   z
@@ -16,10 +16,10 @@ const pluginVmRecipeArtifactSchema = lazyZodSchema(() =>
   z
     .object({
       schemaVersion: z.literal(1),
-      id: z.string().regex(UNITY_VM_RECIPE_ID_PATTERN, UNITY_VM_RECIPE_ID_RULE),
+      id: z.string().regex(BORDER_VM_RECIPE_ID_PATTERN, BORDER_VM_RECIPE_ID_RULE),
       name: z.string().trim().min(1).max(128),
       description: z.string().trim().min(1).max(1024).optional(),
-      checkoutMode: z.enum(['unity-worktree', 'provisioned-root']).optional(),
+      checkoutMode: z.enum(['border-worktree', 'provisioned-root']).optional(),
       create: recipeCommandSchema,
       suspend: recipeCommandSchema.optional(),
       resume: recipeCommandSchema.optional(),
@@ -42,7 +42,7 @@ export type PluginVmRecipeCommand = {
   command: string
 }
 
-export function parsePluginVmRecipeArtifact(raw: string): UnityVmRecipe {
+export function parsePluginVmRecipeArtifact(raw: string): BorderVmRecipe {
   const parsed = pluginVmRecipeArtifactSchema.parse(JSON.parse(raw))
   const destroyDisabled = parsed.destroy === 'none'
   return {
@@ -58,7 +58,7 @@ export function parsePluginVmRecipeArtifact(raw: string): UnityVmRecipe {
   }
 }
 
-export function listPluginVmRecipeCommands(recipe: UnityVmRecipe): PluginVmRecipeCommand[] {
+export function listPluginVmRecipeCommands(recipe: BorderVmRecipe): PluginVmRecipeCommand[] {
   return [
     { phase: 'create', command: recipe.create },
     ...(recipe.suspend ? [{ phase: 'suspend' as const, command: recipe.suspend }] : []),

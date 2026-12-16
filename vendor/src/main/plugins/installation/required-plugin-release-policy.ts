@@ -5,8 +5,8 @@ import {
   isOfficialPluginChannel
 } from '../catalog/plugin-marketplace-team-policy'
 import type { PluginLockEntry } from '../../../shared/plugins/installation/plugin-install-lockfile'
-import type { RequiredPluginRule } from '../../../shared/unity-profiles/unity-cloud-team-policy'
-import { getActiveTeamCapabilities } from '../../unity-profiles/cloud-auth/active-team-capabilities'
+import type { RequiredPluginRule } from '../../../shared/border-profiles/border-cloud-team-policy'
+import { getActiveTeamCapabilities } from '../../border-profiles/cloud-auth/active-team-capabilities'
 
 export function requiredPluginReleaseAllowed(
   rules: readonly RequiredPluginRule[] | undefined,

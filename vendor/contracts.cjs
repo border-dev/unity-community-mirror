@@ -33,9 +33,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/identity.js
+// ../node_modules/yaml/dist/nodes/identity.js
 var require_identity = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/identity.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/identity.js"(exports2) {
     "use strict";
     var ALIAS = /* @__PURE__ */ Symbol.for("yaml.alias");
     var DOC = /* @__PURE__ */ Symbol.for("yaml.document");
@@ -90,9 +90,9 @@ var require_identity = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/visit.js
+// ../node_modules/yaml/dist/visit.js
 var require_visit = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/visit.js"(exports2) {
+  "../node_modules/yaml/dist/visit.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var BREAK = /* @__PURE__ */ Symbol("break visit");
@@ -248,9 +248,9 @@ var require_visit = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/directives.js
+// ../node_modules/yaml/dist/doc/directives.js
 var require_directives = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/directives.js"(exports2) {
+  "../node_modules/yaml/dist/doc/directives.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var visit3 = require_visit();
@@ -419,9 +419,9 @@ var require_directives = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/anchors.js
+// ../node_modules/yaml/dist/doc/anchors.js
 var require_anchors = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/anchors.js"(exports2) {
+  "../node_modules/yaml/dist/doc/anchors.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var visit3 = require_visit();
@@ -489,9 +489,9 @@ var require_anchors = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/applyReviver.js
+// ../node_modules/yaml/dist/doc/applyReviver.js
 var require_applyReviver = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/applyReviver.js"(exports2) {
+  "../node_modules/yaml/dist/doc/applyReviver.js"(exports2) {
     "use strict";
     function applyReviver(reviver, obj, key, val) {
       if (val && typeof val === "object") {
@@ -539,9 +539,9 @@ var require_applyReviver = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/toJS.js
+// ../node_modules/yaml/dist/nodes/toJS.js
 var require_toJS = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/toJS.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/toJS.js"(exports2) {
     "use strict";
     var identity = require_identity();
     function toJS(value, arg, ctx) {
@@ -569,9 +569,9 @@ var require_toJS = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Node.js
+// ../node_modules/yaml/dist/nodes/Node.js
 var require_Node = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Node.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/Node.js"(exports2) {
     "use strict";
     var applyReviver = require_applyReviver();
     var identity = require_identity();
@@ -610,9 +610,9 @@ var require_Node = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Alias.js
+// ../node_modules/yaml/dist/nodes/Alias.js
 var require_Alias = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Alias.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/Alias.js"(exports2) {
     "use strict";
     var anchors = require_anchors();
     var visit3 = require_visit();
@@ -728,9 +728,9 @@ var require_Alias = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Scalar.js
+// ../node_modules/yaml/dist/nodes/Scalar.js
 var require_Scalar = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Scalar.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/Scalar.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Node = require_Node();
@@ -758,9 +758,9 @@ var require_Scalar = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/createNode.js
+// ../node_modules/yaml/dist/doc/createNode.js
 var require_createNode = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/createNode.js"(exports2) {
+  "../node_modules/yaml/dist/doc/createNode.js"(exports2) {
     "use strict";
     var Alias = require_Alias();
     var identity = require_identity();
@@ -833,9 +833,9 @@ var require_createNode = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Collection.js
+// ../node_modules/yaml/dist/nodes/Collection.js
 var require_Collection = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Collection.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/Collection.js"(exports2) {
     "use strict";
     var createNode = require_createNode();
     var identity = require_identity();
@@ -976,9 +976,9 @@ var require_Collection = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyComment.js
+// ../node_modules/yaml/dist/stringify/stringifyComment.js
 var require_stringifyComment = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyComment.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringifyComment.js"(exports2) {
     "use strict";
     var stringifyComment = (str) => str.replace(/^(?!$)(?: $)?/gm, "#");
     function indentComment(comment, indent) {
@@ -993,9 +993,9 @@ var require_stringifyComment = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/foldFlowLines.js
+// ../node_modules/yaml/dist/stringify/foldFlowLines.js
 var require_foldFlowLines = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/foldFlowLines.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/foldFlowLines.js"(exports2) {
     "use strict";
     var FOLD_FLOW = "flow";
     var FOLD_BLOCK = "block";
@@ -1129,9 +1129,9 @@ ${indent}${text4.slice(fold + 1, end2)}`;
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyString.js
+// ../node_modules/yaml/dist/stringify/stringifyString.js
 var require_stringifyString = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyString.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringifyString.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var foldFlowLines = require_foldFlowLines();
@@ -1412,9 +1412,9 @@ ${indent}`);
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringify.js
+// ../node_modules/yaml/dist/stringify/stringify.js
 var require_stringify = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringify.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringify.js"(exports2) {
     "use strict";
     var anchors = require_anchors();
     var identity = require_identity();
@@ -1536,9 +1536,9 @@ ${ctx.indent}${str}`;
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyPair.js
+// ../node_modules/yaml/dist/stringify/stringifyPair.js
 var require_stringifyPair = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyPair.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringifyPair.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -1669,9 +1669,9 @@ ${ctx.indent}`;
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/log.js
+// ../node_modules/yaml/dist/log.js
 var require_log = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/log.js"(exports2) {
+  "../node_modules/yaml/dist/log.js"(exports2) {
     "use strict";
     var node_process = require("process");
     function debug(logLevel, ...messages) {
@@ -1691,9 +1691,9 @@ var require_log = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/merge.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/merge.js
 var require_merge = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/merge.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/merge.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -1751,9 +1751,9 @@ var require_merge = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/addPairToJSMap.js
+// ../node_modules/yaml/dist/nodes/addPairToJSMap.js
 var require_addPairToJSMap = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/addPairToJSMap.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/addPairToJSMap.js"(exports2) {
     "use strict";
     var log = require_log();
     var merge2 = require_merge();
@@ -1815,9 +1815,9 @@ var require_addPairToJSMap = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Pair.js
+// ../node_modules/yaml/dist/nodes/Pair.js
 var require_Pair = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/Pair.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/Pair.js"(exports2) {
     "use strict";
     var createNode = require_createNode();
     var stringifyPair = require_stringifyPair();
@@ -1855,9 +1855,9 @@ var require_Pair = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyCollection.js
+// ../node_modules/yaml/dist/stringify/stringifyCollection.js
 var require_stringifyCollection = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyCollection.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringifyCollection.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var stringify = require_stringify();
@@ -2006,9 +2006,9 @@ ${indent}${end}`;
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/YAMLMap.js
+// ../node_modules/yaml/dist/nodes/YAMLMap.js
 var require_YAMLMap = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/YAMLMap.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/YAMLMap.js"(exports2) {
     "use strict";
     var stringifyCollection = require_stringifyCollection();
     var addPairToJSMap = require_addPairToJSMap();
@@ -2150,9 +2150,9 @@ var require_YAMLMap = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/map.js
+// ../node_modules/yaml/dist/schema/common/map.js
 var require_map = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/map.js"(exports2) {
+  "../node_modules/yaml/dist/schema/common/map.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var YAMLMap = require_YAMLMap();
@@ -2172,9 +2172,9 @@ var require_map = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/YAMLSeq.js
+// ../node_modules/yaml/dist/nodes/YAMLSeq.js
 var require_YAMLSeq = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/nodes/YAMLSeq.js"(exports2) {
+  "../node_modules/yaml/dist/nodes/YAMLSeq.js"(exports2) {
     "use strict";
     var createNode = require_createNode();
     var stringifyCollection = require_stringifyCollection();
@@ -2288,9 +2288,9 @@ var require_YAMLSeq = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/seq.js
+// ../node_modules/yaml/dist/schema/common/seq.js
 var require_seq = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/seq.js"(exports2) {
+  "../node_modules/yaml/dist/schema/common/seq.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var YAMLSeq = require_YAMLSeq();
@@ -2310,9 +2310,9 @@ var require_seq = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/string.js
+// ../node_modules/yaml/dist/schema/common/string.js
 var require_string = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/string.js"(exports2) {
+  "../node_modules/yaml/dist/schema/common/string.js"(exports2) {
     "use strict";
     var stringifyString = require_stringifyString();
     var string4 = {
@@ -2329,9 +2329,9 @@ var require_string = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/null.js
+// ../node_modules/yaml/dist/schema/common/null.js
 var require_null = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/common/null.js"(exports2) {
+  "../node_modules/yaml/dist/schema/common/null.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var nullTag = {
@@ -2347,9 +2347,9 @@ var require_null = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/bool.js
+// ../node_modules/yaml/dist/schema/core/bool.js
 var require_bool = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/bool.js"(exports2) {
+  "../node_modules/yaml/dist/schema/core/bool.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var boolTag = {
@@ -2371,9 +2371,9 @@ var require_bool = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyNumber.js
+// ../node_modules/yaml/dist/stringify/stringifyNumber.js
 var require_stringifyNumber = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyNumber.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringifyNumber.js"(exports2) {
     "use strict";
     function stringifyNumber({ format, minFractionDigits, tag, value }) {
       if (typeof value === "bigint")
@@ -2398,9 +2398,9 @@ var require_stringifyNumber = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/float.js
+// ../node_modules/yaml/dist/schema/core/float.js
 var require_float = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/float.js"(exports2) {
+  "../node_modules/yaml/dist/schema/core/float.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var stringifyNumber = require_stringifyNumber();
@@ -2444,9 +2444,9 @@ var require_float = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/int.js
+// ../node_modules/yaml/dist/schema/core/int.js
 var require_int = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/int.js"(exports2) {
+  "../node_modules/yaml/dist/schema/core/int.js"(exports2) {
     "use strict";
     var stringifyNumber = require_stringifyNumber();
     var intIdentify = (value) => typeof value === "bigint" || Number.isInteger(value);
@@ -2489,9 +2489,9 @@ var require_int = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/schema.js
+// ../node_modules/yaml/dist/schema/core/schema.js
 var require_schema = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/core/schema.js"(exports2) {
+  "../node_modules/yaml/dist/schema/core/schema.js"(exports2) {
     "use strict";
     var map2 = require_map();
     var _null4 = require_null();
@@ -2517,9 +2517,9 @@ var require_schema = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/json/schema.js
+// ../node_modules/yaml/dist/schema/json/schema.js
 var require_schema2 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/json/schema.js"(exports2) {
+  "../node_modules/yaml/dist/schema/json/schema.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var map2 = require_map();
@@ -2584,9 +2584,9 @@ var require_schema2 = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/binary.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/binary.js
 var require_binary = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/binary.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/binary.js"(exports2) {
     "use strict";
     var node_buffer = require("buffer");
     var Scalar = require_Scalar();
@@ -2650,9 +2650,9 @@ var require_binary = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/pairs.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/pairs.js
 var require_pairs = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/pairs.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/pairs.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Pair = require_Pair();
@@ -2728,9 +2728,9 @@ ${cn.comment}` : item.comment;
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/omap.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/omap.js
 var require_omap = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/omap.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/omap.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var toJS = require_toJS();
@@ -2806,9 +2806,9 @@ var require_omap = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/bool.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/bool.js
 var require_bool2 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/bool.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/bool.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     function boolStringify({ value, source }, ctx) {
@@ -2838,9 +2838,9 @@ var require_bool2 = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/float.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/float.js
 var require_float2 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/float.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/float.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var stringifyNumber = require_stringifyNumber();
@@ -2887,9 +2887,9 @@ var require_float2 = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/int.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/int.js
 var require_int2 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/int.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/int.js"(exports2) {
     "use strict";
     var stringifyNumber = require_stringifyNumber();
     var intIdentify = (value) => typeof value === "bigint" || Number.isInteger(value);
@@ -2966,9 +2966,9 @@ var require_int2 = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/set.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/set.js
 var require_set = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/set.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/set.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Pair = require_Pair();
@@ -3055,9 +3055,9 @@ var require_set = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/timestamp.js
 var require_timestamp = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/timestamp.js"(exports2) {
     "use strict";
     var stringifyNumber = require_stringifyNumber();
     function parseSexagesimal(str, asBigInt) {
@@ -3143,9 +3143,9 @@ var require_timestamp = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/schema.js
+// ../node_modules/yaml/dist/schema/yaml-1.1/schema.js
 var require_schema3 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/yaml-1.1/schema.js"(exports2) {
+  "../node_modules/yaml/dist/schema/yaml-1.1/schema.js"(exports2) {
     "use strict";
     var map2 = require_map();
     var _null4 = require_null();
@@ -3187,9 +3187,9 @@ var require_schema3 = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/tags.js
+// ../node_modules/yaml/dist/schema/tags.js
 var require_tags = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/tags.js"(exports2) {
+  "../node_modules/yaml/dist/schema/tags.js"(exports2) {
     "use strict";
     var map2 = require_map();
     var _null4 = require_null();
@@ -3281,9 +3281,9 @@ var require_tags = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/Schema.js
+// ../node_modules/yaml/dist/schema/Schema.js
 var require_Schema = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/schema/Schema.js"(exports2) {
+  "../node_modules/yaml/dist/schema/Schema.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var map2 = require_map();
@@ -3313,9 +3313,9 @@ var require_Schema = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyDocument.js
+// ../node_modules/yaml/dist/stringify/stringifyDocument.js
 var require_stringifyDocument = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/stringify/stringifyDocument.js"(exports2) {
+  "../node_modules/yaml/dist/stringify/stringifyDocument.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var stringify = require_stringify();
@@ -3393,9 +3393,9 @@ var require_stringifyDocument = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/Document.js
+// ../node_modules/yaml/dist/doc/Document.js
 var require_Document = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/doc/Document.js"(exports2) {
+  "../node_modules/yaml/dist/doc/Document.js"(exports2) {
     "use strict";
     var Alias = require_Alias();
     var Collection = require_Collection();
@@ -3702,9 +3702,9 @@ var require_Document = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/errors.js
+// ../node_modules/yaml/dist/errors.js
 var require_errors = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/errors.js"(exports2) {
+  "../node_modules/yaml/dist/errors.js"(exports2) {
     "use strict";
     var YAMLError = class extends Error {
       constructor(name, pos, code, message) {
@@ -3767,9 +3767,9 @@ ${pointer}
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-props.js
+// ../node_modules/yaml/dist/compose/resolve-props.js
 var require_resolve_props = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-props.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-props.js"(exports2) {
     "use strict";
     function resolveProps(tokens, { flow, indicator, next, offset, onError, parentIndent, startOnNewline }) {
       let spaceBefore = false;
@@ -3901,9 +3901,9 @@ var require_resolve_props = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-contains-newline.js
+// ../node_modules/yaml/dist/compose/util-contains-newline.js
 var require_util_contains_newline = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-contains-newline.js"(exports2) {
+  "../node_modules/yaml/dist/compose/util-contains-newline.js"(exports2) {
     "use strict";
     function containsNewline(key) {
       if (!key)
@@ -3943,9 +3943,9 @@ var require_util_contains_newline = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-flow-indent-check.js
+// ../node_modules/yaml/dist/compose/util-flow-indent-check.js
 var require_util_flow_indent_check = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-flow-indent-check.js"(exports2) {
+  "../node_modules/yaml/dist/compose/util-flow-indent-check.js"(exports2) {
     "use strict";
     var utilContainsNewline = require_util_contains_newline();
     function flowIndentCheck(indent, fc, onError) {
@@ -3961,9 +3961,9 @@ var require_util_flow_indent_check = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-map-includes.js
+// ../node_modules/yaml/dist/compose/util-map-includes.js
 var require_util_map_includes = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-map-includes.js"(exports2) {
+  "../node_modules/yaml/dist/compose/util-map-includes.js"(exports2) {
     "use strict";
     var identity = require_identity();
     function mapIncludes(ctx, items, search) {
@@ -3977,9 +3977,9 @@ var require_util_map_includes = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-block-map.js
+// ../node_modules/yaml/dist/compose/resolve-block-map.js
 var require_resolve_block_map = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-block-map.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-block-map.js"(exports2) {
     "use strict";
     var Pair = require_Pair();
     var YAMLMap = require_YAMLMap();
@@ -4085,9 +4085,9 @@ var require_resolve_block_map = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-block-seq.js
+// ../node_modules/yaml/dist/compose/resolve-block-seq.js
 var require_resolve_block_seq = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-block-seq.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-block-seq.js"(exports2) {
     "use strict";
     var YAMLSeq = require_YAMLSeq();
     var resolveProps = require_resolve_props();
@@ -4136,9 +4136,9 @@ var require_resolve_block_seq = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-end.js
+// ../node_modules/yaml/dist/compose/resolve-end.js
 var require_resolve_end = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-end.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-end.js"(exports2) {
     "use strict";
     function resolveEnd(end, offset, reqSpace, onError) {
       let comment = "";
@@ -4179,9 +4179,9 @@ var require_resolve_end = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-flow-collection.js
+// ../node_modules/yaml/dist/compose/resolve-flow-collection.js
 var require_resolve_flow_collection = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-flow-collection.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-flow-collection.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Pair = require_Pair();
@@ -4373,9 +4373,9 @@ var require_resolve_flow_collection = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-collection.js
+// ../node_modules/yaml/dist/compose/compose-collection.js
 var require_compose_collection = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-collection.js"(exports2) {
+  "../node_modules/yaml/dist/compose/compose-collection.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -4438,9 +4438,9 @@ var require_compose_collection = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-block-scalar.js
+// ../node_modules/yaml/dist/compose/resolve-block-scalar.js
 var require_resolve_block_scalar = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-block-scalar.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-block-scalar.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     function resolveBlockScalar(ctx, scalar2, onError) {
@@ -4621,9 +4621,9 @@ var require_resolve_block_scalar = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-flow-scalar.js
+// ../node_modules/yaml/dist/compose/resolve-flow-scalar.js
 var require_resolve_flow_scalar = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/resolve-flow-scalar.js"(exports2) {
+  "../node_modules/yaml/dist/compose/resolve-flow-scalar.js"(exports2) {
     "use strict";
     var Scalar = require_Scalar();
     var resolveEnd = require_resolve_end();
@@ -4842,9 +4842,9 @@ var require_resolve_flow_scalar = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-scalar.js
+// ../node_modules/yaml/dist/compose/compose-scalar.js
 var require_compose_scalar = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-scalar.js"(exports2) {
+  "../node_modules/yaml/dist/compose/compose-scalar.js"(exports2) {
     "use strict";
     var identity = require_identity();
     var Scalar = require_Scalar();
@@ -4923,9 +4923,9 @@ var require_compose_scalar = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-empty-scalar-position.js
+// ../node_modules/yaml/dist/compose/util-empty-scalar-position.js
 var require_util_empty_scalar_position = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/util-empty-scalar-position.js"(exports2) {
+  "../node_modules/yaml/dist/compose/util-empty-scalar-position.js"(exports2) {
     "use strict";
     function emptyScalarPosition(offset, before, pos) {
       if (before) {
@@ -4953,9 +4953,9 @@ var require_util_empty_scalar_position = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-node.js
+// ../node_modules/yaml/dist/compose/compose-node.js
 var require_compose_node = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-node.js"(exports2) {
+  "../node_modules/yaml/dist/compose/compose-node.js"(exports2) {
     "use strict";
     var Alias = require_Alias();
     var identity = require_identity();
@@ -5059,9 +5059,9 @@ var require_compose_node = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-doc.js
+// ../node_modules/yaml/dist/compose/compose-doc.js
 var require_compose_doc = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/compose-doc.js"(exports2) {
+  "../node_modules/yaml/dist/compose/compose-doc.js"(exports2) {
     "use strict";
     var Document = require_Document();
     var composeNode = require_compose_node();
@@ -5102,9 +5102,9 @@ var require_compose_doc = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/composer.js
+// ../node_modules/yaml/dist/compose/composer.js
 var require_composer = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/compose/composer.js"(exports2) {
+  "../node_modules/yaml/dist/compose/composer.js"(exports2) {
     "use strict";
     var node_process = require("process");
     var directives = require_directives();
@@ -5310,9 +5310,9 @@ ${end.comment}` : end.comment;
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst-scalar.js
+// ../node_modules/yaml/dist/parse/cst-scalar.js
 var require_cst_scalar = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst-scalar.js"(exports2) {
+  "../node_modules/yaml/dist/parse/cst-scalar.js"(exports2) {
     "use strict";
     var resolveBlockScalar = require_resolve_block_scalar();
     var resolveFlowScalar = require_resolve_flow_scalar();
@@ -5495,9 +5495,9 @@ var require_cst_scalar = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst-stringify.js
+// ../node_modules/yaml/dist/parse/cst-stringify.js
 var require_cst_stringify = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst-stringify.js"(exports2) {
+  "../node_modules/yaml/dist/parse/cst-stringify.js"(exports2) {
     "use strict";
     var stringify = (cst) => "type" in cst ? stringifyToken(cst) : stringifyItem(cst);
     function stringifyToken(token) {
@@ -5556,9 +5556,9 @@ var require_cst_stringify = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst-visit.js
+// ../node_modules/yaml/dist/parse/cst-visit.js
 var require_cst_visit = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst-visit.js"(exports2) {
+  "../node_modules/yaml/dist/parse/cst-visit.js"(exports2) {
     "use strict";
     var BREAK = /* @__PURE__ */ Symbol("break visit");
     var SKIP = /* @__PURE__ */ Symbol("skip children");
@@ -5618,9 +5618,9 @@ var require_cst_visit = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst.js
+// ../node_modules/yaml/dist/parse/cst.js
 var require_cst = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/cst.js"(exports2) {
+  "../node_modules/yaml/dist/parse/cst.js"(exports2) {
     "use strict";
     var cstScalar = require_cst_scalar();
     var cstStringify = require_cst_stringify();
@@ -5720,9 +5720,9 @@ var require_cst = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/lexer.js
+// ../node_modules/yaml/dist/parse/lexer.js
 var require_lexer = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/lexer.js"(exports2) {
+  "../node_modules/yaml/dist/parse/lexer.js"(exports2) {
     "use strict";
     var cst = require_cst();
     function isEmpty(ch) {
@@ -6309,9 +6309,9 @@ var require_lexer = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/line-counter.js
+// ../node_modules/yaml/dist/parse/line-counter.js
 var require_line_counter = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/line-counter.js"(exports2) {
+  "../node_modules/yaml/dist/parse/line-counter.js"(exports2) {
     "use strict";
     var LineCounter = class {
       constructor() {
@@ -6340,9 +6340,9 @@ var require_line_counter = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/parser.js
+// ../node_modules/yaml/dist/parse/parser.js
 var require_parser = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/parse/parser.js"(exports2) {
+  "../node_modules/yaml/dist/parse/parser.js"(exports2) {
     "use strict";
     var node_process = require("process");
     var cst = require_cst();
@@ -7214,9 +7214,9 @@ var require_parser = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/public-api.js
+// ../node_modules/yaml/dist/public-api.js
 var require_public_api = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/public-api.js"(exports2) {
+  "../node_modules/yaml/dist/public-api.js"(exports2) {
     "use strict";
     var composer = require_composer();
     var Document = require_Document();
@@ -7311,9 +7311,9 @@ var require_public_api = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/index.js
+// ../node_modules/yaml/dist/index.js
 var require_dist = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/yaml/2.9.1/8588333d20225b54a202c1a74e7963de6cab6794692dd0e8a9e106c69aaa7d59/node_modules/yaml/dist/index.js"(exports2) {
+  "../node_modules/yaml/dist/index.js"(exports2) {
     "use strict";
     var composer = require_composer();
     var Document = require_Document();
@@ -7363,9 +7363,9 @@ var require_dist = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/constants.js
+// ../node_modules/semver/internal/constants.js
 var require_constants = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/constants.js"(exports2, module2) {
+  "../node_modules/semver/internal/constants.js"(exports2, module2) {
     "use strict";
     var SEMVER_SPEC_VERSION = "2.0.0";
     var MAX_LENGTH = 256;
@@ -7423,9 +7423,9 @@ var require_constants = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/debug.js
+// ../node_modules/semver/internal/debug.js
 var require_debug = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/debug.js"(exports2, module2) {
+  "../node_modules/semver/internal/debug.js"(exports2, module2) {
     "use strict";
     var debug = typeof process === "object" && process.env && process.env.NODE_DEBUG && /\bsemver\b/i.test(process.env.NODE_DEBUG) ? (...args) => console.error("SEMVER", ...args) : () => {
     };
@@ -7433,9 +7433,9 @@ var require_debug = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/re.js
+// ../node_modules/semver/internal/re.js
 var require_re = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/re.js"(exports2, module2) {
+  "../node_modules/semver/internal/re.js"(exports2, module2) {
     "use strict";
     var {
       MAX_SAFE_COMPONENT_LENGTH,
@@ -7521,9 +7521,9 @@ var require_re = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/parse-options.js
+// ../node_modules/semver/internal/parse-options.js
 var require_parse_options = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/parse-options.js"(exports2, module2) {
+  "../node_modules/semver/internal/parse-options.js"(exports2, module2) {
     "use strict";
     var looseOption = Object.freeze({ loose: true });
     var emptyOpts = Object.freeze({});
@@ -7540,9 +7540,9 @@ var require_parse_options = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/identifiers.js
+// ../node_modules/semver/internal/identifiers.js
 var require_identifiers = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/identifiers.js"(exports2, module2) {
+  "../node_modules/semver/internal/identifiers.js"(exports2, module2) {
     "use strict";
     var numeric = /^[0-9]+$/;
     var compareIdentifiers = (a, b) => {
@@ -7565,9 +7565,9 @@ var require_identifiers = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/classes/semver.js
+// ../node_modules/semver/classes/semver.js
 var require_semver = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/classes/semver.js"(exports2, module2) {
+  "../node_modules/semver/classes/semver.js"(exports2, module2) {
     "use strict";
     var debug = require_debug();
     var { MAX_LENGTH, MAX_SAFE_INTEGER } = require_constants();
@@ -7857,9 +7857,9 @@ var require_semver = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/parse.js
+// ../node_modules/semver/functions/parse.js
 var require_parse = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/parse.js"(exports2, module2) {
+  "../node_modules/semver/functions/parse.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var parse5 = (version2, options, throwErrors = false) => {
@@ -7879,9 +7879,9 @@ var require_parse = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/valid.js
+// ../node_modules/semver/functions/valid.js
 var require_valid = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/valid.js"(exports2, module2) {
+  "../node_modules/semver/functions/valid.js"(exports2, module2) {
     "use strict";
     var parse5 = require_parse();
     var valid = (version2, options) => {
@@ -7892,9 +7892,9 @@ var require_valid = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/clean.js
+// ../node_modules/semver/functions/clean.js
 var require_clean = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/clean.js"(exports2, module2) {
+  "../node_modules/semver/functions/clean.js"(exports2, module2) {
     "use strict";
     var parse5 = require_parse();
     var clean = (version2, options) => {
@@ -7905,9 +7905,9 @@ var require_clean = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/inc.js
+// ../node_modules/semver/functions/inc.js
 var require_inc = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/inc.js"(exports2, module2) {
+  "../node_modules/semver/functions/inc.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var inc = (version2, release, options, identifier, identifierBase) => {
@@ -7929,9 +7929,9 @@ var require_inc = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/diff.js
+// ../node_modules/semver/functions/diff.js
 var require_diff = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/diff.js"(exports2, module2) {
+  "../node_modules/semver/functions/diff.js"(exports2, module2) {
     "use strict";
     var parse5 = require_parse();
     var diff = (version1, version2) => {
@@ -7973,9 +7973,9 @@ var require_diff = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/major.js
+// ../node_modules/semver/functions/major.js
 var require_major = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/major.js"(exports2, module2) {
+  "../node_modules/semver/functions/major.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var major = (a, loose) => new SemVer(a, loose).major;
@@ -7983,9 +7983,9 @@ var require_major = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/minor.js
+// ../node_modules/semver/functions/minor.js
 var require_minor = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/minor.js"(exports2, module2) {
+  "../node_modules/semver/functions/minor.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var minor = (a, loose) => new SemVer(a, loose).minor;
@@ -7993,9 +7993,9 @@ var require_minor = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/patch.js
+// ../node_modules/semver/functions/patch.js
 var require_patch = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/patch.js"(exports2, module2) {
+  "../node_modules/semver/functions/patch.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var patch = (a, loose) => new SemVer(a, loose).patch;
@@ -8003,9 +8003,9 @@ var require_patch = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/prerelease.js
+// ../node_modules/semver/functions/prerelease.js
 var require_prerelease = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/prerelease.js"(exports2, module2) {
+  "../node_modules/semver/functions/prerelease.js"(exports2, module2) {
     "use strict";
     var parse5 = require_parse();
     var prerelease = (version2, options) => {
@@ -8016,9 +8016,9 @@ var require_prerelease = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/compare.js
+// ../node_modules/semver/functions/compare.js
 var require_compare = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/compare.js"(exports2, module2) {
+  "../node_modules/semver/functions/compare.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var compare = (a, b, loose) => new SemVer(a, loose).compare(new SemVer(b, loose));
@@ -8026,9 +8026,9 @@ var require_compare = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/rcompare.js
+// ../node_modules/semver/functions/rcompare.js
 var require_rcompare = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/rcompare.js"(exports2, module2) {
+  "../node_modules/semver/functions/rcompare.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var rcompare = (a, b, loose) => compare(b, a, loose);
@@ -8036,9 +8036,9 @@ var require_rcompare = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/compare-loose.js
+// ../node_modules/semver/functions/compare-loose.js
 var require_compare_loose = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/compare-loose.js"(exports2, module2) {
+  "../node_modules/semver/functions/compare-loose.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var compareLoose = (a, b) => compare(a, b, true);
@@ -8046,9 +8046,9 @@ var require_compare_loose = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/compare-build.js
+// ../node_modules/semver/functions/compare-build.js
 var require_compare_build = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/compare-build.js"(exports2, module2) {
+  "../node_modules/semver/functions/compare-build.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var compareBuild = (a, b, loose) => {
@@ -8060,9 +8060,9 @@ var require_compare_build = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/sort.js
+// ../node_modules/semver/functions/sort.js
 var require_sort = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/sort.js"(exports2, module2) {
+  "../node_modules/semver/functions/sort.js"(exports2, module2) {
     "use strict";
     var compareBuild = require_compare_build();
     var sort = (list, loose) => list.sort((a, b) => compareBuild(a, b, loose));
@@ -8070,9 +8070,9 @@ var require_sort = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/rsort.js
+// ../node_modules/semver/functions/rsort.js
 var require_rsort = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/rsort.js"(exports2, module2) {
+  "../node_modules/semver/functions/rsort.js"(exports2, module2) {
     "use strict";
     var compareBuild = require_compare_build();
     var rsort = (list, loose) => list.sort((a, b) => compareBuild(b, a, loose));
@@ -8080,9 +8080,9 @@ var require_rsort = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/gt.js
+// ../node_modules/semver/functions/gt.js
 var require_gt = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/gt.js"(exports2, module2) {
+  "../node_modules/semver/functions/gt.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var gt = (a, b, loose) => compare(a, b, loose) > 0;
@@ -8090,9 +8090,9 @@ var require_gt = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/lt.js
+// ../node_modules/semver/functions/lt.js
 var require_lt = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/lt.js"(exports2, module2) {
+  "../node_modules/semver/functions/lt.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var lt = (a, b, loose) => compare(a, b, loose) < 0;
@@ -8100,9 +8100,9 @@ var require_lt = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/eq.js
+// ../node_modules/semver/functions/eq.js
 var require_eq = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/eq.js"(exports2, module2) {
+  "../node_modules/semver/functions/eq.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var eq = (a, b, loose) => compare(a, b, loose) === 0;
@@ -8110,9 +8110,9 @@ var require_eq = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/neq.js
+// ../node_modules/semver/functions/neq.js
 var require_neq = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/neq.js"(exports2, module2) {
+  "../node_modules/semver/functions/neq.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var neq = (a, b, loose) => compare(a, b, loose) !== 0;
@@ -8120,9 +8120,9 @@ var require_neq = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/gte.js
+// ../node_modules/semver/functions/gte.js
 var require_gte = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/gte.js"(exports2, module2) {
+  "../node_modules/semver/functions/gte.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var gte = (a, b, loose) => compare(a, b, loose) >= 0;
@@ -8130,9 +8130,9 @@ var require_gte = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/lte.js
+// ../node_modules/semver/functions/lte.js
 var require_lte = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/lte.js"(exports2, module2) {
+  "../node_modules/semver/functions/lte.js"(exports2, module2) {
     "use strict";
     var compare = require_compare();
     var lte = (a, b, loose) => compare(a, b, loose) <= 0;
@@ -8140,9 +8140,9 @@ var require_lte = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/cmp.js
+// ../node_modules/semver/functions/cmp.js
 var require_cmp = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/cmp.js"(exports2, module2) {
+  "../node_modules/semver/functions/cmp.js"(exports2, module2) {
     "use strict";
     var eq = require_eq();
     var neq = require_neq();
@@ -8190,9 +8190,9 @@ var require_cmp = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/coerce.js
+// ../node_modules/semver/functions/coerce.js
 var require_coerce = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/coerce.js"(exports2, module2) {
+  "../node_modules/semver/functions/coerce.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var parse5 = require_parse();
@@ -8236,9 +8236,9 @@ var require_coerce = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/truncate.js
+// ../node_modules/semver/functions/truncate.js
 var require_truncate = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/truncate.js"(exports2, module2) {
+  "../node_modules/semver/functions/truncate.js"(exports2, module2) {
     "use strict";
     var parse5 = require_parse();
     var constants = require_constants();
@@ -8277,9 +8277,9 @@ var require_truncate = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/lrucache.js
+// ../node_modules/semver/internal/lrucache.js
 var require_lrucache = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/lrucache.js"(exports2, module2) {
+  "../node_modules/semver/internal/lrucache.js"(exports2, module2) {
     "use strict";
     var LRUCache = class {
       constructor() {
@@ -8315,9 +8315,9 @@ var require_lrucache = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/trim-comparator-whitespace.js
+// ../node_modules/semver/internal/trim-comparator-whitespace.js
 var require_trim_comparator_whitespace = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/internal/trim-comparator-whitespace.js"(exports2, module2) {
+  "../node_modules/semver/internal/trim-comparator-whitespace.js"(exports2, module2) {
     "use strict";
     var {
       MAX_LENGTH,
@@ -8506,9 +8506,9 @@ var require_trim_comparator_whitespace = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/classes/range.js
+// ../node_modules/semver/classes/range.js
 var require_range = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/classes/range.js"(exports2, module2) {
+  "../node_modules/semver/classes/range.js"(exports2, module2) {
     "use strict";
     var SPACE_CHARACTERS = /\s+/g;
     var Range = class _Range {
@@ -8891,9 +8891,9 @@ var require_range = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/classes/comparator.js
+// ../node_modules/semver/classes/comparator.js
 var require_comparator = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/classes/comparator.js"(exports2, module2) {
+  "../node_modules/semver/classes/comparator.js"(exports2, module2) {
     "use strict";
     var ANY = /* @__PURE__ */ Symbol("SemVer ANY");
     var Comparator = class _Comparator {
@@ -9004,9 +9004,9 @@ var require_comparator = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/satisfies.js
+// ../node_modules/semver/functions/satisfies.js
 var require_satisfies = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/functions/satisfies.js"(exports2, module2) {
+  "../node_modules/semver/functions/satisfies.js"(exports2, module2) {
     "use strict";
     var Range = require_range();
     var satisfies2 = (version2, range, options) => {
@@ -9021,9 +9021,9 @@ var require_satisfies = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/to-comparators.js
+// ../node_modules/semver/ranges/to-comparators.js
 var require_to_comparators = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/to-comparators.js"(exports2, module2) {
+  "../node_modules/semver/ranges/to-comparators.js"(exports2, module2) {
     "use strict";
     var Range = require_range();
     var toComparators = (range, options) => new Range(range, options).set.map((comp) => comp.map((c) => c.value).join(" ").trim().split(" "));
@@ -9031,9 +9031,9 @@ var require_to_comparators = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/max-satisfying.js
+// ../node_modules/semver/ranges/max-satisfying.js
 var require_max_satisfying = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/max-satisfying.js"(exports2, module2) {
+  "../node_modules/semver/ranges/max-satisfying.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Range = require_range();
@@ -9060,9 +9060,9 @@ var require_max_satisfying = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/min-satisfying.js
+// ../node_modules/semver/ranges/min-satisfying.js
 var require_min_satisfying = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/min-satisfying.js"(exports2, module2) {
+  "../node_modules/semver/ranges/min-satisfying.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Range = require_range();
@@ -9089,9 +9089,9 @@ var require_min_satisfying = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/min-version.js
+// ../node_modules/semver/ranges/min-version.js
 var require_min_version = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/min-version.js"(exports2, module2) {
+  "../node_modules/semver/ranges/min-version.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Range = require_range();
@@ -9148,9 +9148,9 @@ var require_min_version = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/valid.js
+// ../node_modules/semver/ranges/valid.js
 var require_valid2 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/valid.js"(exports2, module2) {
+  "../node_modules/semver/ranges/valid.js"(exports2, module2) {
     "use strict";
     var Range = require_range();
     var validRange2 = (range, options) => {
@@ -9164,9 +9164,9 @@ var require_valid2 = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/outside.js
+// ../node_modules/semver/ranges/outside.js
 var require_outside = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/outside.js"(exports2, module2) {
+  "../node_modules/semver/ranges/outside.js"(exports2, module2) {
     "use strict";
     var SemVer = require_semver();
     var Comparator = require_comparator();
@@ -9233,9 +9233,9 @@ var require_outside = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/gtr.js
+// ../node_modules/semver/ranges/gtr.js
 var require_gtr = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/gtr.js"(exports2, module2) {
+  "../node_modules/semver/ranges/gtr.js"(exports2, module2) {
     "use strict";
     var outside = require_outside();
     var gtr = (version2, range, options) => outside(version2, range, ">", options);
@@ -9243,9 +9243,9 @@ var require_gtr = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/ltr.js
+// ../node_modules/semver/ranges/ltr.js
 var require_ltr = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/ltr.js"(exports2, module2) {
+  "../node_modules/semver/ranges/ltr.js"(exports2, module2) {
     "use strict";
     var outside = require_outside();
     var ltr = (version2, range, options) => outside(version2, range, "<", options);
@@ -9253,9 +9253,9 @@ var require_ltr = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/intersects.js
+// ../node_modules/semver/ranges/intersects.js
 var require_intersects = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/intersects.js"(exports2, module2) {
+  "../node_modules/semver/ranges/intersects.js"(exports2, module2) {
     "use strict";
     var Range = require_range();
     var intersects = (r1, r2, options) => {
@@ -9267,9 +9267,9 @@ var require_intersects = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/simplify.js
+// ../node_modules/semver/ranges/simplify.js
 var require_simplify = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/simplify.js"(exports2, module2) {
+  "../node_modules/semver/ranges/simplify.js"(exports2, module2) {
     "use strict";
     var satisfies2 = require_satisfies();
     var compare = require_compare();
@@ -9317,9 +9317,9 @@ var require_simplify = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/subset.js
+// ../node_modules/semver/ranges/subset.js
 var require_subset = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/ranges/subset.js"(exports2, module2) {
+  "../node_modules/semver/ranges/subset.js"(exports2, module2) {
     "use strict";
     var Range = require_range();
     var Comparator = require_comparator();
@@ -9479,9 +9479,9 @@ var require_subset = __commonJS({
   }
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/index.js
+// ../node_modules/semver/index.js
 var require_semver2 = __commonJS({
-  "../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/semver/7.8.6/3986f8aea9d019c050dcfc8ab9caf3a0c9816c576efb51da6d68598294ec5b19/node_modules/semver/index.js"(exports2, module2) {
+  "../node_modules/semver/index.js"(exports2, module2) {
     "use strict";
     var internalRe = require_re();
     var constants = require_constants();
@@ -9593,7 +9593,6 @@ module.exports = __toCommonJS(stdin_exports);
 // src/shared/plugins/catalog/plugin-marketplace.ts
 var plugin_marketplace_exports = {};
 __export(plugin_marketplace_exports, {
-  OFFICIAL_GITHUB_ORGANIZATIONS: () => OFFICIAL_GITHUB_ORGANIZATIONS,
   OFFICIAL_MARKETPLACE_GIT_SOURCE: () => OFFICIAL_MARKETPLACE_GIT_SOURCE,
   OFFICIAL_MARKETPLACE_OWNER: () => OFFICIAL_MARKETPLACE_OWNER,
   OFFICIAL_MARKETPLACE_REPOSITORY: () => OFFICIAL_MARKETPLACE_REPOSITORY,
@@ -9626,7 +9625,7 @@ __export(plugin_marketplace_exports, {
   splitQualifiedPluginKey: () => splitQualifiedPluginKey
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/external.js
+// ../node_modules/zod/v4/classic/external.js
 var external_exports = {};
 __export(external_exports, {
   $brand: () => $brand,
@@ -9889,7 +9888,7 @@ __export(external_exports, {
   xor: () => xor
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/index.js
+// ../node_modules/zod/v4/core/index.js
 var core_exports2 = {};
 __export(core_exports2, {
   $ZodAny: () => $ZodAny,
@@ -10206,7 +10205,7 @@ __export(core_exports2, {
   withParser: () => withParser
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/util.js
+// ../node_modules/zod/v4/core/util.js
 var util_exports = {};
 __export(util_exports, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES,
@@ -11062,7 +11061,7 @@ function constantCatch(value) {
   return fn;
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/core.js
+// ../node_modules/zod/v4/core/core.js
 var _a;
 var NEVER = /* @__PURE__ */ Object.freeze({
   status: "aborted"
@@ -11184,7 +11183,7 @@ function config(newConfig) {
   return globalConfig;
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/errors.js
+// ../node_modules/zod/v4/core/errors.js
 function _getMessage() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -11376,7 +11375,7 @@ function prettifyError(error62) {
   return lines.join("\n");
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/parse.js
+// ../node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -11536,7 +11535,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
 };
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync($ZodRealError);
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/regexes.js
+// ../node_modules/zod/v4/core/regexes.js
 var regexes_exports = {};
 __export(regexes_exports, {
   anyString: () => anyString,
@@ -11708,7 +11707,7 @@ var sha512_hex = /^[0-9a-fA-F]{128}$/;
 var sha512_base64 = /* @__PURE__ */ fixedBase64(86, "==");
 var sha512_base64url = /* @__PURE__ */ fixedBase64url(86);
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/checks.js
+// ../node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a3;
   inst._zod ?? (inst._zod = {});
@@ -12184,7 +12183,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/doc.js
+// ../node_modules/zod/v4/core/doc.js
 var Doc = class {
   constructor(args = [], closed = {}) {
     this.content = [];
@@ -12225,14 +12224,14 @@ ${content.join("\n")}
   }
 };
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/versions.js
+// ../node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 6,
   patch: 7
 };
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/schemas.js
+// ../node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a3;
   inst ?? (inst = {});
@@ -14674,7 +14673,7 @@ function handleRefineResult(result, payload, input2, inst) {
   }
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/memoizer.js
+// ../node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -14951,7 +14950,7 @@ function isBackEdge(ctx, value) {
   return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/index.js
+// ../node_modules/zod/v4/locales/index.js
 var locales_exports = {};
 __export(locales_exports, {
   ar: () => ar_default,
@@ -15019,7 +15018,7 @@ __export(locales_exports, {
   zhTW: () => zh_TW_default
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ar.js
+// ../node_modules/zod/v4/locales/ar.js
 var error = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0641", verb: "\u0623\u0646 \u064A\u062D\u0648\u064A" },
@@ -15131,7 +15130,7 @@ function ar_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/az.js
+// ../node_modules/zod/v4/locales/az.js
 var error2 = () => {
   const Sizable = {
     string: { unit: "simvol", verb: "olmal\u0131d\u0131r" },
@@ -15242,7 +15241,7 @@ function az_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/be.js
+// ../node_modules/zod/v4/locales/be.js
 function getBelarusianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -15411,7 +15410,7 @@ function be_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/bg.js
+// ../node_modules/zod/v4/locales/bg.js
 var error4 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0430", verb: "\u0434\u0430 \u0441\u044A\u0434\u044A\u0440\u0436\u0430" },
@@ -15537,7 +15536,7 @@ function bg_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/bn.js
+// ../node_modules/zod/v4/locales/bn.js
 var error5 = () => {
   const Sizable = {
     string: { unit: "\u0985\u0995\u09CD\u09B7\u09B0", verb: "\u09A5\u09BE\u0995\u09A4\u09C7 \u09B9\u09AC\u09C7" },
@@ -15651,7 +15650,7 @@ function bn_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ca.js
+// ../node_modules/zod/v4/locales/ca.js
 var error6 = () => {
   const Sizable = {
     string: { unit: "car\xE0cters", verb: "contenir" },
@@ -15765,7 +15764,7 @@ function ca_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ckb.js
+// ../node_modules/zod/v4/locales/ckb.js
 var error7 = () => {
   const Sizable = {
     string: { unit: "\u067E\u06CC\u062A", verb: "\u0628\u06CE\u062A" },
@@ -15898,7 +15897,7 @@ function ckb_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/cs.js
+// ../node_modules/zod/v4/locales/cs.js
 var error8 = () => {
   const Sizable = {
     string: { unit: "znak\u016F", verb: "m\xEDt" },
@@ -16015,7 +16014,7 @@ function cs_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/da.js
+// ../node_modules/zod/v4/locales/da.js
 var error9 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "havde" },
@@ -16136,7 +16135,7 @@ function da_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/de.js
+// ../node_modules/zod/v4/locales/de.js
 var error10 = () => {
   const Sizable = {
     string: { unit: "Zeichen", verb: "zu haben" },
@@ -16250,7 +16249,7 @@ function de_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/el.js
+// ../node_modules/zod/v4/locales/el.js
 var error11 = () => {
   const Sizable = {
     string: { unit: "\u03C7\u03B1\u03C1\u03B1\u03BA\u03C4\u03AE\u03C1\u03B5\u03C2", verb: "\u03BD\u03B1 \u03AD\u03C7\u03B5\u03B9" },
@@ -16363,7 +16362,7 @@ function el_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/en.js
+// ../node_modules/zod/v4/locales/en.js
 var error12 = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -16488,7 +16487,7 @@ function en_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/eo.js
+// ../node_modules/zod/v4/locales/eo.js
 var error13 = () => {
   const Sizable = {
     string: { unit: "karaktrojn", verb: "havi" },
@@ -16603,7 +16602,7 @@ function eo_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/es.js
+// ../node_modules/zod/v4/locales/es.js
 var error14 = () => {
   const Sizable = {
     string: { unit: "caracteres", verb: "tener" },
@@ -16740,7 +16739,7 @@ function es_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/fa.js
+// ../node_modules/zod/v4/locales/fa.js
 var error15 = () => {
   const Sizable = {
     string: { unit: "\u06A9\u0627\u0631\u0627\u06A9\u062A\u0631", verb: "\u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F" },
@@ -16860,7 +16859,7 @@ function fa_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/fi.js
+// ../node_modules/zod/v4/locales/fi.js
 var error16 = () => {
   const Sizable = {
     string: { unit: "merkki\xE4", subject: "merkkijonon" },
@@ -16978,7 +16977,7 @@ function fi_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/fr.js
+// ../node_modules/zod/v4/locales/fr.js
 var error17 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -17108,7 +17107,7 @@ function fr_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/fr-CA.js
+// ../node_modules/zod/v4/locales/fr-CA.js
 var error18 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -17221,7 +17220,7 @@ function fr_CA_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/gu.js
+// ../node_modules/zod/v4/locales/gu.js
 var error19 = () => {
   const Sizable = {
     string: { unit: "\u0A85\u0A95\u0ACD\u0AB7\u0AB0", verb: "\u0AB9\u0ACB\u0AB5\u0ABE \u0A9C\u0ACB\u0A88\u0A8F" },
@@ -17335,7 +17334,7 @@ function gu_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/he.js
+// ../node_modules/zod/v4/locales/he.js
 var error20 = () => {
   const TypeNames = {
     string: { label: "\u05DE\u05D7\u05E8\u05D5\u05D6\u05EA", gender: "f" },
@@ -17537,7 +17536,7 @@ function he_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/hi.js
+// ../node_modules/zod/v4/locales/hi.js
 var error21 = () => {
   const Sizable = {
     string: { unit: "\u0905\u0915\u094D\u0937\u0930", verb: "\u0930\u0916\u0928\u0947 \u0915\u0947 \u0932\u093F\u090F" },
@@ -17649,7 +17648,7 @@ function hi_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/hr.js
+// ../node_modules/zod/v4/locales/hr.js
 var error22 = () => {
   const Sizable = {
     string: { unit: "znakova", verb: "imati" },
@@ -17776,7 +17775,7 @@ function hr_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/hu.js
+// ../node_modules/zod/v4/locales/hu.js
 var error23 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "legyen" },
@@ -17890,7 +17889,7 @@ function hu_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/hy.js
+// ../node_modules/zod/v4/locales/hy.js
 function getArmenianPlural(count, one, many) {
   return Math.abs(count) === 1 ? one : many;
 }
@@ -18049,7 +18048,7 @@ function hy_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/id.js
+// ../node_modules/zod/v4/locales/id.js
 var error25 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "memiliki" },
@@ -18161,7 +18160,7 @@ function id_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/is.js
+// ../node_modules/zod/v4/locales/is.js
 var error26 = () => {
   const Sizable = {
     string: { unit: "stafi", verb: "a\xF0 hafa" },
@@ -18276,7 +18275,7 @@ function is_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/it.js
+// ../node_modules/zod/v4/locales/it.js
 var error27 = () => {
   const Sizable = {
     string: { unit: "caratteri", verb: "avere" },
@@ -18390,7 +18389,7 @@ function it_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ja.js
+// ../node_modules/zod/v4/locales/ja.js
 var error28 = () => {
   const Sizable = {
     string: { unit: "\u6587\u5B57", verb: "\u3067\u3042\u308B" },
@@ -18503,7 +18502,7 @@ function ja_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ka.js
+// ../node_modules/zod/v4/locales/ka.js
 var error29 = () => {
   const Sizable = {
     string: { unit: "\u10E1\u10D8\u10DB\u10D1\u10DD\u10DA\u10DD", verb: "\u10E3\u10DC\u10D3\u10D0 \u10E8\u10D4\u10D8\u10EA\u10D0\u10D5\u10D3\u10D4\u10E1" },
@@ -18621,7 +18620,7 @@ function ka_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/km.js
+// ../node_modules/zod/v4/locales/km.js
 var error30 = () => {
   const Sizable = {
     string: { unit: "\u178F\u17BD\u17A2\u1780\u17D2\u179F\u179A", verb: "\u1782\u17BD\u179A\u1798\u17B6\u1793" },
@@ -18737,12 +18736,12 @@ function km_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/kh.js
+// ../node_modules/zod/v4/locales/kh.js
 function kh_default() {
   return km_default();
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/kn.js
+// ../node_modules/zod/v4/locales/kn.js
 var error31 = () => {
   const Sizable = {
     string: { unit: "\u0C85\u0C95\u0CCD\u0CB7\u0CB0\u0C97\u0CB3\u0CC1", verb: "\u0CB9\u0CCA\u0C82\u0CA6\u0CB2\u0CC1" },
@@ -18858,7 +18857,7 @@ function kn_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ko.js
+// ../node_modules/zod/v4/locales/ko.js
 var error32 = () => {
   const Sizable = {
     string: { unit: "\uBB38\uC790", verb: "to have" },
@@ -18975,7 +18974,7 @@ function ko_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/lt.js
+// ../node_modules/zod/v4/locales/lt.js
 var capitalizeFirstCharacter = (text4) => {
   return text4.charAt(0).toUpperCase() + text4.slice(1);
 };
@@ -19183,7 +19182,7 @@ function lt_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/mk.js
+// ../node_modules/zod/v4/locales/mk.js
 var error34 = () => {
   const Sizable = {
     string: { unit: "\u0437\u043D\u0430\u0446\u0438", verb: "\u0434\u0430 \u0438\u043C\u0430\u0430\u0442" },
@@ -19298,7 +19297,7 @@ function mk_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ms.js
+// ../node_modules/zod/v4/locales/ms.js
 var error35 = () => {
   const Sizable = {
     string: { unit: "aksara", verb: "mempunyai" },
@@ -19411,7 +19410,7 @@ function ms_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ne.js
+// ../node_modules/zod/v4/locales/ne.js
 var error36 = () => {
   const Sizable = {
     string: { unit: "\u0905\u0915\u094D\u0937\u0930", verb: "\u0939\u0941\u0928\u0941\u092A\u0930\u094D\u091B" },
@@ -19523,7 +19522,7 @@ function ne_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/nl.js
+// ../node_modules/zod/v4/locales/nl.js
 var error37 = () => {
   const Sizable = {
     string: { unit: "tekens", verb: "heeft" },
@@ -19639,7 +19638,7 @@ function nl_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/nn.js
+// ../node_modules/zod/v4/locales/nn.js
 var error38 = () => {
   const Sizable = {
     string: { unit: "teikn", verb: "\xE5 ha" },
@@ -19753,7 +19752,7 @@ function nn_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/no.js
+// ../node_modules/zod/v4/locales/no.js
 var error39 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "\xE5 ha" },
@@ -19867,7 +19866,7 @@ function no_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ota.js
+// ../node_modules/zod/v4/locales/ota.js
 var error40 = () => {
   const Sizable = {
     string: { unit: "harf", verb: "olmal\u0131d\u0131r" },
@@ -19982,7 +19981,7 @@ function ota_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ps.js
+// ../node_modules/zod/v4/locales/ps.js
 var error41 = () => {
   const Sizable = {
     string: { unit: "\u062A\u0648\u06A9\u064A", verb: "\u0648\u0644\u0631\u064A" },
@@ -20102,7 +20101,7 @@ function ps_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/pl.js
+// ../node_modules/zod/v4/locales/pl.js
 var error42 = () => {
   const Sizable = {
     string: { unit: "znak\xF3w", verb: "mie\u0107" },
@@ -20217,7 +20216,7 @@ function pl_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/pt.js
+// ../node_modules/zod/v4/locales/pt.js
 var error43 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -20361,7 +20360,7 @@ function pt_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/pt-BR.js
+// ../node_modules/zod/v4/locales/pt-BR.js
 var error44 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -20506,7 +20505,7 @@ function pt_BR_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ro.js
+// ../node_modules/zod/v4/locales/ro.js
 var error45 = () => {
   const Sizable = {
     string: { unit: "caractere", verb: "s\u0103 aib\u0103" },
@@ -20629,7 +20628,7 @@ function ro_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ru.js
+// ../node_modules/zod/v4/locales/ru.js
 function getRussianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -20798,7 +20797,7 @@ function ru_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/sk.js
+// ../node_modules/zod/v4/locales/sk.js
 var error47 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "ma\u0165" },
@@ -20915,7 +20914,7 @@ function sk_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/sl.js
+// ../node_modules/zod/v4/locales/sl.js
 var error48 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "imeti" },
@@ -21030,7 +21029,7 @@ function sl_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/sv.js
+// ../node_modules/zod/v4/locales/sv.js
 var error49 = () => {
   const Sizable = {
     string: { unit: "tecken", verb: "att ha" },
@@ -21146,7 +21145,7 @@ function sv_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ta.js
+// ../node_modules/zod/v4/locales/ta.js
 var error50 = () => {
   const Sizable = {
     string: { unit: "\u0B8E\u0BB4\u0BC1\u0BA4\u0BCD\u0BA4\u0BC1\u0B95\u0BCD\u0B95\u0BB3\u0BCD", verb: "\u0B95\u0BCA\u0BA3\u0BCD\u0B9F\u0BBF\u0BB0\u0BC1\u0B95\u0BCD\u0B95 \u0BB5\u0BC7\u0BA3\u0BCD\u0B9F\u0BC1\u0BAE\u0BCD" },
@@ -21262,7 +21261,7 @@ function ta_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/tg.js
+// ../node_modules/zod/v4/locales/tg.js
 var error51 = () => {
   const Sizable = {
     string: { unit: "\u0430\u043B\u043E\u043C\u0430\u0442", verb: "\u0434\u043E\u0448\u0442\u0430 \u0431\u043E\u0448\u0430\u0434" },
@@ -21379,7 +21378,7 @@ function tg_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/th.js
+// ../node_modules/zod/v4/locales/th.js
 var error52 = () => {
   const Sizable = {
     string: { unit: "\u0E15\u0E31\u0E27\u0E2D\u0E31\u0E01\u0E29\u0E23", verb: "\u0E04\u0E27\u0E23\u0E21\u0E35" },
@@ -21495,7 +21494,7 @@ function th_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/tk.js
+// ../node_modules/zod/v4/locales/tk.js
 var error53 = () => {
   const Sizable = {
     string: { unit: "simwol", verb: "bolmaly" },
@@ -21603,7 +21602,7 @@ function tk_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/tr.js
+// ../node_modules/zod/v4/locales/tr.js
 var error54 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "olmal\u0131" },
@@ -21714,7 +21713,7 @@ function tr_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/uk.js
+// ../node_modules/zod/v4/locales/uk.js
 var error55 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0456\u0432", verb: "\u043C\u0430\u0442\u0438\u043C\u0435" },
@@ -21828,12 +21827,12 @@ function uk_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ua.js
+// ../node_modules/zod/v4/locales/ua.js
 function ua_default() {
   return uk_default();
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/ur.js
+// ../node_modules/zod/v4/locales/ur.js
 var error56 = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0648\u0641", verb: "\u06C1\u0648\u0646\u0627" },
@@ -21949,7 +21948,7 @@ function ur_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/uz.js
+// ../node_modules/zod/v4/locales/uz.js
 var error57 = () => {
   const Sizable = {
     string: { unit: "belgi", verb: "bo\u2018lishi kerak" },
@@ -22063,7 +22062,7 @@ function uz_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/vi.js
+// ../node_modules/zod/v4/locales/vi.js
 var error58 = () => {
   const Sizable = {
     string: { unit: "k\xFD t\u1EF1", verb: "c\xF3" },
@@ -22177,7 +22176,7 @@ function vi_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/zh-CN.js
+// ../node_modules/zod/v4/locales/zh-CN.js
 var error59 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u7B26", verb: "\u5305\u542B" },
@@ -22292,7 +22291,7 @@ function zh_CN_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/zh-TW.js
+// ../node_modules/zod/v4/locales/zh-TW.js
 var error60 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u5143", verb: "\u64C1\u6709" },
@@ -22405,7 +22404,7 @@ function zh_TW_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/locales/yo.js
+// ../node_modules/zod/v4/locales/yo.js
 var error61 = () => {
   const Sizable = {
     string: { unit: "\xE0mi", verb: "n\xED" },
@@ -22518,7 +22517,7 @@ function yo_default() {
   };
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/registries.js
+// ../node_modules/zod/v4/core/registries.js
 var _a2;
 var $output = /* @__PURE__ */ Symbol("ZodOutput");
 var $input = /* @__PURE__ */ Symbol("ZodInput");
@@ -22568,7 +22567,7 @@ function registry() {
 (_a2 = globalThis).__zod_globalRegistry ?? (_a2.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/compile.js
+// ../node_modules/zod/v4/core/compile.js
 var INVALID = /* @__PURE__ */ Symbol.for("zod.compile.invalid");
 var FALLBACK_FLAG = /* @__PURE__ */ Symbol.for("zod.compile.fallback");
 var ZodCompileAsyncError = class extends Error {
@@ -24178,7 +24177,7 @@ function generateTransformCheck(doc, ctx, schema, accessor) {
   return accessor;
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/api.js
+// ../node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -25237,7 +25236,7 @@ function _stringFormat(Class2, format, fnOrRegex, _params = {}) {
   return inst;
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/to-json-schema.js
+// ../node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -25767,7 +25766,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
   return finalize(ctx, schema);
 };
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/json-schema-processors.js
+// ../node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
   if (agg[key] === void 0 || value > agg[key])
     agg[key] = value;
@@ -26515,7 +26514,7 @@ function toJSONSchema(input2, params) {
   return finalize(ctx, input2);
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/json-schema-generator.js
+// ../node_modules/zod/v4/core/json-schema-generator.js
 var JSONSchemaGenerator = class {
   /** @deprecated Access via ctx instead */
   get metadataRegistry() {
@@ -26593,10 +26592,10 @@ var JSONSchemaGenerator = class {
   }
 };
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/json-schema.js
+// ../node_modules/zod/v4/core/json-schema.js
 var json_schema_exports = {};
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/schemas.js
+// ../node_modules/zod/v4/classic/schemas.js
 var schemas_exports2 = {};
 __export(schemas_exports2, {
   ZodAny: () => ZodAny,
@@ -26777,7 +26776,7 @@ __export(schemas_exports2, {
   xor: () => xor
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/checks.js
+// ../node_modules/zod/v4/classic/checks.js
 var checks_exports2 = {};
 __export(checks_exports2, {
   endsWith: () => _endsWith,
@@ -26812,7 +26811,7 @@ __export(checks_exports2, {
   uppercase: () => _uppercase
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/errors.js
+// ../node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -26858,7 +26857,7 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, void 0
   Parent: Error
 });
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/parse.js
+// ../node_modules/zod/v4/classic/parse.js
 var parse2 = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync2 = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse2 = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -26872,7 +26871,7 @@ var safeDecode2 = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync2 = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync2 = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/schemas.js
+// ../node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
   if (!globalConfig.localeError)
     config(en_default());
@@ -28337,7 +28336,7 @@ function preprocess(fn, schema) {
   });
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/compat.js
+// ../node_modules/zod/v4/classic/compat.js
 var ZodIssueCode = {
   invalid_type: "invalid_type",
   too_big: "too_big",
@@ -28363,7 +28362,7 @@ var ZodFirstPartyTypeKind;
 /* @__PURE__ */ (function(ZodFirstPartyTypeKind2) {
 })(ZodFirstPartyTypeKind || (ZodFirstPartyTypeKind = {}));
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/iso.js
+// ../node_modules/zod/v4/classic/iso.js
 var iso_exports = {};
 __export(iso_exports, {
   ZodISODate: () => ZodISODate,
@@ -28388,7 +28387,7 @@ function duration2(params) {
   return _isoDuration(ZodISODuration, params);
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/from-json-schema.js
+// ../node_modules/zod/v4/classic/from-json-schema.js
 var z = {
   ...schemas_exports2,
   ...checks_exports2,
@@ -29121,7 +29120,7 @@ function fromJSONSchema(schema, params) {
   return convertSchema(normalized, ctx);
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/core/visit.js
+// ../node_modules/zod/v4/core/visit.js
 var RESOLVING = /* @__PURE__ */ Symbol("z.visit/resolving");
 function visit(schema, fnOrHandlers) {
   const fn = typeof fnOrHandlers === "function" ? fnOrHandlers : (node2, rewritten) => {
@@ -29276,7 +29275,7 @@ function visit(schema, fnOrHandlers) {
   return run(schema);
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/deep-partial.js
+// ../node_modules/zod/v4/classic/deep-partial.js
 function deepPartial(schema) {
   return visit(schema, {
     object: (s) => s.partial(),
@@ -29288,7 +29287,7 @@ function deepPartial(schema) {
   });
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/in-out.js
+// ../node_modules/zod/v4/classic/in-out.js
 function withChecks(side, checks) {
   if (!checks?.length)
     return side;
@@ -29318,7 +29317,7 @@ function output(schema) {
   });
 }
 
-// ../../../../../../../../Users/ailtoncardozo/Library/pnpm/store/v11/links/@/zod/4.6.7/4c9f15c99caaca8b83ba8ab68f247a75121c86fb7e498876ed36daccd0f3d3ce/node_modules/zod/v4/classic/coerce.js
+// ../node_modules/zod/v4/classic/coerce.js
 var coerce_exports = {};
 __export(coerce_exports, {
   bigint: () => bigint3,
@@ -29454,6 +29453,7 @@ __export(plugin_manifest_exports, {
   PLUGIN_ID_MAX_LENGTH: () => PLUGIN_ID_MAX_LENGTH,
   PLUGIN_MANIFEST_FILENAME: () => PLUGIN_MANIFEST_FILENAME,
   PLUGIN_PANEL_LIMIT: () => PLUGIN_PANEL_LIMIT,
+  borderEngineRangeSchema: () => borderEngineRangeSchema,
   isPluginPanelTabKey: () => isPluginPanelTabKey,
   isQualifiedPluginKey: () => isQualifiedPluginKey,
   isSafePluginId: () => isSafePluginId,
@@ -29464,12 +29464,11 @@ __export(plugin_manifest_exports, {
   pluginManifestV2Object: () => pluginManifestV2Object,
   pluginPanelTabKey: () => pluginPanelTabKey,
   qualifiedPluginKey: () => qualifiedPluginKey,
-  satisfiesUnityEngineRange: () => satisfiesUnityEngineRange,
-  unityEngineRangeSchema: () => unityEngineRangeSchema
+  satisfiesBorderEngineRange: () => satisfiesBorderEngineRange
 });
 
 // src/shared/plugins/manifest/plugin-engine-floor-keys.ts
-var PLUGIN_ENUM_SINCE_KEY = "x-unity-enum-since";
+var PLUGIN_ENUM_SINCE_KEY = "x-border-enum-since";
 
 // src/shared/plugins/workers/plugin-host-method-spec.ts
 var ALL_SURFACES = ["worker", "panel", "editor"];
@@ -29539,52 +29538,56 @@ function pluginPathFieldDoc(description, since, examples) {
   return pluginFieldDoc(`${description} ${PLUGIN_PATH_RUNTIME_RULES}`, since, examples);
 }
 function pluginFieldDoc(description, since, examples) {
-  return examples ? { description, "x-unity-since": since, examples: [...examples] } : { description, "x-unity-since": since };
+  return examples ? { description, "x-border-since": since, examples: [...examples] } : { description, "x-border-since": since };
 }
 
-// src/shared/unity/branding/product-identity.json
+// src/shared/border/branding/product-identity.json
 var product_identity_default = {
-  name: "Unity",
+  name: "Border",
   nativeHelpers: {
-    "computer-use-macos": "unity-computer-use-macos",
-    "notification-status": "unity-notification-status",
-    "keyboard-layout": "unity-keyboard-layout",
-    "process-footprint": "unity-process-footprint",
-    "socket-owner": "unity-socket-owner",
-    "wayland-clipboard": "unity-wayland-clipboard"
+    "computer-use-macos": "border-computer-use-macos",
+    "notification-status": "border-notification-status",
+    "keyboard-layout": "border-keyboard-layout",
+    "process-footprint": "border-process-footprint",
+    "socket-owner": "border-socket-owner",
+    "wayland-clipboard": "border-wayland-clipboard"
   },
   nativeAddons: {
-    menu_dead_key: "unity_menu_dead_key",
-    shipit_scheduling: "unity_shipit_scheduling",
-    windows_registry: "unity_windows_registry"
+    menu_dead_key: "border_menu_dead_key",
+    shipit_scheduling: "border_shipit_scheduling",
+    windows_registry: "border_windows_registry"
   },
-  appId: "com.forge.unity",
-  command: "weunity",
-  executableName: "weunity",
+  appId: "com.forge.border",
+  command: "border",
+  executableName: "border",
   publisher: "Orbty",
-  devCommand: "weunity-dev",
-  ideCommand: "weunity-ide",
-  commandAlias: "unity",
-  stateDirectory: ".weunity",
-  remoteInstallDirectory: ".weunity-remote",
-  relaySocketDirPrefix: "/tmp/.weunity-relay-",
-  updateFeed: { repo: "orbty-ai/unity-releases", private: false },
+  devCommand: "border-dev",
+  ideCommand: "border-ide",
+  commandAlias: "",
+  stateDirectory: ".border",
+  remoteInstallDirectory: ".border-remote",
+  relaySocketDirPrefix: "/tmp/.border-relay-",
+  updateFeed: null,
   macTeamId: "9N833MQ38K",
-  publicLinks: { website: null, source: "https://github.com/orbty-ai/unity", social: null },
-  userDataDirectory: "weunity",
-  devProfileDirectory: "weunity-dev",
-  devWorktreeProfilesDirectory: "weunity-dev-wt",
-  envPrefix: "UNITY_",
-  urlScheme: "weunity",
-  devDisplayName: "Unity Dev",
-  devDockTitlePrefix: "Unity",
-  computerUseAppName: "Unity Computer Use",
-  terminalHostAppName: "Unity Agents",
-  runtimeMetadataFile: "weunity-runtime.json",
-  serveServiceName: "unity-serve",
-  serverDaemonName: "unityd",
-  providerExecName: "unity-provider-exec",
-  serviceDomain: "weunity.dev",
+  publicLinks: {
+    website: null,
+    source: "https://github.com/border-dev/border",
+    social: null
+  },
+  userDataDirectory: "border",
+  devProfileDirectory: "border-dev",
+  devWorktreeProfilesDirectory: "border-dev-wt",
+  envPrefix: "BORDER_",
+  urlScheme: "border",
+  devDisplayName: "Border Dev",
+  devDockTitlePrefix: "Border",
+  computerUseAppName: "Border Computer Use",
+  terminalHostAppName: "Border Agents",
+  runtimeMetadataFile: "border-runtime.json",
+  serveServiceName: "border-serve",
+  serverDaemonName: "borderd",
+  providerExecName: "border-provider-exec",
+  serviceDomain: "border.dev",
   serviceBackends: {
     site: false,
     whatsNew: false,
@@ -29599,27 +29602,27 @@ var product_identity_default = {
   },
   agentModelRequirementsUrl: null,
   mobile: {
-    appId: "com.forge.unity.mobile",
-    androidPackage: "com.forge.unity.mobile",
+    appId: "com.forge.border.mobile",
+    androidPackage: "com.forge.border.mobile",
     appStoreId: null,
     androidApkPublished: false,
     onGooglePlay: false,
     pushProject: null
   },
   bundleIds: {
-    helper: "forge.unity.helper",
-    dev: "forge.unity.dev",
-    devHelper: "forge.unity.dev.helper",
-    local: "forge.unity.local",
-    localHelper: "forge.unity.local.helper",
-    computerUse: "forge.unity.computer-use",
-    terminalHost: "forge.unity.terminal-host",
-    terminalJobLabelPrefix: "com.forge.unity.terminal",
-    serveLaunchdLabelPrefix: "com.forge.unity.serve"
+    helper: "forge.border.helper",
+    dev: "forge.border.dev",
+    devHelper: "forge.border.dev.helper",
+    local: "forge.border.local",
+    localHelper: "forge.border.local.helper",
+    computerUse: "forge.border.computer-use",
+    terminalHost: "forge.border.terminal-host",
+    terminalJobLabelPrefix: "com.forge.border.terminal",
+    serveLaunchdLabelPrefix: "com.forge.border.serve"
   }
 };
 
-// src/shared/unity/branding/product-identity.ts
+// src/shared/border/branding/product-identity.ts
 var PRODUCT_PUBLIC_LINKS = product_identity_default.publicLinks;
 var PRODUCT_NAME = product_identity_default.name;
 var PRODUCT_APP_ID = product_identity_default.appId;
@@ -29726,10 +29729,10 @@ function canonicalizeCapability(capability) {
 }
 
 // src/shared/plugins/manifest/plugin-manifest-engine-range.ts
-var unityEngineRangeSchema = lazyZodSchema(
+var borderEngineRangeSchema = lazyZodSchema(
   () => external_exports.string().max(64).regex(/^>=\d+\.\d+\.\d+$/, 'must be a ">=x.y.z" version range')
 );
-function satisfiesUnityEngineRange(hostVersion, range) {
+function satisfiesBorderEngineRange(hostVersion, range) {
   const minimum = range.slice(2);
   const parse5 = (value) => value.split(/[-+]/)[0].split(".").map((part) => Number.parseInt(part, 10) || 0);
   const host = parse5(hostVersion);
@@ -29886,7 +29889,7 @@ var pluginCommandContributionSchema = external_exports.object({
   }),
   action: pluginCommandIdSchema.optional().meta({
     ...pluginFieldDoc(
-      "Built-in Unity action this command runs. A command with an action is declarative and never starts the plugin worker; one without needs `main`.",
+      "Built-in Border action this command runs. A command with an action is declarative and never starts the plugin worker; one without needs `main`.",
       PLUGIN_SCHEMA_SINCE_V1,
       ["view.tasks"]
     ),
@@ -29896,7 +29899,7 @@ var pluginCommandContributionSchema = external_exports.object({
   }),
   replaces: pluginCommandIdSchema.optional().meta({
     ...pluginFieldDoc(
-      "Built-in Unity action this worker command runs in place of, from its shortcut, the palette or a menu. To also run Unity\u2019s own, the command calls `commands.run` with the action (`workspace:write`); that never reaches a replacement. If the worker fails or takes over 2 s, Unity runs its own. The person sees it before approving and can turn it off in Settings; when two plugins replace one action, the one installed first does.",
+      "Built-in Border action this worker command runs in place of, from its shortcut, the palette or a menu. To also run Border\u2019s own, the command calls `commands.run` with the action (`workspace:write`); that never reaches a replacement. If the worker fails or takes over 2 s, Border runs its own. The person sees it before approving and can turn it off in Settings; when two plugins replace one action, the one installed first does.",
       PLUGIN_COMMAND_REPLACES_SINCE,
       ["view.tasks"]
     ),
@@ -31047,7 +31050,7 @@ var KEYBINDING_DEFINITION_CORE_4 = [
       linux: [],
       win32: []
     },
-    // Why: macOS uses Shift+Space as an input-source shortcut; Unity otherwise rejects Shift-only bindings to avoid stealing typed text.
+    // Why: macOS uses Shift+Space as an input-source shortcut; Border otherwise rejects Shift-only bindings to avoid stealing typed text.
     allowShiftOnlyKeybindings: true
   },
   {
@@ -31475,7 +31478,7 @@ var pluginLanguagePackContributionSchema = lazyZodSchema(
   () => external_exports.object({
     locale: pluginLocaleIdSchema.meta(
       pluginFieldDoc(
-        "BCP 47 locale the pack translates Unity into. Each locale appears once, ignoring case.",
+        "BCP 47 locale the pack translates Border into. Each locale appears once, ignoring case.",
         PLUGIN_SCHEMA_SINCE_V1,
         ["pt-BR"]
       )
@@ -31505,7 +31508,7 @@ var pluginKeybindingContributionSchema = lazyZodSchema(
     ),
     key: external_exports.string().min(1).max(128).meta(
       pluginFieldDoc(
-        "Key chord Unity recognizes, such as `Mod+Shift+K`. `Mod` is Cmd on macOS and Ctrl elsewhere. Each chord may be bound once on every platform.",
+        "Key chord Border recognizes, such as `Mod+Shift+K`. `Mod` is Cmd on macOS and Ctrl elsewhere. Each chord may be bound once on every platform.",
         PLUGIN_SCHEMA_SINCE_V1,
         ["Mod+Shift+K"]
       )
@@ -31662,7 +31665,7 @@ var pluginFontContributionSchema = external_exports.object({
     "must be 1-48 ASCII letters, digits, spaces, dots, dashes or underscores"
   ).meta(
     pluginFieldDoc(
-      "Family name shown in the font pickers. Unity adds the plugin id, so a plugin font never replaces an installed or built-in font of the same name.",
+      "Family name shown in the font pickers. Border adds the plugin id, so a plugin font never replaces an installed or built-in font of the same name.",
       SINCE,
       ["Geist"]
     )
@@ -31706,7 +31709,7 @@ function prepareFontFallbacks(fallbacks) {
 }
 
 // src/shared/styles/monospace-font-family.ts
-var BUNDLED_SYMBOLS_FONT_FAMILY = "Unity Nerd Font Symbols";
+var BUNDLED_SYMBOLS_FONT_FAMILY = "Border Nerd Font Symbols";
 var FALLBACK_FONTS = [
   "SF Mono",
   "Menlo",
@@ -31729,15 +31732,15 @@ var PLUGIN_EDITOR_TYPOGRAPHY_SINCE = "1.4.257";
 var FONT_FAMILY_MAX = 8 * 1024;
 var pluginEditorTypographySchema = lazyZodSchema(
   () => external_exports.object({
-    /** The font family Unity gives its file editor, as configured (the terminal font when unset). */
+    /** The font family Border gives its file editor, as configured (the terminal font when unset). */
     fontFamily: external_exports.string().min(1).max(FONT_FAMILY_MAX),
-    /** The same family as a full CSS `font-family` stack, with Unity's monospace fallbacks. */
+    /** The same family as a full CSS `font-family` stack, with Border's monospace fallbacks. */
     cssFontFamily: external_exports.string().min(1).max(FONT_FAMILY_MAX),
     /** Pixels, with the editor zoom applied. */
     fontSize: external_exports.number().finite().positive(),
     /** A CSS `font-weight`: `normal`, or `100` to `900`. */
     fontWeight: external_exports.string().min(1).max(16),
-    /** Pixels; 0 when Unity leaves line spacing automatic. */
+    /** Pixels; 0 when Border leaves line spacing automatic. */
     lineHeight: external_exports.number().finite().nonnegative(),
     fontLigatures: external_exports.boolean(),
     wordWrap: external_exports.enum(["on", "off"]),
@@ -31746,7 +31749,7 @@ var pluginEditorTypographySchema = lazyZodSchema(
 );
 var PLUGIN_EDITOR_TYPOGRAPHY_API = {
   "editor.readTypography": spec({
-    summary: "The font family, size, weight, line height, ligatures, word wrap and minimap Unity's file editor uses now, editor zoom included. `editor.typography.changed` reports each change after.",
+    summary: "The font family, size, weight, line height, ligatures, word wrap and minimap Border's file editor uses now, editor zoom included. `editor.typography.changed` reports each change after.",
     since: 6,
     scope: "desktop",
     capability: null,
@@ -31818,18 +31821,18 @@ var PLUGIN_HOOK_SINCE = {
 };
 var pluginHookContributionSchema = external_exports.object({
   event: external_exports.enum(PLUGIN_HOOK_NAMES).meta({
-    ...pluginFieldDoc("Hook the worker handles with `weunity.hooks.on`.", PLUGIN_HOOKS_SINCE),
+    ...pluginFieldDoc("Hook the worker handles with `border.hooks.on`.", PLUGIN_HOOKS_SINCE),
     [PLUGIN_ENUM_SINCE_KEY]: PLUGIN_HOOK_SINCE
   }),
   onError: external_exports.enum(["pass", "deny"]).optional().meta(
     pluginFieldDoc(
-      "What Unity does when this plugin's hook throws, times out, crashes or does not start: `pass` (the default) carries on as if it passed; `deny` refuses the action, naming the plugin, so a guard fails closed. Ignored for hooks that only observe.",
+      "What Border does when this plugin's hook throws, times out, crashes or does not start: `pass` (the default) carries on as if it passed; `deny` refuses the action, naming the plugin, so a guard fails closed. Ignored for hooks that only observe.",
       PLUGIN_HOOKS_SINCE
     )
   )
 }).strict().meta({
   id: "HookContribution",
-  description: "A hook Unity runs through the worker before (or after) it acts. Requires `main` and the `trusted-worker` execution profile."
+  description: "A hook Border runs through the worker before (or after) it acts. Requires `main` and the `trusted-worker` execution profile."
 });
 
 // src/shared/plugins/images/plugin-image-fields.ts
@@ -31909,7 +31912,7 @@ var pluginManifestImageFields = {
         pluginFieldDoc("Short caption under the screenshot.", NEXT, ["Gleam in the editor"])
       ),
       theme: external_exports.enum(["light", "dark"]).optional().meta(
-        pluginFieldDoc("Show this screenshot only with a light or dark Unity theme.", NEXT)
+        pluginFieldDoc("Show this screenshot only with a light or dark Border theme.", NEXT)
       )
     }).meta({ id: "Screenshot", description: "One screenshot of the plugin in use." })
   ).max(PLUGIN_SCREENSHOT_LIMIT).optional().meta(
@@ -31929,7 +31932,7 @@ var catalogImageSchema = lazyZodSchema(
       ])
     ),
     alt: altSchema,
-    sha256: external_exports.string().regex(/^[0-9a-f]{64}$/, "must be a lowercase SHA-256 hex digest").meta(pluginFieldDoc("SHA-256 of the file's bytes; Unity refuses bytes that differ.", NEXT)),
+    sha256: external_exports.string().regex(/^[0-9a-f]{64}$/, "must be a lowercase SHA-256 hex digest").meta(pluginFieldDoc("SHA-256 of the file's bytes; Border refuses bytes that differ.", NEXT)),
     width: external_exports.number().int().min(1).max(4096).meta(pluginFieldDoc("Width in pixels.", NEXT, [1600])),
     height: external_exports.number().int().min(1).max(4096).meta(pluginFieldDoc("Height in pixels.", NEXT, [1e3]))
   }).meta({ id: "CatalogImage", description: "An image stored in the catalog repository." })
@@ -31942,7 +31945,7 @@ var pluginCatalogImagesSchema = lazyZodSchema(() => {
     screenshots: external_exports.array(catalogImage).max(PLUGIN_SCREENSHOT_LIMIT).optional().meta(pluginFieldDoc(`Screenshots, at most ${PLUGIN_SCREENSHOT_LIMIT}.`, NEXT))
   }).meta({
     id: "CatalogImages",
-    description: `Images extracted from the release by catalog CI, which re-encodes them and strips metadata. Same rules as the manifest: icon ${imageRuleText("icon")} Cover ${imageRuleText("cover")} Screenshots ${imageRuleText("screenshot")} Images must not imitate Unity's trust badges.`
+    description: `Images extracted from the release by catalog CI, which re-encodes them and strips metadata. Same rules as the manifest: icon ${imageRuleText("icon")} Cover ${imageRuleText("cover")} Screenshots ${imageRuleText("screenshot")} Images must not imitate Border's trust badges.`
   });
 });
 
@@ -31979,14 +31982,14 @@ var pluginCustomEditorContributionSchema = external_exports.object({
   }),
   entry: pluginRelativePathSchema.meta(
     pluginPathFieldDoc(
-      `HTML file rendered inside an editor frame, like a panel, or a \`.ts\`/\`.tsx\` module that Unity transpiles and loads in a generated page (needs \`engines.weunity\` \`>=${PLUGIN_SOURCE_MODULES_SINCE}\`). It receives the open document and posts edits back; it never gets a file path or file system. It is trusted code: install editors you trust.`,
+      `HTML file rendered inside an editor frame, like a panel, or a \`.ts\`/\`.tsx\` module that Border transpiles and loads in a generated page (needs \`engines.border\` \`>=${PLUGIN_SOURCE_MODULES_SINCE}\`). It receives the open document and posts edits back; it never gets a file path or file system. It is trusted code: install editors you trust.`,
       PLUGIN_MANIFEST_V2_SINCE,
       ["editor/index.html"]
     )
   ),
   priority: external_exports.enum(PLUGIN_CUSTOM_EDITOR_PRIORITIES).optional().meta(
     pluginFieldDoc(
-      "`default` (the default) opens matching files in this editor; `option` only offers it in the view toggle, so files open in Source. Files Unity opens itself (such as `.json`, `.ts`, `.md`, `.csv`, `.yaml`, lockfiles and `.env` files) always behave as `option`; a longer suffix such as `.sketch.json` is not one of them and opens by default.",
+      "`default` (the default) opens matching files in this editor; `option` only offers it in the view toggle, so files open in Source. Files Border opens itself (such as `.json`, `.ts`, `.md`, `.csv`, `.yaml`, lockfiles and `.env` files) always behave as `option`; a longer suffix such as `.sketch.json` is not one of them and opens by default.",
       PLUGIN_MANIFEST_V2_SINCE,
       ["default"]
     )
@@ -32000,7 +32003,7 @@ var pluginCustomEditorContributionSchema = external_exports.object({
   ),
   frame: external_exports.enum(PLUGIN_CUSTOM_EDITOR_FRAMES).optional().meta(
     pluginFieldDoc(
-      "`any` (the default) runs in whatever frame the client gives. `isolated` runs only in the desktop app's isolated frame, never the browser-client fallback: browser clients, and desktop with isolated frames switched off, open the file in Source with a notice that the editor needs the Unity desktop app.",
+      "`any` (the default) runs in whatever frame the client gives. `isolated` runs only in the desktop app's isolated frame, never the browser-client fallback: browser clients, and desktop with isolated frames switched off, open the file in Source with a notice that the editor needs the Border desktop app.",
       PLUGIN_EDITOR_FRAME_SINCE,
       ["isolated"]
     )
@@ -32215,7 +32218,7 @@ var pluginPanelPathIconSchema = external_exports.strictObject({
   mode: external_exports.enum(PLUGIN_PANEL_PATH_ICON_MODES).optional().meta({
     description: `\`stroke\` (default) draws the outline 2 units wide with round caps and joins, like Lucide, which suits a viewBox of about 24; validation warns above ${PLUGIN_PANEL_PATH_ICON_STROKE_VIEW_BOX_MAX}. \`fill\` fills the shape.`
   })
-}).meta({ "x-unity-since": PLUGIN_PANEL_PATH_ICON_SINCE });
+}).meta({ "x-border-since": PLUGIN_PANEL_PATH_ICON_SINCE });
 function resolvePluginPanelPathIcon(value) {
   const parsed = pluginPanelPathIconSchema.safeParse(value);
   if (!parsed.success) {
@@ -32334,7 +32337,7 @@ var pluginPanelContributionSchema = external_exports.object({
   ),
   icon: pluginPanelIconSchema.optional().meta({
     ...pluginFieldDoc(
-      `Icon shown in the right-sidebar activity bar. Defaults to \`puzzle\`. Either a built-in name, or (manifest format 2, needs \`engines.weunity\` \`>=${PLUGIN_PANEL_PATH_ICON_SINCE}\`) an object with inline SVG path data that Unity draws in the theme color: \`path\` (required; up to ${PLUGIN_PANEL_PATH_ICON_MAX_LENGTH} characters of SVG path data starting with \`M\`, separated only by spaces, tabs, line breaks and commas), \`viewBox\` (\`"0 0 W H"\`, W and H from 1 to 1024; default \`"${PLUGIN_PANEL_PATH_ICON_DEFAULT_VIEW_BOX}"\`) and \`mode\` (\`stroke\`, the default, draws a 2-unit outline with round caps and joins like Lucide, which assumes a viewBox of about 24, so validation warns when W or H is above ${PLUGIN_PANEL_PATH_ICON_STROKE_VIEW_BOX_MAX}; \`fill\` fills the shape). Unknown keys are refused. SVG files are not supported. In format 2, an object icon that isn't a valid path icon, or a string ending in \`.svg\`, shows \`puzzle\` with a warning; any other value (a misspelled name, \`null\`, an array, a number or a boolean) is a manifest error. Format 1 shows \`puzzle\` with a warning for any icon that isn't a built-in name. Unity draws a single \`<path>\`: for an icon made of several \`<path>\` elements or other shapes (\`<circle>\`, \`<rect>\`, \`<line>\`), convert each shape to path commands and join every \`d\` into one \`path\`. Example: \`{ "path": "M4 4h16v16H4z", "mode": "stroke" }\`.`,
+      `Icon shown in the right-sidebar activity bar. Defaults to \`puzzle\`. Either a built-in name, or (manifest format 2, needs \`engines.border\` \`>=${PLUGIN_PANEL_PATH_ICON_SINCE}\`) an object with inline SVG path data that Border draws in the theme color: \`path\` (required; up to ${PLUGIN_PANEL_PATH_ICON_MAX_LENGTH} characters of SVG path data starting with \`M\`, separated only by spaces, tabs, line breaks and commas), \`viewBox\` (\`"0 0 W H"\`, W and H from 1 to 1024; default \`"${PLUGIN_PANEL_PATH_ICON_DEFAULT_VIEW_BOX}"\`) and \`mode\` (\`stroke\`, the default, draws a 2-unit outline with round caps and joins like Lucide, which assumes a viewBox of about 24, so validation warns when W or H is above ${PLUGIN_PANEL_PATH_ICON_STROKE_VIEW_BOX_MAX}; \`fill\` fills the shape). Unknown keys are refused. SVG files are not supported. In format 2, an object icon that isn't a valid path icon, or a string ending in \`.svg\`, shows \`puzzle\` with a warning; any other value (a misspelled name, \`null\`, an array, a number or a boolean) is a manifest error. Format 1 shows \`puzzle\` with a warning for any icon that isn't a built-in name. Border draws a single \`<path>\`: for an icon made of several \`<path>\` elements or other shapes (\`<circle>\`, \`<rect>\`, \`<line>\`), convert each shape to path commands and join every \`d\` into one \`path\`. Example: \`{ "path": "M4 4h16v16H4z", "mode": "stroke" }\`.`,
       PLUGIN_SCHEMA_SINCE_V1,
       ["database"]
     ),
@@ -32342,14 +32345,14 @@ var pluginPanelContributionSchema = external_exports.object({
   }),
   entry: pluginRelativePathSchema.meta(
     pluginPathFieldDoc(
-      `What the panel runs: an HTML page for \`ui: "html"\`, a \`.js\`/\`.mjs\` module for \`ui: "components"\`. Either may instead be a \`.ts\`/\`.tsx\`/\`.mts\`/\`.jsx\` file, which Unity transpiles when it loads (needs \`engines.weunity\` \`>=${PLUGIN_SOURCE_MODULES_SINCE}\`; an \`html\` panel then gets a generated page around it). It is trusted code: install panels you trust.`,
+      `What the panel runs: an HTML page for \`ui: "html"\`, a \`.js\`/\`.mjs\` module for \`ui: "components"\`. Either may instead be a \`.ts\`/\`.tsx\`/\`.mts\`/\`.jsx\` file, which Border transpiles when it loads (needs \`engines.border\` \`>=${PLUGIN_SOURCE_MODULES_SINCE}\`; an \`html\` panel then gets a generated page around it). It is trusted code: install panels you trust.`,
       PLUGIN_SCHEMA_SINCE_V1,
       ["dist/panel.html"]
     )
   ),
   ui: external_exports.enum(PLUGIN_PANEL_UI_KINDS).optional().meta(
     pluginFieldDoc(
-      "How the panel draws its UI. `html` (default) shows `entry` as a web page in an isolated frame; `components` runs `entry` as a hidden module and Unity draws the component tree it returns with its own controls.",
+      "How the panel draws its UI. `html` (default) shows `entry` as a web page in an isolated frame; `components` runs `entry` as a hidden module and Border draws the component tree it returns with its own controls.",
       PLUGIN_PANEL_UI_SINCE,
       ["components"]
     )
@@ -32405,7 +32408,7 @@ var BotToolServerSchema = lazyZodSchema(
         string2().regex(BOT_TOOL_HEADER_NAME_PATTERN),
         Text.refine((value) => !/[\r\n]/.test(value))
       ).optional(),
-      /** Its headers, kept by the host outside the bot's folder; the agent reaches it through Unity's relay. */
+      /** Its headers, kept by the host outside the bot's folder; the agent reaches it through Border's relay. */
       credential: string2().regex(/^[A-Za-z0-9_-]{8,64}$/).optional()
     }),
     object({
@@ -32476,7 +32479,7 @@ var pluginMcpServerContributionSchema = external_exports.object({
   }
 }).meta({
   id: "McpServerContribution",
-  description: "An MCP server Unity offers to the agents it launches, beside the user\u2019s own."
+  description: "An MCP server Border offers to the agents it launches, beside the user\u2019s own."
 });
 function pluginMcpServerTool(contribution) {
   const { name, url: url2, command, args, env } = contribution;
@@ -32773,7 +32776,7 @@ var pluginContributesFields = {
   hooks: contributionList(
     pluginHookContributionSchema,
     PLUGIN_HOOK_LIMIT,
-    "Hooks the worker runs before or after Unity acts; Unity waits only on plugins that list one.",
+    "Hooks the worker runs before or after Border acts; Border waits only on plugins that list one.",
     PLUGIN_HOOKS_SINCE
   ),
   languagePacks: contributionList(
@@ -32839,7 +32842,7 @@ var pluginContributesFields = {
   settings: contributionList(
     pluginSettingContributionSchema,
     PLUGIN_SETTING_LIMIT,
-    "Settings Unity shows under the plugin in Settings; code reads them with `settings.get` (`settings:own`).",
+    "Settings Border shows under the plugin in Settings; code reads them with `settings.get` (`settings:own`).",
     PLUGIN_PANEL_BRIDGE_SINCE
   ),
   statusBarItems: contributionList(
@@ -32851,7 +32854,7 @@ var pluginContributesFields = {
   mcpServers: contributionList(
     pluginMcpServerContributionSchema,
     PLUGIN_MCP_SERVER_LIMIT,
-    "MCP servers Unity offers to the agents it launches on this host, listed under From plugins in Settings \u2192 MCP servers.",
+    "MCP servers Border offers to the agents it launches on this host, listed under From plugins in Settings \u2192 MCP servers.",
     PLUGIN_MCP_SERVERS_SINCE
   )
 };
@@ -32868,7 +32871,7 @@ var PLUGIN_CONTRIBUTION_POINT_POLICY = {
   commands: { execution: "declarative", catalogType: "instructions", bindsContent: false },
   // Why no catalog type: events need a worker, which `main` already declares.
   events: { execution: "trusted-worker", catalogType: null, bindsContent: false },
-  // Why trusted-worker: a hook changes or refuses what Unity does, which only full access may.
+  // Why trusted-worker: a hook changes or refuses what Border does, which only full access may.
   hooks: { execution: "trusted-worker", catalogType: null, bindsContent: false },
   languagePacks: { execution: "data", catalogType: "interface-language", bindsContent: false },
   keybindings: { execution: "declarative", catalogType: "instructions", bindsContent: true },
@@ -32916,14 +32919,14 @@ var pluginCatalogReleaseDetailFields = {
   license: spdxLicenseSchema.optional().catch(void 0).meta(pluginFieldDoc("SPDX license expression.", NEXT3, ["MIT"])),
   repository: httpsUrlSchema.optional().catch(void 0).meta(
     pluginFieldDoc(
-      "Source repository page, https only. Unity links it when it is a github.com or gitlab.com repository of the plugin's publisher.",
+      "Source repository page, https only. Border links it when it is a github.com or gitlab.com repository of the plugin's publisher.",
       NEXT3,
-      ["https://github.com/acme/unity-gleam-syntax"]
+      ["https://github.com/acme/border-gleam-syntax"]
     )
   ),
   sourceUnavailable: external_exports.literal(true).optional().catch(void 0).meta(
     pluginFieldDoc(
-      "Set when the release's `repository` is gone and `source` serves an archived copy, so Unity links `source` instead.",
+      "Set when the release's `repository` is gone and `source` serves an archived copy, so Border links `source` instead.",
       PLUGIN_DERIVED_PUBLISHER_SINCE,
       [true]
     )
@@ -33299,11 +33302,11 @@ function newer(current, version2, path) {
   if (typeof version2 !== "string") {
     return current;
   }
-  return current === null || !satisfiesUnityEngineRange(current.version, `>=${version2}`) ? { version: version2, path } : current;
+  return current === null || !satisfiesBorderEngineRange(current.version, `>=${version2}`) ? { version: version2, path } : current;
 }
 function sinceOf(schema, value, path, floor) {
   const meta3 = external_exports.globalRegistry.get(schema);
-  let next = newer(floor, meta3?.["x-unity-since"], path);
+  let next = newer(floor, meta3?.["x-border-since"], path);
   const enumSince = meta3?.[PLUGIN_ENUM_SINCE_KEY];
   if (typeof value === "string" && isPluginJsonObject(enumSince)) {
     next = newer(next, enumSince[value], path);
@@ -33345,16 +33348,16 @@ function pluginEngineFloor(schema, manifest) {
   return floor ? { version: floor.version, field: formatPluginSchemaPath(floor.path) } : null;
 }
 function validatePluginEngineFloor(schema, manifest, ctx) {
-  if (!unityEngineRangeSchema.safeParse(manifest.engines.weunity).success) {
+  if (!borderEngineRangeSchema.safeParse(manifest.engines.border).success) {
     return;
   }
   const floor = pluginEngineFloor(schema, manifest);
-  const declared = manifest.engines.weunity.slice(2);
-  if (floor && !satisfiesUnityEngineRange(declared, `>=${floor.version}`)) {
+  const declared = manifest.engines.border.slice(2);
+  if (floor && !satisfiesBorderEngineRange(declared, `>=${floor.version}`)) {
     ctx.addIssue({
       code: "custom",
-      path: ["engines", "weunity"],
-      message: `must be at least >=${floor.version}, because ${floor.field} needs Unity ${floor.version}`
+      path: ["engines", "border"],
+      message: `must be at least >=${floor.version}, because ${floor.field} needs Border ${floor.version}`
     });
   }
 }
@@ -33451,26 +33454,26 @@ function validatePluginManifestV2Rules(manifest, ctx) {
   });
 }
 function validateOmittedPublisherFloor(manifest, ctx) {
-  if (manifest.publisher !== void 0 || !unityEngineRangeSchema.safeParse(manifest.engines.weunity).success || satisfiesUnityEngineRange(manifest.engines.weunity.slice(2), `>=${PLUGIN_DERIVED_PUBLISHER_SINCE}`)) {
+  if (manifest.publisher !== void 0 || !borderEngineRangeSchema.safeParse(manifest.engines.border).success || satisfiesBorderEngineRange(manifest.engines.border.slice(2), `>=${PLUGIN_DERIVED_PUBLISHER_SINCE}`)) {
     return;
   }
   ctx.addIssue({
     code: "custom",
-    path: ["engines", "weunity"],
-    message: `must be at least >=${PLUGIN_DERIVED_PUBLISHER_SINCE} when publisher is left out, because older Unity requires publisher`
+    path: ["engines", "border"],
+    message: `must be at least >=${PLUGIN_DERIVED_PUBLISHER_SINCE} when publisher is left out, because older Border requires publisher`
   });
 }
-var engineBelow = (range, version2) => unityEngineRangeSchema.safeParse(range).success && !satisfiesUnityEngineRange(range.slice(2), `>=${version2}`);
+var engineBelow = (range, version2) => borderEngineRangeSchema.safeParse(range).success && !satisfiesBorderEngineRange(range.slice(2), `>=${version2}`);
 function validateSourceModuleEntryFloor(manifest, ctx) {
   const { panels, customEditors } = manifest.contributes;
   const usesSource = [...panels, ...customEditors].some(
     (item) => isPluginSourceModulePath(item.entry)
   );
-  if (usesSource && engineBelow(manifest.engines.weunity, PLUGIN_SOURCE_MODULES_SINCE)) {
+  if (usesSource && engineBelow(manifest.engines.border, PLUGIN_SOURCE_MODULES_SINCE)) {
     ctx.addIssue({
       code: "custom",
-      path: ["engines", "weunity"],
-      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when a panel or editor entry is a .ts, .tsx, .mts or .jsx file, because older Unity does not transpile it`
+      path: ["engines", "border"],
+      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when a panel or editor entry is a .ts, .tsx, .mts or .jsx file, because older Border does not transpile it`
     });
   }
   const main = manifest.main?.toLowerCase();
@@ -33483,11 +33486,11 @@ function validateSourceModuleEntryFloor(manifest, ctx) {
       path: ["main"],
       message: "a worker runs in Node with no JSX; use a .ts, .mts, .js or .mjs file"
     });
-  } else if (engineBelow(manifest.engines.weunity, PLUGIN_SOURCE_MODULES_SINCE)) {
+  } else if (engineBelow(manifest.engines.border, PLUGIN_SOURCE_MODULES_SINCE)) {
     ctx.addIssue({
       code: "custom",
-      path: ["engines", "weunity"],
-      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when main is a .ts or .mts file, because older Unity does not transpile it`
+      path: ["engines", "border"],
+      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when main is a .ts or .mts file, because older Border does not transpile it`
     });
   }
 }
@@ -33644,23 +33647,23 @@ function pluginPanelIconEngineFloorError(raw) {
   if (!isPluginJsonObject(raw) || raw.manifestVersion !== 2 || !isPluginJsonObject(raw.engines)) {
     return null;
   }
-  const declared = raw.engines.weunity;
-  if (typeof declared !== "string" || !unityEngineRangeSchema.safeParse(declared).success) {
+  const declared = raw.engines.border;
+  if (typeof declared !== "string" || !borderEngineRangeSchema.safeParse(declared).success) {
     return null;
   }
-  if (satisfiesUnityEngineRange(declared.slice(2), `>=${PLUGIN_PANEL_PATH_ICON_SINCE}`)) {
+  if (satisfiesBorderEngineRange(declared.slice(2), `>=${PLUGIN_PANEL_PATH_ICON_SINCE}`)) {
     return null;
   }
   const index = rawPanels(raw).findIndex(
     (panel) => isPluginJsonObject(panel) && (isObjectIcon(panel.icon) || isFileIcon(panel.icon))
   );
-  return index === -1 ? null : `engines.weunity: must be at least >=${PLUGIN_PANEL_PATH_ICON_SINCE}, because contributes.panels[${index}].icon needs Unity ${PLUGIN_PANEL_PATH_ICON_SINCE}`;
+  return index === -1 ? null : `engines.border: must be at least >=${PLUGIN_PANEL_PATH_ICON_SINCE}, because contributes.panels[${index}].icon needs Border ${PLUGIN_PANEL_PATH_ICON_SINCE}`;
 }
 
 // src/shared/plugins/workers/plugin-host-api-major.ts
 var PLUGIN_HOST_API_MAJOR = 1;
 var pluginApiMajorSchema = external_exports.number().refine((major) => major === PLUGIN_HOST_API_MAJOR, {
-  error: (issue2) => typeof issue2.input === "number" && issue2.input > PLUGIN_HOST_API_MAJOR ? `targets host API ${issue2.input}, but this Unity supports only ${PLUGIN_HOST_API_MAJOR}; update Unity` : `must be ${PLUGIN_HOST_API_MAJOR}`
+  error: (issue2) => typeof issue2.input === "number" && issue2.input > PLUGIN_HOST_API_MAJOR ? `targets host API ${issue2.input}, but this Border supports only ${PLUGIN_HOST_API_MAJOR}; update Border` : `must be ${PLUGIN_HOST_API_MAJOR}`
 }).meta({ const: PLUGIN_HOST_API_MAJOR });
 
 // src/shared/plugins/frames/plugin-tab-key.ts
@@ -33695,9 +33698,9 @@ var authorFields = {
 };
 var authorDoc = pluginFieldDoc("Who maintains the plugin.", V12);
 var enginesFields = {
-  weunity: unityEngineRangeSchema.meta(
+  border: borderEngineRangeSchema.meta(
     pluginFieldDoc(
-      `Oldest Unity release this plugin runs on, as \`>=x.y.z\`. Raise it to the newest "Since" of any field you use; a format 2 manifest needs at least \`>=${NEXT4}\`, because older Unity cannot read format 2.`,
+      `Oldest Border release this plugin runs on, as \`>=x.y.z\`. Raise it to the newest "Since" of any field you use; a format 2 manifest needs at least \`>=${NEXT4}\`, because older Border cannot read format 2.`,
       V12,
       [`>=${NEXT4}`]
     )
@@ -33710,7 +33713,7 @@ var enginesDoc = pluginFieldDoc(
 var pluginManifestFields = {
   id: pluginIdSchema.meta(
     pluginFieldDoc(
-      "Plugin id, kebab-case. The install identity is `<publisher>.<id>`, where Unity derives the publisher from the repository owner. The reserved names `constructor` and `prototype` are refused.",
+      "Plugin id, kebab-case. The install identity is `<publisher>.<id>`, where Border derives the publisher from the repository owner. The reserved names `constructor` and `prototype` are refused.",
       V12,
       ["gleam-syntax"]
     )
@@ -33718,7 +33721,7 @@ var pluginManifestFields = {
   // Why both ids: bare-id global uniqueness is unverifiable without a registry.
   publisher: pluginIdSchema.meta(
     pluginFieldDoc(
-      "Publisher slug, kebab-case. Must be the GitHub or GitLab user or organization that owns the repository (`acme` for `github.com/acme/gleam-syntax`), or the official and community catalogs reject the listing. The reserved names `constructor` and `prototype` are refused. The publishers `orbty-ai`, `official`, `anthropic`, `openai`, `github` and any starting `weunity` (any case), and ids starting `unity-`, install only from Unity's official catalog.",
+      "Publisher slug, kebab-case. Must be the GitHub or GitLab user or organization that owns the repository (`acme` for `github.com/acme/gleam-syntax`), or the official and community catalogs reject the listing. The reserved names `constructor` and `prototype` are refused. The publishers `border-dev`, `official`, `anthropic`, `openai`, `github` and any starting `border` (any case), and ids starting `border-`, install only from Border's official catalog.",
       V12,
       ["acme"]
     )
@@ -33730,7 +33733,7 @@ var pluginManifestFields = {
   description: safePluginDisplayText(external_exports.string().max(4096)).optional().meta(pluginFieldDoc("One or two sentences shown in the plugin list.", V12)),
   author: external_exports.object(authorFields).optional().meta(authorDoc),
   repository: external_exports.string().max(2048).optional().meta(
-    pluginFieldDoc("Source repository URL.", V12, ["https://github.com/acme/unity-gleam-syntax"])
+    pluginFieldDoc("Source repository URL.", V12, ["https://github.com/acme/border-gleam-syntax"])
   ),
   ...pluginManifestDetailFields,
   icon: pluginRelativePathSchema.optional().meta(
@@ -33743,12 +33746,12 @@ var pluginManifestFields = {
   engines: external_exports.object(enginesFields).meta(enginesDoc),
   main: pluginRelativePathSchema.optional().meta(
     pluginPathFieldDoc(
-      `Node entry run in an out-of-process plugin worker: a \`.js\`/\`.mjs\` module, or a \`.ts\`/\`.mts\` module that Unity transpiles when it loads (needs \`engines.weunity\` \`>=${PLUGIN_SOURCE_MODULES_SINCE}\`). Requires the \`trusted-worker\` execution profile, and is required by it, by \`contributes.events\`, by \`contributes.hooks\` and by any command without an \`action\`.`,
+      `Node entry run in an out-of-process plugin worker: a \`.js\`/\`.mjs\` module, or a \`.ts\`/\`.mts\` module that Border transpiles when it loads (needs \`engines.border\` \`>=${PLUGIN_SOURCE_MODULES_SINCE}\`). Requires the \`trusted-worker\` execution profile, and is required by it, by \`contributes.events\`, by \`contributes.hooks\` and by any command without an \`action\`.`,
       V12,
       ["dist/main.mjs"]
     )
   ),
-  contributes: external_exports.object({ ...pluginContributesFields, ...pluginReservedContributesFields }).strict().prefault({}).meta(pluginFieldDoc("What the plugin adds to Unity. Every point defaults to empty.", V12)),
+  contributes: external_exports.object({ ...pluginContributesFields, ...pluginReservedContributesFields }).strict().prefault({}).meta(pluginFieldDoc("What the plugin adds to Border. Every point defaults to empty.", V12)),
   capabilities: external_exports.array(pluginCapabilitySchema).max(32).default([]).meta(pluginFieldDoc("Host APIs the plugin asks the user to grant. At most 32.", V12))
 };
 var pluginApiDoc = "Major version of the plugin host API this plugin targets.";
@@ -33758,7 +33761,7 @@ var pluginManifestV1Object = external_exports.object({
   pluginApi: pluginApiMajorSchema.meta(pluginFieldDoc(pluginApiDoc, V12))
 });
 var pluginManifestV2Object = external_exports.object({
-  $schema: external_exports.string().max(2048).optional().meta(pluginFieldDoc("JSON Schema URL for editor completion. Ignored by Unity.", NEXT4)),
+  $schema: external_exports.string().max(2048).optional().meta(pluginFieldDoc("JSON Schema URL for editor completion. Ignored by Border.", NEXT4)),
   manifestVersion: external_exports.literal(2).meta(pluginFieldDoc("Manifest format. Use 2 for new plugins.", NEXT4)),
   execution: pluginExecutionProfileSchema.meta(
     pluginFieldDoc(
@@ -33768,11 +33771,11 @@ var pluginManifestV2Object = external_exports.object({
     )
   ),
   ...pluginManifestFields,
-  // Why optional: Unity derives the publisher (plugin-publisher-derivation.ts), so a value is ignored.
+  // Why optional: Border derives the publisher (plugin-publisher-derivation.ts), so a value is ignored.
   publisher: pluginIdSchema.optional().meta({
     deprecated: true,
     ...pluginFieldDoc(
-      `Deprecated: leave it out. Unity derives the publisher from where the plugin comes from, the way a Go module is named by its repository path: the repository owner for the official and community catalogs and for Git URL installs (\`acme\` for \`github.com/acme/gleam-syntax\`), and \`local\` for a folder. A value here is ignored for catalog and Git installs. Leaving it out needs \`engines.weunity\` of at least \`>=${PLUGIN_DERIVED_PUBLISHER_SINCE}\`, because older Unity requires it; if you keep it for older Unity, it must equal the repository owner. Reserved owners (\`orbty-ai\`, \`official\`, \`anthropic\`, \`openai\`, \`github\` and any starting \`weunity\`) and ids starting \`unity-\` install only from Unity's official catalog.`,
+      `Deprecated: leave it out. Border derives the publisher from where the plugin comes from, the way a Go module is named by its repository path: the repository owner for the official and community catalogs and for Git URL installs (\`acme\` for \`github.com/acme/gleam-syntax\`), and \`local\` for a folder. A value here is ignored for catalog and Git installs. Leaving it out needs \`engines.border\` of at least \`>=${PLUGIN_DERIVED_PUBLISHER_SINCE}\`, because older Border requires it; if you keep it for older Border, it must equal the repository owner. Reserved owners (\`border-dev\`, \`official\`, \`anthropic\`, \`openai\`, \`github\` and any starting \`border\`) and ids starting \`border-\` install only from Border's official catalog.`,
       V12,
       ["acme"]
     )
@@ -33809,7 +33812,7 @@ function buildPluginManifestSchema(enforceEngineFloor) {
 }
 var pluginManifestSchema = buildPluginManifestSchema(true);
 var hostPluginManifestSchema = buildPluginManifestSchema(false);
-var PLUGIN_MANIFEST_FILENAME = "unity-plugin.json";
+var PLUGIN_MANIFEST_FILENAME = "border-plugin.json";
 function qualifiedPluginKey(manifest) {
   return `${manifest.publisher}.${manifest.id}`;
 }
@@ -33910,7 +33913,7 @@ var pluginLockEntrySchema = lazyZodSchema(
     contentHash: external_exports.string().regex(PLUGIN_CONTENT_HASH_PATTERN),
     /** New descriptive name, accepted for forward compatibility. */
     consentFingerprint: external_exports.string().min(1).max(256).optional(),
-    /** v1 on-disk name retained so existing Unity builds can read new lockfiles. */
+    /** v1 on-disk name retained so existing Border builds can read new lockfiles. */
     capabilityHash: external_exports.string().min(1).max(256).optional(),
     /** The catalog's repository claim for this release; not verified authorship. */
     authorRepository: external_exports.string().max(2048).optional().catch(void 0),
@@ -34026,10 +34029,10 @@ var pluginContributionSummarySchema = external_exports.array(
   external_exports.object({
     kind: external_exports.enum(PLUGIN_CONTRIBUTION_POINTS).meta(pluginFieldDoc("Contribution point.", NEXT5, ["themes"])),
     name: safePluginDisplayText(external_exports.string().min(1).max(160)).meta(
-      pluginFieldDoc("What the item is called in Unity.", NEXT5, ["Dusk"])
+      pluginFieldDoc("What the item is called in Border.", NEXT5, ["Dusk"])
     ),
     detail: external_exports.string().min(1).max(160).optional().meta(pluginFieldDoc("Extra context, such as file extensions.", NEXT5))
-  }).meta({ id: "CatalogContribution", description: "One thing the release adds to Unity." }).optional().catch(void 0)
+  }).meta({ id: "CatalogContribution", description: "One thing the release adds to Border." }).optional().catch(void 0)
 ).max(PLUGIN_CONTRIBUTION_SUMMARY_LIMIT).transform((items) => {
   const known = items.filter((item) => item !== void 0);
   return known.length === 0 && items.length > 0 ? void 0 : known;
@@ -34105,26 +34108,26 @@ var hexColor = (description) => external_exports.string().regex(/^#[0-9a-fA-F]{6
 var pluginCatalogReleaseSchema = external_exports.object({
   version: external_exports.string().min(1).max(128).meta(pluginFieldDoc("The manifest's `version` for this release.", NEXT6, ["1.2.0"])),
   // Why SHA-1 only: plugin materialization rejects SHA-256 repositories.
-  commit: external_exports.string().regex(/^[0-9a-f]{40}$/, "must be a full lowercase SHA-1 commit").meta(pluginFieldDoc("Full SHA-1 commit Unity checks out for this release.", NEXT6)),
+  commit: external_exports.string().regex(/^[0-9a-f]{40}$/, "must be a full lowercase SHA-1 commit").meta(pluginFieldDoc("Full SHA-1 commit Border checks out for this release.", NEXT6)),
   contentHash: external_exports.string().regex(/^[0-9a-f]{64}$/, "must be a lowercase SHA-256 hex digest").meta(
     pluginFieldDoc(
-      "SHA-256 of the plugin's installed files, as Unity computes it at install.",
+      "SHA-256 of the plugin's installed files, as Border computes it at install.",
       NEXT6
     )
   ),
   execution: pluginExecutionProfileSchema.meta(
     pluginFieldDoc("The manifest's `execution` profile.", NEXT6, ["data"])
   ),
-  minimumUnity: external_exports.string().regex(/^\d+\.\d+\.\d+$/, "must be an x.y.z version").meta(
+  minimumBorder: external_exports.string().regex(/^\d+\.\d+\.\d+$/, "must be an x.y.z version").meta(
     pluginFieldDoc(
-      "The manifest's `engines.weunity` without `>=`. Older Unity lists the plugin but will not install it.",
+      "The manifest's `engines.border` without `>=`. Older Border lists the plugin but will not install it.",
       NEXT6,
       [NEXT6]
     )
   ),
   types: external_exports.array(external_exports.enum(PLUGIN_CATALOG_TYPES)).min(1).max(PLUGIN_CATALOG_TYPES.length).refine((types) => new Set(types).size === types.length, "duplicate contribution type").optional().meta({
     ...pluginFieldDoc(
-      "Optional; Unity derives it from `contributes` and `execution`. When present, every kind of contribution the release carries, matching its manifest exactly. `instructions` needs the `declarative` profile or higher, `panel` and `editor` need `sandboxed-ui`, and `worker` needs `trusted-worker`.",
+      "Optional; Border derives it from `contributes` and `execution`. When present, every kind of contribution the release carries, matching its manifest exactly. `instructions` needs the `declarative` profile or higher, `panel` and `editor` need `sandboxed-ui`, and `worker` needs `trusted-worker`.",
       NEXT6,
       [["syntax"]]
     ),
@@ -34132,7 +34135,7 @@ var pluginCatalogReleaseSchema = external_exports.object({
   }),
   name: safePluginDisplayText(external_exports.string().min(1).max(128)).optional().meta(
     pluginFieldDoc(
-      "The manifest's `name`, so Unity can suggest the plugin before downloading it.",
+      "The manifest's `name`, so Border can suggest the plugin before downloading it.",
       NEXT6,
       ["Gleam"]
     )
@@ -34166,13 +34169,13 @@ var pluginCatalogReleaseSchema = external_exports.object({
   ),
   contributes: pluginContributionSummarySchema.optional().catch(void 0).meta(
     pluginFieldDoc(
-      "What the release adds, as the listing shows it. Generate it with the catalog tooling; Unity refuses an install whose manifest says otherwise.",
+      "What the release adds, as the listing shows it. Generate it with the catalog tooling; Border refuses an install whose manifest says otherwise.",
       NEXT6
     )
   ),
   capabilities: external_exports.array(external_exports.enum(PLUGIN_CAPABILITY_KINDS)).max(PLUGIN_CAPABILITY_KINDS.length).optional().catch(void 0).meta(
     pluginFieldDoc(
-      "Every capability the release asks for. Unity refuses an install whose manifest asks for different ones.",
+      "Every capability the release asks for. Border refuses an install whose manifest asks for different ones.",
       NEXT6,
       [["notifications:show"]]
     )
@@ -34182,7 +34185,7 @@ var pluginCatalogReleaseSchema = external_exports.object({
     (entries) => [...new Set(entries)].filter((entry) => entry !== void 0).slice(0, 32)
   ).optional().meta(
     pluginFieldDoc(
-      "Extensions, without the dot, that this release opens. Unity suggests the plugin when such a file has no viewer.",
+      "Extensions, without the dot, that this release opens. Border suggests the plugin when such a file has no viewer.",
       NEXT6,
       [["gleam"]]
     )
@@ -34192,7 +34195,7 @@ var pluginCatalogReleaseSchema = external_exports.object({
     (entries) => [...new Set(entries)].filter((entry) => entry !== void 0).slice(0, 32)
   ).optional().meta(
     pluginFieldDoc(
-      "The `fileTypes` this release opens in a custom editor. Unity suggests the plugin for such a file even when it already opens it as text.",
+      "The `fileTypes` this release opens in a custom editor. Border suggests the plugin for such a file even when it already opens it as text.",
       NEXT6,
       [["excalidraw"]]
     )
@@ -34210,7 +34213,7 @@ var pluginCatalogReleaseSchema = external_exports.object({
   }
 }).meta({
   id: "CatalogRelease",
-  description: "The exact release the catalog vouches for. Unity refuses bytes that differ."
+  description: "The exact release the catalog vouches for. Border refuses bytes that differ."
 });
 function pluginCatalogReleaseEntry(manifest, pinned) {
   if (manifest.manifestVersion !== 2) {
@@ -34224,7 +34227,7 @@ function pluginCatalogReleaseEntry(manifest, pinned) {
     commit: pinned.commit,
     contentHash: pinned.contentHash,
     execution: manifest.execution,
-    minimumUnity: manifest.engines.weunity.replace(/^>=/, ""),
+    minimumBorder: manifest.engines.border.replace(/^>=/, ""),
     name: manifest.name,
     contributes: pluginContributionSummary(manifest),
     ...capabilities.length > 0 ? { capabilities } : {},
@@ -34249,8 +34252,8 @@ function pluginCatalogReleaseError(input2) {
   if (manifest.execution !== release.execution) {
     return "execution profile does not match the catalog release";
   }
-  if (manifest.engines.weunity !== `>=${release.minimumUnity}`) {
-    return "Unity compatibility does not match the catalog release";
+  if (manifest.engines.border !== `>=${release.minimumBorder}`) {
+    return "Border compatibility does not match the catalog release";
   }
   if (release.types && pluginCatalogTypes(manifest).sort().join() !== [...release.types].sort().join()) {
     return "contributions do not match the catalog release";
@@ -34278,13 +34281,13 @@ function pluginCatalogReleaseError(input2) {
 
 // src/shared/plugins/catalog/plugin-publisher-reservation.ts
 var RESERVED_PLUGIN_PUBLISHERS = [
-  "orbty-ai",
+  "border-dev",
   "official",
   "anthropic",
   "openai",
   "github"
 ];
-var RESERVED_PLUGIN_PUBLISHER_PREFIXES = ["unity", "weunity"];
+var RESERVED_PLUGIN_PUBLISHER_PREFIXES = ["border"];
 function isReservedPluginPublisher(publisher) {
   const name = publisher.toLowerCase();
   return RESERVED_PLUGIN_PUBLISHER_PREFIXES.some((prefix) => name.startsWith(prefix)) || RESERVED_PLUGIN_PUBLISHERS.includes(name);
@@ -34292,33 +34295,24 @@ function isReservedPluginPublisher(publisher) {
 
 // src/shared/plugins/catalog/plugin-marketplace.ts
 var NEXT7 = PLUGIN_MANIFEST_V2_SINCE;
-var PLUGIN_MARKETPLACE_FILENAME = "unity-marketplace.json";
+var PLUGIN_MARKETPLACE_FILENAME = "border-marketplace.json";
 var PLUGIN_MARKETPLACE_ENTRY_LIMIT = 2048;
 var PLUGIN_MARKETPLACE_CATEGORY_LIMIT = 16;
-var OFFICIAL_PLUGIN_PUBLISHER = "orbty-ai";
-var OFFICIAL_PLUGIN_ID_PREFIX = "unity-";
-var OFFICIAL_MARKETPLACE_OWNER = "orbty-ai";
-var OFFICIAL_GITHUB_ORGANIZATIONS = [
-  "border-dev",
-  "orbty-ai"
-];
-var OFFICIAL_MARKETPLACE_REPOSITORY = "unity-plugins";
+var OFFICIAL_PLUGIN_PUBLISHER = "border-dev";
+var OFFICIAL_PLUGIN_ID_PREFIX = "border-";
+var OFFICIAL_MARKETPLACE_OWNER = "border-dev";
+var OFFICIAL_MARKETPLACE_REPOSITORY = "border-plugins";
 var UNSUPPORTED_MARKETPLACE_CATEGORIES = ["skills"];
 function isMarketplaceListingSupported(categories) {
-  return !categories.some(
-    (category) => UNSUPPORTED_MARKETPLACE_CATEGORIES.includes(category)
-  );
+  return !categories.some((category) => UNSUPPORTED_MARKETPLACE_CATEGORIES.includes(category));
 }
-var marketplaceOwnerSchema = external_exports.string().min(1).max(128).regex(
-  /^[A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?$/,
-  "invalid marketplace owner"
-);
+var marketplaceOwnerSchema = external_exports.string().min(1).max(128).regex(/^[A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?$/, "invalid marketplace owner");
 var marketplaceCategorySchema = external_exports.string().min(1).max(64).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "categories must be lowercase slugs");
 var gitSourceFields = {
   kind: external_exports.literal("git").meta(pluginFieldDoc("Source kind. Only `git` is supported.", NEXT7)),
   url: external_exports.string().trim().min(1).max(32 * 1024).refine(isAllowedPluginGitUrl, "git URL must use HTTPS or SSH").meta(
     pluginFieldDoc("HTTPS or SSH URL of the plugin repository.", NEXT7, [
-      "https://github.com/acme/unity-gleam-syntax.git"
+      "https://github.com/acme/border-gleam-syntax.git"
     ])
   ),
   // Why: marketplace installs must first resolve a named ref to an exact
@@ -34334,24 +34328,18 @@ var gitSourceFields = {
 var pluginMarketplaceGitSourceSchema = external_exports.strictObject(gitSourceFields);
 var catalogGitSourceFields = {
   ...gitSourceFields,
-  path: external_exports.string().max(1024).regex(
-    PLUGIN_REPOSITORY_PATH_RE,
-    "must be a relative directory using / without . or .."
-  ).refine(
+  path: external_exports.string().max(1024).regex(PLUGIN_REPOSITORY_PATH_RE, "must be a relative directory using / without . or ..").refine(
     (path) => !PLUGIN_REPOSITORY_PATH_RE.test(path) || isPluginRepositoryPath(path),
     "path segment is a Windows reserved device name"
   ).optional().meta(
     pluginFieldDoc(
-      "Directory inside the repository that holds `unity-plugin.json`, so one repository can publish many plugins. Use `/` separators, with no leading `/`, `.` or `..`. Omit when the plugin is the repository root.",
+      "Directory inside the repository that holds `border-plugin.json`, so one repository can publish many plugins. Use `/` separators, with no leading `/`, `.` or `..`. Omit when the plugin is the repository root.",
       NEXT7,
       ["plugins/gleam-syntax"]
     )
   )
 };
-var catalogV2GitSourceSchema = external_exports.object(catalogGitSourceFields).meta({
-  id: "CatalogGitSource",
-  description: "Where the plugin source lives."
-});
+var catalogV2GitSourceSchema = external_exports.object(catalogGitSourceFields).meta({ id: "CatalogGitSource", description: "Where the plugin source lives." });
 var QUALIFIED_PLUGIN_KEY_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+(?:-[a-z0-9]+)*$/;
 var marketplaceEntryFields = {
   /** Canonical `<publisher>.<id>` install identity; the manifest must carry the same `id`. */
@@ -34360,7 +34348,7 @@ var marketplaceEntryFields = {
     "invalid qualified plugin key"
   ).meta(
     pluginFieldDoc(
-      "`<publisher>.<id>`: the publisher is the repository owner, lowercased (Unity installs under this key, whatever the manifest's deprecated `publisher` says), and the id is the manifest's `id`. Each half is at most 64 characters, and the reserved names `constructor` and `prototype` are refused.",
+      "`<publisher>.<id>`: the publisher is the repository owner, lowercased (Border installs under this key, whatever the manifest's deprecated `publisher` says), and the id is the manifest's `id`. Each half is at most 64 characters, and the reserved names `constructor` and `prototype` are refused.",
       NEXT7,
       ["acme.gleam-syntax"]
     )
@@ -34368,11 +34356,9 @@ var marketplaceEntryFields = {
   source: pluginMarketplaceGitSourceSchema,
   description: safePluginDisplayText(external_exports.string().min(1).max(4096)).optional().meta(pluginFieldDoc("Listing text shown in the marketplace.", NEXT7)),
   categories: external_exports.array(marketplaceCategorySchema).max(PLUGIN_MARKETPLACE_CATEGORY_LIMIT).default([]).meta({
-    ...pluginFieldDoc(
-      "Lowercase slugs used to filter the marketplace, each listed once.",
-      NEXT7,
-      [["themes"]]
-    ),
+    ...pluginFieldDoc("Lowercase slugs used to filter the marketplace, each listed once.", NEXT7, [
+      ["themes"]
+    ]),
     uniqueItems: true
   })
 };
@@ -34410,10 +34396,10 @@ var pluginMarketplaceListingEntrySchema = external_exports.strictObject({
 }).superRefine(rejectDuplicateCategories);
 var marketplaceHeaderFields = {
   name: safePluginDisplayText(external_exports.string().min(1).max(256)).meta(
-    pluginFieldDoc("Catalog display name.", NEXT7, ["Unity Plugins"])
+    pluginFieldDoc("Catalog display name.", NEXT7, ["Border Plugins"])
   ),
   owner: marketplaceOwnerSchema.meta(
-    pluginFieldDoc("Account that publishes the catalog.", NEXT7, ["orbty-ai"])
+    pluginFieldDoc("Account that publishes the catalog.", NEXT7, ["border-dev"])
   )
 };
 var pluginMarketplaceSchema = external_exports.strictObject({
@@ -34433,7 +34419,7 @@ var pluginMarketplaceTrustMetadataSchema = external_exports.strictObject({
 });
 var OFFICIAL_MARKETPLACE_GIT_SOURCE = {
   kind: "git",
-  url: "https://github.com/border-dev/unity-plugins.git",
+  url: "https://github.com/border-dev/border-plugins.git",
   ref: "main"
 };
 function splitQualifiedPluginKey(pluginKey) {
@@ -34453,11 +34439,7 @@ function isReservedPluginIdentity(pluginKey) {
 function hasOfficialPluginPublisher(pluginKey) {
   return splitQualifiedPluginKey(pluginKey)?.publisher === OFFICIAL_PLUGIN_PUBLISHER;
 }
-var CASE_INSENSITIVE_GIT_HOSTS = /* @__PURE__ */ new Set([
-  "github.com",
-  "gitlab.com",
-  "bitbucket.org"
-]);
+var CASE_INSENSITIVE_GIT_HOSTS = /* @__PURE__ */ new Set(["github.com", "gitlab.com", "bitbucket.org"]);
 function parseGitRepositoryIdentity(url2) {
   const trimmed = url2.trim();
   const scp = /^[^\s@/:]+@([^\s:]+):(.+)$/.exec(trimmed);
@@ -34508,11 +34490,11 @@ function pluginSourceLabel(source) {
 }
 function isOfficialOrganizationGitSource(url2) {
   const source = parseGitRepositoryIdentity(url2);
-  return source?.host === "github.com" && OFFICIAL_GITHUB_ORGANIZATIONS.includes(source.owner.toLowerCase());
+  return source?.host === "github.com" && source.owner.toLowerCase() === OFFICIAL_PLUGIN_PUBLISHER;
 }
 function isOfficialMarketplaceGitSource(url2) {
   const source = parseGitRepositoryIdentity(url2);
-  return source?.host === "github.com" && OFFICIAL_GITHUB_ORGANIZATIONS.includes(source.owner.toLowerCase()) && source.repository.toLowerCase() === OFFICIAL_MARKETPLACE_REPOSITORY;
+  return source?.host === "github.com" && source.owner.toLowerCase() === OFFICIAL_MARKETPLACE_OWNER && source.repository.toLowerCase() === OFFICIAL_MARKETPLACE_REPOSITORY;
 }
 
 // src/shared/plugins/catalog/plugin-kill-list.ts
@@ -34572,7 +34554,7 @@ __export(plugin_catalog_exports, {
   pluginCatalogVersionError: () => pluginCatalogVersionError,
   selectPluginCatalogRelease: () => selectPluginCatalogRelease
 });
-var PLUGIN_CATALOG_FILENAME = "unity-catalog.json";
+var PLUGIN_CATALOG_FILENAME = "border-catalog.json";
 var PLUGIN_CATALOG_VERSION = 2;
 var PLUGIN_CATALOG_RELEASE_LIMIT = 32;
 var NEXT8 = PLUGIN_MANIFEST_V2_SINCE;
@@ -34587,7 +34569,7 @@ var pluginCatalogEntrySchema = lazyZodSchema(
     source: catalogV2GitSourceSchema,
     ownerId: external_exports.number().int().positive().max(Number.MAX_SAFE_INTEGER).optional().catch(void 0).meta(
       pluginFieldDoc(
-        "GitHub's numeric id of the repository owner, recorded the first time the plugin was listed. Names can be renamed or re-registered; this id cannot. Informational: Unity does not read it yet, and older Unity ignores it.",
+        "GitHub's numeric id of the repository owner, recorded the first time the plugin was listed. Names can be renamed or re-registered; this id cannot. Informational: Border does not read it yet, and older Border ignores it.",
         PLUGIN_DERIVED_PUBLISHER_SINCE,
         [1234567]
       )
@@ -34604,9 +34586,9 @@ var pluginCatalogEntrySchema = lazyZodSchema(
     }),
     releases: external_exports.array(pluginCatalogReleaseSchema.optional().catch(void 0)).transform(
       (releases) => releases.filter((release) => release !== void 0).slice(0, PLUGIN_CATALOG_RELEASE_LIMIT)
-    ).refine((releases) => releases.length > 0, "needs at least one release this Unity can read").meta({
+    ).refine((releases) => releases.length > 0, "needs at least one release this Border can read").meta({
       ...pluginFieldDoc(
-        `Installable releases, newest first. Unity installs the first one whose \`minimumUnity\` it meets, so keep older releases listed when you raise \`engines.weunity\`. At most ${PLUGIN_CATALOG_RELEASE_LIMIT}.`,
+        `Installable releases, newest first. Border installs the first one whose \`minimumBorder\` it meets, so keep older releases listed when you raise \`engines.border\`. At most ${PLUGIN_CATALOG_RELEASE_LIMIT}.`,
         NEXT8
       ),
       minItems: 1,
@@ -34617,19 +34599,19 @@ var pluginCatalogEntrySchema = lazyZodSchema(
 var catalogVersionSchema = lazyZodSchema(
   () => external_exports.literal(PLUGIN_CATALOG_VERSION).meta(
     pluginFieldDoc(
-      "Catalog format. Raised only for a change older Unity cannot ignore; a newer Unity reads this one.",
+      "Catalog format. Raised only for a change older Border cannot ignore; a newer Border reads this one.",
       NEXT8
     )
   )
 );
 var pluginCatalogDocumentSchema = lazyZodSchema(
   () => external_exports.object({
-    $schema: external_exports.string().max(2048).optional().meta(pluginFieldDoc("JSON Schema URL for editor completion. Ignored by Unity.", NEXT8)),
+    $schema: external_exports.string().max(2048).optional().meta(pluginFieldDoc("JSON Schema URL for editor completion. Ignored by Border.", NEXT8)),
     catalogVersion: catalogVersionSchema,
     ...marketplaceHeaderFields,
     plugins: external_exports.array(pluginCatalogEntrySchema).max(PLUGIN_MARKETPLACE_ENTRY_LIMIT).meta(
       pluginFieldDoc(
-        `Listed plugins, at most ${PLUGIN_MARKETPLACE_ENTRY_LIMIT}. Each \`id\` should appear once; Unity keeps the first. An entry this Unity cannot read is skipped, never fatal.`,
+        `Listed plugins, at most ${PLUGIN_MARKETPLACE_ENTRY_LIMIT}. Each \`id\` should appear once; Border keeps the first. An entry this Border cannot read is skipped, never fatal.`,
         NEXT8
       )
     )
@@ -34660,17 +34642,17 @@ var pluginCatalogSchema = lazyZodSchema(
 );
 function pluginCatalogVersionError(raw) {
   const version2 = typeof raw === "object" && raw !== null && "catalogVersion" in raw ? raw.catalogVersion : null;
-  return typeof version2 === "number" && Number.isInteger(version2) && version2 > PLUGIN_CATALOG_VERSION ? `uses catalog format ${version2}; update Unity to browse this catalog` : null;
+  return typeof version2 === "number" && Number.isInteger(version2) && version2 > PLUGIN_CATALOG_VERSION ? `uses catalog format ${version2}; update Border to browse this catalog` : null;
 }
 function selectPluginCatalogRelease(releases, hostVersion) {
   const installable = releases.find(
-    (release) => satisfiesUnityEngineRange(hostVersion, `>=${release.minimumUnity}`)
+    (release) => satisfiesBorderEngineRange(hostVersion, `>=${release.minimumBorder}`)
   );
   if (installable) {
     return installable;
   }
   return [...releases].sort(
-    (a, b) => satisfiesUnityEngineRange(a.minimumUnity, `>=${b.minimumUnity}`) ? 1 : -1
+    (a, b) => satisfiesBorderEngineRange(a.minimumBorder, `>=${b.minimumBorder}`) ? 1 : -1
   )[0];
 }
 
@@ -34752,12 +34734,12 @@ function validateMarketplaceProvenance(source, fetched) {
     }
     if (!official) {
       throw new Error(
-        `${entry.id} uses a name reserved for official Unity plugins; only Unity's official catalog may list it`
+        `${entry.id} uses a name reserved for official Border plugins; only Border's official catalog may list it`
       );
     }
     if (!isOfficialOrganizationGitSource(entry.source.url)) {
       throw new Error(
-        `reserved plugin identity ${entry.id} must resolve to the orbty-ai organization`
+        `reserved plugin identity ${entry.id} must resolve to the border-dev organization`
       );
     }
   }
@@ -34779,7 +34761,7 @@ var MAX_PLUGIN_FILES = 2e3;
 var MAX_PLUGIN_TOTAL_BYTES = 50 * 1024 * 1024;
 var DEV_FOLDER_SKIPPED_DIRECTORIES = /* @__PURE__ */ new Set([
   ".git",
-  ".weunity",
+  ".border",
   "node_modules"
 ]);
 async function collectFiles(root, dir, files, counters, skipped) {
@@ -34845,7 +34827,7 @@ async function hashPluginTree(root, options = {}) {
       return { ok: false, error: error62 };
     }
     const hash2 = (0, import_node_crypto.createHash)("sha256");
-    hash2.update("unity-plugin-tree-v1\0");
+    hash2.update("border-plugin-tree-v1\0");
     let totalBytes = 0;
     let fileCount = 0;
     for (const file2 of files) {
@@ -34905,14 +34887,14 @@ function pluginManifestCompatibilityError(raw, hostVersion) {
     return null;
   }
   const engines = "engines" in raw ? raw.engines : void 0;
-  const range = typeof engines === "object" && engines !== null && "weunity" in engines ? engines.weunity : void 0;
+  const range = typeof engines === "object" && engines !== null && "border" in engines ? engines.border : void 0;
   const floor = typeof range === "string" ? /^\s*(>=\d+\.\d+\.\d+)/.exec(range)?.[1] : void 0;
-  if (typeof range === "string" && floor && !satisfiesUnityEngineRange(hostVersion, floor)) {
-    return `requires Unity ${range} (this is ${hostVersion})`;
+  if (typeof range === "string" && floor && !satisfiesBorderEngineRange(hostVersion, floor)) {
+    return `requires Border ${range} (this is ${hostVersion})`;
   }
   const version2 = "manifestVersion" in raw ? raw.manifestVersion : void 0;
   if (typeof version2 === "number" && Number.isInteger(version2) && version2 > PLUGIN_MANIFEST_VERSION_CURRENT) {
-    return `requires Unity support for manifest format ${version2} (this is ${hostVersion})`;
+    return `requires Border support for manifest format ${version2} (this is ${hostVersion})`;
   }
   return null;
 }
@@ -35041,17 +35023,17 @@ var payloadSchema = lazyZodSchema(
   })
 );
 
-// src/shared/workspace-setup/unity-yaml.ts
+// src/shared/workspace-setup/border-yaml.ts
 var import_yaml2 = __toESM(require_dist());
 
-// src/shared/workspace-setup/unity-yaml-merge-expansion.ts
+// src/shared/workspace-setup/border-yaml-merge-expansion.ts
 var import_yaml = __toESM(require_dist());
 
-// src/shared/workspace-setup/unity-yaml-file-limit.ts
-var MAX_UNITY_YAML_BYTES = 256 * 1024;
-var MAX_UNITY_YAML_CODE_UNITS = 256 * 1024;
-var MAX_UNITY_YAML_FIELD_BYTES = 64 * 1024;
-var MAX_UNITY_YAML_FIELD_CODE_UNITS = 64 * 1024;
+// src/shared/workspace-setup/border-yaml-file-limit.ts
+var MAX_BORDER_YAML_BYTES = 256 * 1024;
+var MAX_BORDER_YAML_CODE_UNITS = 256 * 1024;
+var MAX_BORDER_YAML_FIELD_BYTES = 64 * 1024;
+var MAX_BORDER_YAML_FIELD_CODE_UNITS = 64 * 1024;
 
 // src/shared/remote-runtime/ephemeral-vm-recipes/ephemeral-vm-recipe-timeouts.ts
 var MAX_EPHEMERAL_VM_RECIPE_TIMEOUT_SECONDS = 24 * 60 * 60;
@@ -35098,9 +35080,9 @@ var RECIPE_BASE_ENV_NAMES = [
 ];
 var BASE_ENV_NAME_SET = new Set(RECIPE_BASE_ENV_NAMES);
 
-// src/shared/workspace-setup/unity-yaml.ts
-var UNITY_VM_RECIPE_ID_PATTERN = /^[a-z0-9][a-z0-9._-]{0,63}$/;
-var UNITY_VM_RECIPE_ID_RULE = "Use 1-64 lowercase letters, numbers, dots, underscores, or hyphens, starting with a letter or number.";
+// src/shared/workspace-setup/border-yaml.ts
+var BORDER_VM_RECIPE_ID_PATTERN = /^[a-z0-9][a-z0-9._-]{0,63}$/;
+var BORDER_VM_RECIPE_ID_RULE = "Use 1-64 lowercase letters, numbers, dots, underscores, or hyphens, starting with a letter or number.";
 
 // src/shared/plugins/artifacts/plugin-vm-recipe-artifact.ts
 var recipeCommandSchema = lazyZodSchema(
@@ -35109,10 +35091,10 @@ var recipeCommandSchema = lazyZodSchema(
 var pluginVmRecipeArtifactSchema = lazyZodSchema(
   () => external_exports.object({
     schemaVersion: external_exports.literal(1),
-    id: external_exports.string().regex(UNITY_VM_RECIPE_ID_PATTERN, UNITY_VM_RECIPE_ID_RULE),
+    id: external_exports.string().regex(BORDER_VM_RECIPE_ID_PATTERN, BORDER_VM_RECIPE_ID_RULE),
     name: external_exports.string().trim().min(1).max(128),
     description: external_exports.string().trim().min(1).max(1024).optional(),
-    checkoutMode: external_exports.enum(["unity-worktree", "provisioned-root"]).optional(),
+    checkoutMode: external_exports.enum(["border-worktree", "provisioned-root"]).optional(),
     create: recipeCommandSchema,
     suspend: recipeCommandSchema.optional(),
     resume: recipeCommandSchema.optional(),
@@ -35625,7 +35607,7 @@ async function renameWithWindowsRetry(source, target) {
 var import_promises9 = require("node:fs/promises");
 var import_node_path8 = require("node:path");
 
-// src/shared/unity-profiles/unity-cloud-team-policy.ts
+// src/shared/border-profiles/border-cloud-team-policy.ts
 var import_semver = __toESM(require_semver2());
 
 // src/shared/app-lifecycle/identity/app-version.ts
@@ -35646,9 +35628,9 @@ function isValidAppVersion(value) {
   return parseVersion(value) !== null;
 }
 
-// src/shared/unity-profiles/unity-cloud-team-policy.ts
-var UNITY_CLOUD_TEAM_SETTINGS = "team_settings";
-var UNITY_CLOUD_TEAM_POLICY_FLAGS = {
+// src/shared/border-profiles/border-cloud-team-policy.ts
+var BORDER_CLOUD_TEAM_SETTINGS = "team_settings";
+var BORDER_CLOUD_TEAM_POLICY_FLAGS = {
   mobileRelay: "relay.use",
   bots: "desktop.bots",
   computerUse: "desktop.computerUse",
@@ -35660,7 +35642,7 @@ var UNITY_CLOUD_TEAM_POLICY_FLAGS = {
   allowMemberSources: "plugins.memberSources"
 };
 function getGoverningTeamCapabilities(capabilities) {
-  return capabilities?.flags[UNITY_CLOUD_TEAM_SETTINGS] === true && capabilities.teamPolicy?.orgIds?.length ? capabilities : void 0;
+  return capabilities?.flags[BORDER_CLOUD_TEAM_SETTINGS] === true && capabilities.teamPolicy?.orgIds?.length ? capabilities : void 0;
 }
 var requiredPluginRuleSchema = lazyZodSchema(
   () => external_exports.object({
@@ -35669,7 +35651,7 @@ var requiredPluginRuleSchema = lazyZodSchema(
     version: external_exports.string().max(128).refine((range) => range.trim().length > 0 && (0, import_semver.validRange)(range) !== null)
   })
 );
-var unityCloudTeamPolicySchema = lazyZodSchema(
+var borderCloudTeamPolicySchema = lazyZodSchema(
   () => external_exports.object({
     orgIds: external_exports.array(external_exports.string().min(1)).min(1),
     reportingOrgIds: external_exports.array(external_exports.string().min(1)).optional(),
@@ -35691,9 +35673,9 @@ var unityCloudTeamPolicySchema = lazyZodSchema(
 );
 
 // src/shared/plugins/catalog/plugin-install-link.ts
-var COMMUNITY_MARKETPLACE_GIT_SOURCE = {
+var COMMBORDER_MARKETPLACE_GIT_SOURCE = {
   kind: "git",
-  url: "https://github.com/border-dev/unity-community-plugins.git",
+  url: "https://github.com/border-dev/border-community-plugins.git",
   ref: "main"
 };
 
@@ -35767,30 +35749,30 @@ function isOfficialPluginChannel(source) {
   return source.ref === OFFICIAL_MARKETPLACE_GIT_SOURCE.ref && isOfficialMarketplaceGitSource(source.url);
 }
 function isCommunityPluginChannel(source) {
-  return source.ref === COMMUNITY_MARKETPLACE_GIT_SOURCE.ref && isSameGitRepository(source.url, COMMUNITY_MARKETPLACE_GIT_SOURCE.url);
+  return source.ref === COMMBORDER_MARKETPLACE_GIT_SOURCE.ref && isSameGitRepository(source.url, COMMBORDER_MARKETPLACE_GIT_SOURCE.url);
 }
 function allowsTeamCatalogSource(source, capabilities) {
-  if (capabilities?.flags[UNITY_CLOUD_TEAM_POLICY_FLAGS.plugins] === false) {
+  if (capabilities?.flags[BORDER_CLOUD_TEAM_POLICY_FLAGS.plugins] === false) {
     return false;
   }
   if (findInternalCatalog(source, capabilities)) {
     return true;
   }
   if (isOfficialPluginChannel(source)) {
-    return capabilities?.flags[UNITY_CLOUD_TEAM_POLICY_FLAGS.officialPlugins] !== false;
+    return capabilities?.flags[BORDER_CLOUD_TEAM_POLICY_FLAGS.officialPlugins] !== false;
   }
   if (isCommunityPluginChannel(source)) {
-    return capabilities?.flags[UNITY_CLOUD_TEAM_POLICY_FLAGS.communityPlugins] !== false;
+    return capabilities?.flags[BORDER_CLOUD_TEAM_POLICY_FLAGS.communityPlugins] !== false;
   }
-  return capabilities?.flags[UNITY_CLOUD_TEAM_POLICY_FLAGS.allowMemberSources] !== false;
+  return capabilities?.flags[BORDER_CLOUD_TEAM_POLICY_FLAGS.allowMemberSources] !== false;
 }
 
-// src/main/unity-profiles/cloud-session/profile-cloud-session-identity.ts
+// src/main/border-profiles/cloud-session/profile-cloud-session-identity.ts
 function sessionBelongsToProfile(session, cloud) {
   return !session.identity || !cloud || session.identity.userId === cloud.userId;
 }
 
-// src/main/unity-profiles/cloud-auth/active-team-capabilities.ts
+// src/main/border-profiles/cloud-auth/active-team-capabilities.ts
 var active;
 function getActiveCloudSession() {
   const cloud = active?.profile.cloud;
@@ -35805,7 +35787,7 @@ function getActiveTeamCapabilities() {
 var import_semver2 = __toESM(require_semver2());
 function pluginMirrorRevisionBase(version2) {
   const parsed = (0, import_semver2.parse)(version2);
-  if (!parsed || parsed.prerelease.length !== 2 || parsed.prerelease[0] !== "unity" || !/^(0|[1-9]\d*)$/.test(String(parsed.prerelease[1]))) {
+  if (!parsed || parsed.prerelease.length !== 2 || parsed.prerelease[0] !== "border" || !/^(0|[1-9]\d*)$/.test(String(parsed.prerelease[1]))) {
     return null;
   }
   return `${parsed.major}.${parsed.minor}.${parsed.patch}`;
@@ -35842,7 +35824,7 @@ function requiredPluginInstallError(entry, rules = getActiveTeamCapabilities()?.
 // src/main/plugins/installation/plugin-team-install-policy.ts
 function teamAllowsMemberPluginSource() {
   const capabilities = getActiveTeamCapabilities();
-  return capabilities?.flags[UNITY_CLOUD_TEAM_POLICY_FLAGS.plugins] !== false && capabilities?.flags[UNITY_CLOUD_TEAM_POLICY_FLAGS.allowMemberSources] !== false;
+  return capabilities?.flags[BORDER_CLOUD_TEAM_POLICY_FLAGS.plugins] !== false && capabilities?.flags[BORDER_CLOUD_TEAM_POLICY_FLAGS.allowMemberSources] !== false;
 }
 function teamAllowsPluginInstallSource(source) {
   switch (source.kind) {
@@ -36132,12 +36114,12 @@ async function readPluginManifestText(rootDir) {
 // src/main/plugins/installation/plugin-install-trust.ts
 function pluginInstallTrustError(pluginKey, source) {
   if (source.kind === "bundled") {
-    return source.bundleId === pluginKey && hasOfficialPluginPublisher(pluginKey) ? null : "bundled plugins must use the official orbty-ai publisher";
+    return source.bundleId === pluginKey && hasOfficialPluginPublisher(pluginKey) ? null : "bundled plugins must use the official border-dev publisher";
   }
   if (!isReservedPluginIdentity(pluginKey)) {
     return null;
   }
-  return source.kind === "marketplace" && isOfficialMarketplaceGitSource(source.marketplace.url) && isOfficialOrganizationGitSource(source.plugin.url) ? null : `${pluginKey} uses a name reserved for official Unity plugins; Unity installs it only from its official catalog`;
+  return source.kind === "marketplace" && isOfficialMarketplaceGitSource(source.marketplace.url) && isOfficialOrganizationGitSource(source.plugin.url) ? null : `${pluginKey} uses a name reserved for official Border plugins; Border installs it only from its official catalog`;
 }
 
 // src/main/plugins/installation/plugin-catalog-install-guard.ts
@@ -36290,10 +36272,10 @@ async function readInstallManifest(rootDir, hostVersion) {
     const incompatible = pluginManifestCompatibilityError(raw, hostVersion);
     return { ok: false, error: incompatible ?? `invalid manifest: ${parsed.error}` };
   }
-  if (!satisfiesUnityEngineRange(hostVersion, parsed.manifest.engines.weunity)) {
+  if (!satisfiesBorderEngineRange(hostVersion, parsed.manifest.engines.border)) {
     return {
       ok: false,
-      error: `plugin requires Unity ${parsed.manifest.engines.weunity} (this is ${hostVersion})`
+      error: `plugin requires Border ${parsed.manifest.engines.border} (this is ${hostVersion})`
     };
   }
   return { ok: true, manifest: parsed.manifest };
@@ -36366,7 +36348,7 @@ async function installStagedPluginTree(input2) {
   }
   const blockedReason = input2.blockedPluginReason?.(sourceInspection.pluginKey);
   if (blockedReason) {
-    return { ok: false, error: `plugin is blocked by Unity's safety list: ${blockedReason}` };
+    return { ok: false, error: `plugin is blocked by Border's safety list: ${blockedReason}` };
   }
   const manifestError = input2.manifestError?.(sourceInspection.manifest);
   if (manifestError) {

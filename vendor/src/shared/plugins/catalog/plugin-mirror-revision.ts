@@ -5,7 +5,7 @@ export function pluginMirrorRevisionBase(version: string): string | null {
   if (
     !parsed ||
     parsed.prerelease.length !== 2 ||
-    parsed.prerelease[0] !== 'unity' ||
+    parsed.prerelease[0] !== 'border' ||
     !/^(0|[1-9]\d*)$/.test(String(parsed.prerelease[1]))
   ) {
     return null

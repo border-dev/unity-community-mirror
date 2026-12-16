@@ -2,7 +2,7 @@ import { z } from 'zod'
 import { lazyZodSchema } from '../../schema/lazy-zod-schema'
 import { safePluginDisplayText } from '../manifest/plugin-display-text'
 import { pluginCatalogReleaseSchema, type PluginCatalogRelease } from './plugin-catalog-release'
-import { satisfiesUnityEngineRange } from '../manifest/plugin-manifest-engine-range'
+import { satisfiesBorderEngineRange } from '../manifest/plugin-manifest-engine-range'
 import {
   catalogV2GitSourceSchema,
   marketplaceCategorySchema,
@@ -18,13 +18,13 @@ import {
 } from '../manifest/plugin-schema-field-docs'
 
 /**
- * The plugin catalog (`unity-catalog.json`). The name never changes; `catalogVersion` does, and
+ * The plugin catalog (`border-catalog.json`). The name never changes; `catalogVersion` does, and
  * only for a change older clients cannot ignore. Everything below is tolerant by design: a
  * catalog only lists, and installing re-checks the exact bytes, so an older client keeps
  * whatever it can understand instead of losing the whole catalog. CI and `validate` are the
  * strict checks.
  */
-export const PLUGIN_CATALOG_FILENAME = 'unity-catalog.json'
+export const PLUGIN_CATALOG_FILENAME = 'border-catalog.json'
 export const PLUGIN_CATALOG_VERSION = 2
 export const PLUGIN_CATALOG_RELEASE_LIMIT = 32
 
@@ -55,7 +55,7 @@ export const pluginCatalogEntrySchema = lazyZodSchema(() =>
         .catch(undefined)
         .meta(
           pluginFieldDoc(
-            "GitHub's numeric id of the repository owner, recorded the first time the plugin was listed. Names can be renamed or re-registered; this id cannot. Informational: Unity does not read it yet, and older Unity ignores it.",
+            "GitHub's numeric id of the repository owner, recorded the first time the plugin was listed. Names can be renamed or re-registered; this id cannot. Informational: Border does not read it yet, and older Border ignores it.",
             PLUGIN_DERIVED_PUBLISHER_SINCE,
             [1_234_567]
           )
@@ -80,10 +80,10 @@ export const pluginCatalogEntrySchema = lazyZodSchema(() =>
         .transform((releases) =>
           releases.filter((release) => release !== undefined).slice(0, PLUGIN_CATALOG_RELEASE_LIMIT)
         )
-        .refine((releases) => releases.length > 0, 'needs at least one release this Unity can read')
+        .refine((releases) => releases.length > 0, 'needs at least one release this Border can read')
         .meta({
           ...pluginFieldDoc(
-            `Installable releases, newest first. Unity installs the first one whose \`minimumUnity\` it meets, so keep older releases listed when you raise \`engines.weunity\`. At most ${PLUGIN_CATALOG_RELEASE_LIMIT}.`,
+            `Installable releases, newest first. Border installs the first one whose \`minimumBorder\` it meets, so keep older releases listed when you raise \`engines.border\`. At most ${PLUGIN_CATALOG_RELEASE_LIMIT}.`,
             NEXT
           ),
           minItems: 1,
@@ -98,7 +98,7 @@ const catalogVersionSchema = lazyZodSchema(() =>
     .literal(PLUGIN_CATALOG_VERSION)
     .meta(
       pluginFieldDoc(
-        'Catalog format. Raised only for a change older Unity cannot ignore; a newer Unity reads this one.',
+        'Catalog format. Raised only for a change older Border cannot ignore; a newer Border reads this one.',
         NEXT
       )
     )
@@ -111,7 +111,7 @@ export const pluginCatalogDocumentSchema = lazyZodSchema(() =>
       .string()
       .max(2048)
       .optional()
-      .meta(pluginFieldDoc('JSON Schema URL for editor completion. Ignored by Unity.', NEXT)),
+      .meta(pluginFieldDoc('JSON Schema URL for editor completion. Ignored by Border.', NEXT)),
     catalogVersion: catalogVersionSchema,
     ...marketplaceHeaderFields,
     plugins: z
@@ -119,7 +119,7 @@ export const pluginCatalogDocumentSchema = lazyZodSchema(() =>
       .max(PLUGIN_MARKETPLACE_ENTRY_LIMIT)
       .meta(
         pluginFieldDoc(
-          `Listed plugins, at most ${PLUGIN_MARKETPLACE_ENTRY_LIMIT}. Each \`id\` should appear once; Unity keeps the first. An entry this Unity cannot read is skipped, never fatal.`,
+          `Listed plugins, at most ${PLUGIN_MARKETPLACE_ENTRY_LIMIT}. Each \`id\` should appear once; Border keeps the first. An entry this Border cannot read is skipped, never fatal.`,
           NEXT
         )
       )
@@ -149,7 +149,7 @@ export const pluginCatalogSchema = lazyZodSchema(() =>
           return []
         }
         seen.add(id)
-        // Why dropped: listings are cached in a strict shape that older Unity reads back after a downgrade.
+        // Why dropped: listings are cached in a strict shape that older Border reads back after a downgrade.
         const { ownerId: _ownerId, ...entry } = parsed.data
         return [entry]
       })
@@ -165,23 +165,23 @@ export function pluginCatalogVersionError(raw: unknown): string | null {
   return typeof version === 'number' &&
     Number.isInteger(version) &&
     version > PLUGIN_CATALOG_VERSION
-    ? `uses catalog format ${version}; update Unity to browse this catalog`
+    ? `uses catalog format ${version}; update Border to browse this catalog`
     : null
 }
 
 /** The release this host should offer: the first (newest) it can install, else the one needing
- *  the least newer Unity, so the listing can say "Needs Unity X" with the smallest X. */
+ *  the least newer Border, so the listing can say "Needs Border X" with the smallest X. */
 export function selectPluginCatalogRelease(
   releases: readonly PluginCatalogRelease[],
   hostVersion: string
 ): PluginCatalogRelease | undefined {
   const installable = releases.find((release) =>
-    satisfiesUnityEngineRange(hostVersion, `>=${release.minimumUnity}`)
+    satisfiesBorderEngineRange(hostVersion, `>=${release.minimumBorder}`)
   )
   if (installable) {
     return installable
   }
   return [...releases].sort((a, b) =>
-    satisfiesUnityEngineRange(a.minimumUnity, `>=${b.minimumUnity}`) ? 1 : -1
+    satisfiesBorderEngineRange(a.minimumBorder, `>=${b.minimumBorder}`) ? 1 : -1
   )[0]
 }

@@ -8,11 +8,11 @@ import {
 
 export const PLUGIN_INSTALL_LINK_MAX_LENGTH = 2048
 const CATALOG_URL_MAX_LENGTH = 512
-const PLUGIN_INSTALL_LINK_PREFIX = 'weunity://plugins'
+const PLUGIN_INSTALL_LINK_PREFIX = 'border://plugins'
 
-export const COMMUNITY_MARKETPLACE_GIT_SOURCE: PluginMarketplaceGitSource = {
+export const COMMBORDER_MARKETPLACE_GIT_SOURCE: PluginMarketplaceGitSource = {
   kind: 'git',
-  url: 'https://github.com/border-dev/unity-community-plugins.git',
+  url: 'https://github.com/border-dev/border-community-plugins.git',
   ref: 'main'
 }
 
@@ -43,7 +43,7 @@ function parseCatalog(value: string | null): PluginInstallLinkCatalog | null {
     return { kind: 'official' }
   }
   if (value === 'community') {
-    return { kind: 'community', source: COMMUNITY_MARKETPLACE_GIT_SOURCE }
+    return { kind: 'community', source: COMMBORDER_MARKETPLACE_GIT_SOURCE }
   }
   if (value.length > CATALOG_URL_MAX_LENGTH || !isAllowedPluginGitUrl(value)) {
     return null
@@ -52,7 +52,7 @@ function parseCatalog(value: string | null): PluginInstallLinkCatalog | null {
   return isOfficialMarketplaceGitSource(source.url) ? { kind: 'official' } : { kind: 'url', source }
 }
 
-/** `weunity://plugins/<publisher.id>?catalog=<official|community|https or ssh URL>`; null when malformed. */
+/** `border://plugins/<publisher.id>?catalog=<official|community|https or ssh URL>`; null when malformed. */
 export function parsePluginInstallLink(value: string): PluginInstallLink | null {
   if (value.length > PLUGIN_INSTALL_LINK_MAX_LENGTH || !isPluginInstallLinkArgument(value)) {
     return null

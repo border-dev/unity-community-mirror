@@ -23,7 +23,7 @@ export function refreshBundledPluginHashes(
   if (index.version !== 1 || !Array.isArray(index.plugins)) {
     throw new Error('generic-rename: invalid bundled plugin index')
   }
-  const directory = mkdtempSync(join(tmpdir(), 'unity-plugin-hashes-'))
+  const directory = mkdtempSync(join(tmpdir(), 'border-plugin-hashes-'))
   try {
     for (const entry of index.plugins) {
       if (

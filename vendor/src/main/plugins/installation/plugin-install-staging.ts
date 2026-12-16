@@ -5,7 +5,7 @@ import {
   PLUGIN_MANIFEST_FILENAME,
   parseHostPluginManifest,
   qualifiedPluginKey,
-  satisfiesUnityEngineRange,
+  satisfiesBorderEngineRange,
   type PluginManifest,
   type PluginManifestWithPublisher
 } from '../../../shared/plugins/manifest/plugin-manifest'
@@ -70,10 +70,10 @@ async function readInstallManifest(
     const incompatible = pluginManifestCompatibilityError(raw, hostVersion)
     return { ok: false, error: incompatible ?? `invalid manifest: ${parsed.error}` }
   }
-  if (!satisfiesUnityEngineRange(hostVersion, parsed.manifest.engines.weunity)) {
+  if (!satisfiesBorderEngineRange(hostVersion, parsed.manifest.engines.border)) {
     return {
       ok: false,
-      error: `plugin requires Unity ${parsed.manifest.engines.weunity} (this is ${hostVersion})`
+      error: `plugin requires Border ${parsed.manifest.engines.border} (this is ${hostVersion})`
     }
   }
   return { ok: true, manifest: parsed.manifest }
@@ -182,7 +182,7 @@ export async function installStagedPluginTree(input: {
   }
   const blockedReason = input.blockedPluginReason?.(sourceInspection.pluginKey)
   if (blockedReason) {
-    return { ok: false, error: `plugin is blocked by Unity's safety list: ${blockedReason}` }
+    return { ok: false, error: `plugin is blocked by Border's safety list: ${blockedReason}` }
   }
   const manifestError = input.manifestError?.(sourceInspection.manifest)
   if (manifestError) {

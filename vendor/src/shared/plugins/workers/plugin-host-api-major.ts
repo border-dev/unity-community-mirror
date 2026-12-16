@@ -1,6 +1,6 @@
 import { z } from 'zod'
 
-/** Host API major this Unity implements. A new major ships beside the old one, never in place. */
+/** Host API major this Border implements. A new major ships beside the old one, never in place. */
 export const PLUGIN_HOST_API_MAJOR = 1
 
 /** `pluginApi` manifest value: refused with a reason instead of loading against the wrong API. */
@@ -9,7 +9,7 @@ export const pluginApiMajorSchema = z
   .refine((major) => major === PLUGIN_HOST_API_MAJOR, {
     error: (issue) =>
       typeof issue.input === 'number' && issue.input > PLUGIN_HOST_API_MAJOR
-        ? `targets host API ${issue.input}, but this Unity supports only ${PLUGIN_HOST_API_MAJOR}; update Unity`
+        ? `targets host API ${issue.input}, but this Border supports only ${PLUGIN_HOST_API_MAJOR}; update Border`
         : `must be ${PLUGIN_HOST_API_MAJOR}`
   })
   // Why const for editors only: the refine above gives the runtime its clearer message.

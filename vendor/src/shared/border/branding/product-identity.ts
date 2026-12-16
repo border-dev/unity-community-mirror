@@ -25,7 +25,7 @@ export const PRODUCT_LINUX_EXECUTABLE_NAME: string = identity.ideCommand
 export const PRODUCT_PUBLISHER: string = identity.publisher
 /**
  * Optional short alias of the command. Installed only when nothing else answers to it on PATH: the
- * name belongs to other software on many machines (Unity Technologies, a user's own tools).
+ * name belongs to other software on many machines (Border Technologies, a user's own tools).
  */
 export const PRODUCT_COMMAND_ALIAS: string = identity.commandAlias
 export const PRODUCT_DEV_COMMAND = identity.devCommand
@@ -86,7 +86,7 @@ export const PRODUCT_BUNDLE_IDS: Readonly<typeof identity.bundleIds> = identity.
 export const PRODUCT_MOBILE_APP_ID: string = identity.mobile.appId
 export const PRODUCT_MOBILE_ANDROID_PACKAGE: string = identity.mobile.androidPackage
 /**
- * False until Unity has its own push project (Firebase/APNs gateway): the mobile app then requests no
+ * False until Border has its own push project (Firebase/APNs gateway): the mobile app then requests no
  * device push token, and the build carries no Firebase configuration of any other product.
  */
 export const PRODUCT_MOBILE_PUSH_AVAILABLE: boolean = identity.mobile.pushProject !== null
@@ -128,12 +128,12 @@ const NATIVE_ADDON_NAMES: Readonly<Record<string, string>> = identity.nativeAddo
 
 export const PRODUCT_FILE_PREFIX: string = PRODUCT_NAME.toLowerCase()
 
-/** File name of a native helper the package ships (`unity-keyboard-layout`, ...). */
+/** File name of a native helper the package ships (`border-keyboard-layout`, ...). */
 export function productHelperName(suffix: string): string {
   return NATIVE_HELPER_NAMES[suffix] ?? `${PRODUCT_FILE_PREFIX}-${suffix}`
 }
 
-/** File name of a native Node addon the package ships (`unity_menu_dead_key`, ...). */
+/** File name of a native Node addon the package ships (`border_menu_dead_key`, ...). */
 export function productAddonName(suffix: string): string {
   return NATIVE_ADDON_NAMES[suffix] ?? `${PRODUCT_FILE_PREFIX}_${suffix}`
 }

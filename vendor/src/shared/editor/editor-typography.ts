@@ -121,7 +121,7 @@ export function resolveEditorLigaturesMode(
   return mode === 'on' || mode === 'auto' ? mode : 'off'
 }
 
-/** Profiles saved before the preference existed keep Unity's previous wrapped default. */
+/** Profiles saved before the preference existed keep Border's previous wrapped default. */
 export function resolveFileEditorWordWrap(editorWordWrap: boolean | undefined): 'on' | 'off' {
   return editorWordWrap === false ? 'off' : 'on'
 }

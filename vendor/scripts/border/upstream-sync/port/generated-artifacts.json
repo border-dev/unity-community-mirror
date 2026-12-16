@@ -23,14 +23,14 @@
         "skills/jira-tickets/SKILL.md",
         "skills/linear-tickets/SKILL.md",
         "skills/orchestration/SKILL.md",
-        "skills/unity-cli/SKILL.md",
-        "skills/unity-computer-use/SKILL.md",
-        "skills/unity-emulator/SKILL.md",
-        "skills/unity-emulator-android/SKILL.md",
-        "skills/unity-jira/SKILL.md",
-        "skills/unity-linear/SKILL.md",
-        "skills/unity-per-workspace-env/SKILL.md",
-        "skills/unity-plugin-authoring/SKILL.md"
+        "skills/border-cli/SKILL.md",
+        "skills/border-computer-use/SKILL.md",
+        "skills/border-emulator/SKILL.md",
+        "skills/border-emulator-android/SKILL.md",
+        "skills/border-jira/SKILL.md",
+        "skills/border-linear/SKILL.md",
+        "skills/border-per-workspace-env/SKILL.md",
+        "skills/border-plugin-authoring/SKILL.md"
       ],
       "inputs": [
         "skill-guides/**",
@@ -75,7 +75,7 @@
     },
     {
       "id": "plugin-host-types",
-      "outputs": ["resources/plugins/types/unity-host.d.ts"],
+      "outputs": ["resources/plugins/types/border-host.d.ts"],
       "inputs": ["src/shared/plugins/**", "config/scripts/plugin-authoring/generated-contracts/**"],
       "command": [
         "config/scripts/plugin-authoring/generated-contracts/generate-plugin-author-typings.mjs"
@@ -84,10 +84,10 @@
     {
       "id": "plugin-declarative-runtime",
       "outputs": [
-        "resources/plugins/declarative/unity-runtime.mjs",
-        "resources/plugins/declarative/unity-testing.mjs",
-        "resources/plugins/declarative/unity-test-hooks.mjs",
-        "resources/plugins/declarative/unity-test-register.mjs"
+        "resources/plugins/declarative/border-runtime.mjs",
+        "resources/plugins/declarative/border-testing.mjs",
+        "resources/plugins/declarative/border-test-hooks.mjs",
+        "resources/plugins/declarative/border-test-register.mjs"
       ],
       "inputs": [
         "src/shared/plugins/declarative/**",
@@ -172,8 +172,8 @@
     {
       "id": "plugin-schemas",
       "outputs": [
-        "docs/schemas/plugins/unity-plugin.v2.schema.json",
-        "docs/schemas/plugins/unity-catalog.v2.schema.json",
+        "docs/schemas/plugins/border-plugin.v2.schema.json",
+        "docs/schemas/plugins/border-catalog.v2.schema.json",
         "docs/reference/plugin-manifest.md",
         "docs/reference/plugin-catalog.md",
         "docs/reference/plugin-host-api.md",
@@ -185,12 +185,12 @@
     {
       "id": "plugin-skill-references",
       "outputs": [
-        "skill-guides/unity-plugin-authoring/references/cli.md",
-        "skill-guides/unity-plugin-authoring/references/components.md",
-        "skill-guides/unity-plugin-authoring/references/events.md",
-        "skill-guides/unity-plugin-authoring/references/host-api.md",
-        "skill-guides/unity-plugin-authoring/references/manifest.md",
-        "skill-guides/unity-plugin-authoring/references/testing.md"
+        "skill-guides/border-plugin-authoring/references/cli.md",
+        "skill-guides/border-plugin-authoring/references/components.md",
+        "skill-guides/border-plugin-authoring/references/events.md",
+        "skill-guides/border-plugin-authoring/references/host-api.md",
+        "skill-guides/border-plugin-authoring/references/manifest.md",
+        "skill-guides/border-plugin-authoring/references/testing.md"
       ],
       "inputs": [
         "src/shared/plugins/**",
@@ -205,28 +205,28 @@
       "after": ["plugin-host-types", "plugin-declarative-runtime", "plugin-schemas"]
     },
     {
-      "id": "cargo-unity-sidecar",
-      "outputs": ["native/unity-sidecar/Cargo.lock"],
+      "id": "cargo-border-sidecar",
+      "outputs": ["native/border-sidecar/Cargo.lock"],
       "inputs": [
-        "native/unity-sidecar/**/Cargo.toml",
-        "native/unity-sidecar/Cargo.toml",
-        "native/unity-sidecar/.cargo/**"
+        "native/border-sidecar/**/Cargo.toml",
+        "native/border-sidecar/Cargo.toml",
+        "native/border-sidecar/.cargo/**"
       ],
-      "cargoRoot": "native/unity-sidecar",
+      "cargoRoot": "native/border-sidecar",
       "toolchain": {
         "cargo": "1.100.1",
         "rustc": "1.100.1"
       }
     },
     {
-      "id": "cargo-unity-terminal-host",
-      "outputs": ["native/unity-terminal-host/Cargo.lock"],
+      "id": "cargo-border-terminal-host",
+      "outputs": ["native/border-terminal-host/Cargo.lock"],
       "inputs": [
-        "native/unity-terminal-host/Cargo.toml",
-        "native/unity-terminal-host/**/Cargo.toml",
-        "native/unity-terminal-host/.cargo/**"
+        "native/border-terminal-host/Cargo.toml",
+        "native/border-terminal-host/**/Cargo.toml",
+        "native/border-terminal-host/.cargo/**"
       ],
-      "cargoRoot": "native/unity-terminal-host",
+      "cargoRoot": "native/border-terminal-host",
       "toolchain": {
         "cargo": "1.100.1",
         "rustc": "1.100.1"
@@ -263,7 +263,7 @@
       "reason": "Reviewed diagnostic ceilings, not reproducible outputs; no renamed paths in the current baseline."
     },
     {
-      "path": "resources/plugins/declarative/weunity.d.ts",
+      "path": "resources/plugins/declarative/border.d.ts",
       "reason": "Handwritten declarations with a generated host-method region keyed by brand-independent API method names; whole-file regeneration would discard handwritten inputs."
     }
   ]

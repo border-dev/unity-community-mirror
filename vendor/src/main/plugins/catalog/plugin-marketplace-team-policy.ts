@@ -1,15 +1,15 @@
-import type { UnityCloudCapabilities } from '../../../shared/unity-profiles/unity-cloud-capabilities'
+import type { BorderCloudCapabilities } from '../../../shared/border-profiles/border-cloud-capabilities'
 import {
-  UNITY_CLOUD_TEAM_POLICY_FLAGS as flags,
+  BORDER_CLOUD_TEAM_POLICY_FLAGS as flags,
   type RequiredPluginRule
-} from '../../../shared/unity-profiles/unity-cloud-team-policy'
+} from '../../../shared/border-profiles/border-cloud-team-policy'
 import {
   isOfficialMarketplaceGitSource,
   isSameGitRepository,
   OFFICIAL_MARKETPLACE_GIT_SOURCE,
   type PluginMarketplaceGitSource
 } from '../../../shared/plugins/catalog/plugin-marketplace'
-import { COMMUNITY_MARKETPLACE_GIT_SOURCE } from '../../../shared/plugins/catalog/plugin-install-link'
+import { COMMBORDER_MARKETPLACE_GIT_SOURCE } from '../../../shared/plugins/catalog/plugin-install-link'
 import {
   marketplaceSourceId,
   type PluginMarketplaceRegisteredSource,
@@ -24,7 +24,7 @@ function sameCatalog(left: CatalogSource, right: CatalogSource): boolean {
 
 function findInternalCatalog(
   source: CatalogSource,
-  capabilities: UnityCloudCapabilities | undefined
+  capabilities: BorderCloudCapabilities | undefined
 ) {
   return capabilities?.teamPolicy?.internalCatalogs?.find((catalog) => sameCatalog(catalog, source))
 }
@@ -37,7 +37,7 @@ export function isOfficialPluginChannel(source: CatalogSource): boolean {
 
 export function getCatalogManagingTeams(
   source: CatalogSource,
-  capabilities: UnityCloudCapabilities | undefined
+  capabilities: BorderCloudCapabilities | undefined
 ): string[] | undefined {
   if (!findInternalCatalog(source, capabilities)) {
     return undefined
@@ -51,14 +51,14 @@ export function getCatalogManagingTeams(
 
 export function isCommunityPluginChannel(source: CatalogSource): boolean {
   return (
-    source.ref === COMMUNITY_MARKETPLACE_GIT_SOURCE.ref &&
-    isSameGitRepository(source.url, COMMUNITY_MARKETPLACE_GIT_SOURCE.url)
+    source.ref === COMMBORDER_MARKETPLACE_GIT_SOURCE.ref &&
+    isSameGitRepository(source.url, COMMBORDER_MARKETPLACE_GIT_SOURCE.url)
   )
 }
 
 export function allowsTeamCatalogSource(
   source: CatalogSource,
-  capabilities: UnityCloudCapabilities | undefined
+  capabilities: BorderCloudCapabilities | undefined
 ): boolean {
   if (capabilities?.flags[flags.plugins] === false) {
     return false
@@ -76,7 +76,7 @@ export function allowsTeamCatalogSource(
 }
 
 export class PluginMarketplaceTeamPolicy {
-  constructor(private readonly getCapabilities?: () => UnityCloudCapabilities | undefined) {}
+  constructor(private readonly getCapabilities?: () => BorderCloudCapabilities | undefined) {}
 
   allows(source: PluginMarketplaceGitSource, capabilities = this.getCapabilities?.()): boolean {
     return allowsTeamCatalogSource(source, capabilities)

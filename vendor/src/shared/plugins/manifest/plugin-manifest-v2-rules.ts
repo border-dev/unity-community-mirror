@@ -5,7 +5,7 @@ import {
   type PluginExecutionProfile
 } from '../contributions/plugin-execution-profile'
 import { pluginCapabilityReachable } from '../capabilities/plugin-capability-reach'
-import { unityEngineRangeSchema, satisfiesUnityEngineRange } from './plugin-manifest-engine-range'
+import { borderEngineRangeSchema, satisfiesBorderEngineRange } from './plugin-manifest-engine-range'
 import {
   PLUGIN_DERIVED_PUBLISHER_SINCE,
   PLUGIN_SOURCE_MODULES_SINCE
@@ -44,34 +44,34 @@ export function validatePluginManifestV2Rules(manifest: V2RuleSubject, ctx: Refi
   })
 }
 
-/** Why authoring only: Unity before PLUGIN_DERIVED_PUBLISHER_SINCE requires `publisher`, so a
- *  manifest without it must say "requires Unity X" there instead of failing to parse. */
+/** Why authoring only: Border before PLUGIN_DERIVED_PUBLISHER_SINCE requires `publisher`, so a
+ *  manifest without it must say "requires Border X" there instead of failing to parse. */
 export function validateOmittedPublisherFloor(
-  manifest: { publisher?: string; engines: { weunity: string } },
+  manifest: { publisher?: string; engines: { border: string } },
   ctx: RefinementCtx
 ): void {
   if (
     manifest.publisher !== undefined ||
-    !unityEngineRangeSchema.safeParse(manifest.engines.weunity).success ||
-    satisfiesUnityEngineRange(manifest.engines.weunity.slice(2), `>=${PLUGIN_DERIVED_PUBLISHER_SINCE}`)
+    !borderEngineRangeSchema.safeParse(manifest.engines.border).success ||
+    satisfiesBorderEngineRange(manifest.engines.border.slice(2), `>=${PLUGIN_DERIVED_PUBLISHER_SINCE}`)
   ) {
     return
   }
   ctx.addIssue({
     code: 'custom',
-    path: ['engines', 'weunity'],
-    message: `must be at least >=${PLUGIN_DERIVED_PUBLISHER_SINCE} when publisher is left out, because older Unity requires publisher`
+    path: ['engines', 'border'],
+    message: `must be at least >=${PLUGIN_DERIVED_PUBLISHER_SINCE} when publisher is left out, because older Border requires publisher`
   })
 }
 
 const engineBelow = (range: string, version: string): boolean =>
-  unityEngineRangeSchema.safeParse(range).success &&
-  !satisfiesUnityEngineRange(range.slice(2), `>=${version}`)
+  borderEngineRangeSchema.safeParse(range).success &&
+  !satisfiesBorderEngineRange(range.slice(2), `>=${version}`)
 
-/** Why authoring only: older Unity serves a `.tsx` entry as raw bytes, so it must not install it. */
+/** Why authoring only: older Border serves a `.tsx` entry as raw bytes, so it must not install it. */
 export function validateSourceModuleEntryFloor(
   manifest: {
-    engines: { weunity: string }
+    engines: { border: string }
     main?: string
     contributes: {
       panels: readonly { entry: string }[]
@@ -84,11 +84,11 @@ export function validateSourceModuleEntryFloor(
   const usesSource = [...panels, ...customEditors].some((item) =>
     isPluginSourceModulePath(item.entry)
   )
-  if (usesSource && engineBelow(manifest.engines.weunity, PLUGIN_SOURCE_MODULES_SINCE)) {
+  if (usesSource && engineBelow(manifest.engines.border, PLUGIN_SOURCE_MODULES_SINCE)) {
     ctx.addIssue({
       code: 'custom',
-      path: ['engines', 'weunity'],
-      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when a panel or editor entry is a .ts, .tsx, .mts or .jsx file, because older Unity does not transpile it`
+      path: ['engines', 'border'],
+      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when a panel or editor entry is a .ts, .tsx, .mts or .jsx file, because older Border does not transpile it`
     })
   }
   const main = manifest.main?.toLowerCase()
@@ -101,11 +101,11 @@ export function validateSourceModuleEntryFloor(
       path: ['main'],
       message: 'a worker runs in Node with no JSX; use a .ts, .mts, .js or .mjs file'
     })
-  } else if (engineBelow(manifest.engines.weunity, PLUGIN_SOURCE_MODULES_SINCE)) {
+  } else if (engineBelow(manifest.engines.border, PLUGIN_SOURCE_MODULES_SINCE)) {
     ctx.addIssue({
       code: 'custom',
-      path: ['engines', 'weunity'],
-      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when main is a .ts or .mts file, because older Unity does not transpile it`
+      path: ['engines', 'border'],
+      message: `must be at least >=${PLUGIN_SOURCE_MODULES_SINCE} when main is a .ts or .mts file, because older Border does not transpile it`
     })
   }
 }

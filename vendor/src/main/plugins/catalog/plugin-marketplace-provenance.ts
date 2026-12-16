@@ -111,12 +111,12 @@ export function validateMarketplaceProvenance(
     }
     if (!official) {
       throw new Error(
-        `${entry.id} uses a name reserved for official Unity plugins; only Unity's official catalog may list it`
+        `${entry.id} uses a name reserved for official Border plugins; only Border's official catalog may list it`
       )
     }
     if (!isOfficialOrganizationGitSource(entry.source.url)) {
       throw new Error(
-        `reserved plugin identity ${entry.id} must resolve to the orbty-ai organization`
+        `reserved plugin identity ${entry.id} must resolve to the border-dev organization`
       )
     }
   }

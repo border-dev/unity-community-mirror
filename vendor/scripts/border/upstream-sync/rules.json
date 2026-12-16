@@ -9,48 +9,48 @@
   },
   "files": [
     {
-      "path": "src/shared/unity/branding/product-identity.json",
+      "path": "src/shared/border/branding/product-identity.json",
       "sha256": "f67ccbb123058ce2ea93d31257df001a8b39317c32c6fcc77811c47d3c5e9eec",
       "replacements": [
         {
-          "before": "\"com.forge.unity.helper\"",
-          "after": "\"forge.unity.helper\"",
+          "before": "\"com.forge.border.helper\"",
+          "after": "\"forge.border.helper\"",
           "count": 1,
           "kind": "translation"
         },
         {
-          "before": "\"com.forge.unity.dev\"",
-          "after": "\"forge.unity.dev\"",
+          "before": "\"com.forge.border.dev\"",
+          "after": "\"forge.border.dev\"",
           "count": 1,
           "kind": "translation"
         },
         {
-          "before": "\"com.forge.unity.dev.helper\"",
-          "after": "\"forge.unity.dev.helper\"",
+          "before": "\"com.forge.border.dev.helper\"",
+          "after": "\"forge.border.dev.helper\"",
           "count": 1,
           "kind": "translation"
         },
         {
-          "before": "\"com.forge.unity.local\"",
-          "after": "\"forge.unity.local\"",
+          "before": "\"com.forge.border.local\"",
+          "after": "\"forge.border.local\"",
           "count": 1,
           "kind": "translation"
         },
         {
-          "before": "\"com.forge.unity.local.helper\"",
-          "after": "\"forge.unity.local.helper\"",
+          "before": "\"com.forge.border.local.helper\"",
+          "after": "\"forge.border.local.helper\"",
           "count": 1,
           "kind": "translation"
         },
         {
-          "before": "\"com.forge.unity.computer-use\"",
-          "after": "\"forge.unity.computer-use\"",
+          "before": "\"com.forge.border.computer-use\"",
+          "after": "\"forge.border.computer-use\"",
           "count": 1,
           "kind": "translation"
         },
         {
-          "before": "\"com.forge.unity.terminal-host\"",
-          "after": "\"forge.unity.terminal-host\"",
+          "before": "\"com.forge.border.terminal-host\"",
+          "after": "\"forge.border.terminal-host\"",
           "count": 1,
           "kind": "translation"
         },
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "path": "src/shared/unity/branding/product-identity.ts",
+      "path": "src/shared/border/branding/product-identity.ts",
       "sha256": "6bfd0a905602d6da44c5c53c2f0078692ac7cd87ff5948e272c5f928c0a8b549",
       "replacements": [
         {
@@ -80,7 +80,7 @@
       "replacements": [
         {
           "before": "resources/logo.svg'",
-          "after": "resources/unity/icon-source/unity-mark.svg'",
+          "after": "resources/border/icon-source/border-mark.svg'",
           "count": 1,
           "kind": "adapter"
         }
@@ -92,7 +92,7 @@
       "replacements": [
         {
           "before": "resources/logo.svg'",
-          "after": "resources/unity/icon-source/unity-mark-mono.svg'",
+          "after": "resources/border/icon-source/border-mark-mono.svg'",
           "count": 1,
           "kind": "adapter"
         }
@@ -104,7 +104,7 @@
       "replacements": [
         {
           "before": "import { Menu, Tray,",
-          "after": "import { PRODUCT_NAME, PRODUCT_DEV_DISPLAY_NAME } from '../../shared/unity/branding/product-identity'\nimport { Menu, Tray,",
+          "after": "import { PRODUCT_NAME, PRODUCT_DEV_DISPLAY_NAME } from '../../shared/border/branding/product-identity'\nimport { Menu, Tray,",
           "count": 1,
           "kind": "adapter"
         },
@@ -128,7 +128,7 @@
       "replacements": [
         {
           "before": "import { useState }",
-          "after": "import { PRODUCT_NAME, PRODUCT_PUBLIC_LINKS } from '../../../src/shared/unity/branding/product-identity'\nimport { useState }",
+          "after": "import { PRODUCT_NAME, PRODUCT_PUBLIC_LINKS } from '../../../src/shared/border/branding/product-identity'\nimport { useState }",
           "count": 1,
           "kind": "adapter"
         },
@@ -152,7 +152,7 @@
         },
         {
           "before": "<OrcaLogo size={28} />",
-          "after": "<Image source={require('../../../resources/unity/icon.png')} style={{ width: 28, height: 28 }} />",
+          "after": "<Image source={require('../../../resources/border/icon.png')} style={{ width: 28, height: 28 }} />",
           "count": 1,
           "kind": "adapter"
         },
@@ -231,7 +231,7 @@
       ],
       "finalAdapter": {
         "beforeSha256": "899f0966a5dae77a014a29b2fcca1c46a1567187b8133cf80c0a20978aa01910",
-        "after": "import {\n  PRODUCT_NAME,\n  PRODUCT_PUBLIC_LINKS\n} from '../../../src/shared/unity/branding/product-identity'\nimport { useState } from 'react'\nimport { View, Text, Image } from 'react-native'\nimport { Globe } from 'lucide-react-native'\nimport Svg, { Path } from 'react-native-svg'\nimport { LIST_LEADING_INSET, ListRow } from '../components/list/ListGroup'\nimport { useMobileTranslation } from '../i18n/use-mobile-translation'\nimport { colors, spacing, typography } from '../theme/mobile-theme'\nimport { themedStyleSheet } from '../theme/themed-styles'\nimport { useMobileColorScheme } from '../theme/use-mobile-color-scheme'\nimport { SettingsScreen, SettingsSection } from './settings-screen-frame'\n\nfunction GithubIcon({ size = 16, color = colors.textSecondary }) {\n  useMobileColorScheme()\n  return (\n    <Svg width={size} height={size} viewBox=\"0 0 24 24\" fill={color}>\n      <Path d=\"M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z\" />\n    </Svg>\n  )\n}\n\nfunction XIcon({ size = 16, color = colors.textSecondary }) {\n  useMobileColorScheme()\n  return (\n    <Svg width={size} height={size} viewBox=\"0 0 24 24\" fill={color}>\n      <Path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z\" />\n    </Svg>\n  )\n}\n\nexport default function AboutScreen({\n  onBack,\n  openExternal,\n  versionLabel\n}: {\n  onBack: () => void\n  openExternal: (url: string) => Promise<unknown>\n  versionLabel: string\n}) {\n  const t = useMobileTranslation()\n  useMobileColorScheme()\n  const [error, setError] = useState(false)\n  const openLink = (url: string | null) => {\n    if (!url) {\n      return\n    }\n    setError(false)\n    void openExternal(url).catch(() => setError(true))\n  }\n\n  return (\n    <SettingsScreen title={t('settings.aboutScreen.title', 'About')} onBack={onBack}>\n      <View style={styles.brand}>\n        <Image\n          source={require('../../../resources/unity/icon.png')}\n          style={{ width: 28, height: 28 }}\n        />\n        <Text style={styles.brandName}>{PRODUCT_NAME}</Text>\n        <Text style={styles.brandSub}>\n          {t('settings.aboutScreen.tagline', 'Open-source agent IDE for 100x builders')}\n        </Text>\n      </View>\n\n      {(PRODUCT_PUBLIC_LINKS.website ||\n        PRODUCT_PUBLIC_LINKS.source ||\n        PRODUCT_PUBLIC_LINKS.social) && (\n        <SettingsSection first separatorInset={LIST_LEADING_INSET}>\n          {PRODUCT_PUBLIC_LINKS.website && (\n            <ListRow\n              key=\"website\"\n              title={PRODUCT_PUBLIC_LINKS.website}\n              leading={<Globe size={18} color={colors.textSecondary} />}\n              accessibilityLabel={t('settings.aboutScreen.website', '{{productName}} website')}\n              onPress={() => openLink(PRODUCT_PUBLIC_LINKS.website)}\n            />\n          )}\n          {PRODUCT_PUBLIC_LINKS.source && (\n            <ListRow\n              key=\"source\"\n              title={PRODUCT_PUBLIC_LINKS.source}\n              leading={<GithubIcon size={18} />}\n              accessibilityLabel={t(\n                'settings.aboutScreen.sourceCode',\n                '{{productName}} source code'\n              )}\n              onPress={() => openLink(PRODUCT_PUBLIC_LINKS.source)}\n            />\n          )}\n          {PRODUCT_PUBLIC_LINKS.social && (\n            <ListRow\n              key=\"social\"\n              title={PRODUCT_PUBLIC_LINKS.social}\n              leading={<XIcon size={18} />}\n              accessibilityLabel={t('settings.aboutScreen.socialProfile', '{{productName}} on X')}\n              onPress={() => openLink(PRODUCT_PUBLIC_LINKS.social)}\n            />\n          )}\n        </SettingsSection>\n      )}\n\n      <Text style={styles.versionText}>{versionLabel}</Text>\n      {error && (\n        <Text accessibilityRole=\"alert\" style={styles.errorText}>\n          {t('settings.aboutScreen.openLinkFailed', 'Could not open the link. Try again.')}\n        </Text>\n      )}\n    </SettingsScreen>\n  )\n}\n\nconst styles = themedStyleSheet(() => ({\n  brand: {\n    alignItems: 'center',\n    paddingVertical: spacing.xl\n  },\n  brandName: {\n    fontSize: 22,\n    fontWeight: '800',\n    color: colors.textPrimary,\n    marginTop: spacing.sm\n  },\n  brandSub: {\n    fontSize: 13,\n    color: colors.textMuted,\n    marginTop: spacing.xs\n  },\n  versionText: {\n    marginTop: spacing.lg,\n    textAlign: 'center',\n    fontSize: typography.metaSize,\n    color: colors.textMuted\n  },\n  errorText: {\n    marginTop: spacing.sm,\n    textAlign: 'center',\n    fontSize: typography.metaSize,\n    color: colors.statusRed\n  }\n}))\n",
+        "after": "import {\n  PRODUCT_NAME,\n  PRODUCT_PUBLIC_LINKS\n} from '../../../src/shared/border/branding/product-identity'\nimport { useState } from 'react'\nimport { View, Text, Image } from 'react-native'\nimport { Globe } from 'lucide-react-native'\nimport Svg, { Path } from 'react-native-svg'\nimport { LIST_LEADING_INSET, ListRow } from '../components/list/ListGroup'\nimport { useMobileTranslation } from '../i18n/use-mobile-translation'\nimport { colors, spacing, typography } from '../theme/mobile-theme'\nimport { themedStyleSheet } from '../theme/themed-styles'\nimport { useMobileColorScheme } from '../theme/use-mobile-color-scheme'\nimport { SettingsScreen, SettingsSection } from './settings-screen-frame'\n\nfunction GithubIcon({ size = 16, color = colors.textSecondary }) {\n  useMobileColorScheme()\n  return (\n    <Svg width={size} height={size} viewBox=\"0 0 24 24\" fill={color}>\n      <Path d=\"M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z\" />\n    </Svg>\n  )\n}\n\nfunction XIcon({ size = 16, color = colors.textSecondary }) {\n  useMobileColorScheme()\n  return (\n    <Svg width={size} height={size} viewBox=\"0 0 24 24\" fill={color}>\n      <Path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z\" />\n    </Svg>\n  )\n}\n\nexport default function AboutScreen({\n  onBack,\n  openExternal,\n  versionLabel\n}: {\n  onBack: () => void\n  openExternal: (url: string) => Promise<unknown>\n  versionLabel: string\n}) {\n  const t = useMobileTranslation()\n  useMobileColorScheme()\n  const [error, setError] = useState(false)\n  const openLink = (url: string | null) => {\n    if (!url) {\n      return\n    }\n    setError(false)\n    void openExternal(url).catch(() => setError(true))\n  }\n\n  return (\n    <SettingsScreen title={t('settings.aboutScreen.title', 'About')} onBack={onBack}>\n      <View style={styles.brand}>\n        <Image\n          source={require('../../../resources/border/icon.png')}\n          style={{ width: 28, height: 28 }}\n        />\n        <Text style={styles.brandName}>{PRODUCT_NAME}</Text>\n        <Text style={styles.brandSub}>\n          {t('settings.aboutScreen.tagline', 'Open-source agent IDE for 100x builders')}\n        </Text>\n      </View>\n\n      {(PRODUCT_PUBLIC_LINKS.website ||\n        PRODUCT_PUBLIC_LINKS.source ||\n        PRODUCT_PUBLIC_LINKS.social) && (\n        <SettingsSection first separatorInset={LIST_LEADING_INSET}>\n          {PRODUCT_PUBLIC_LINKS.website && (\n            <ListRow\n              key=\"website\"\n              title={PRODUCT_PUBLIC_LINKS.website}\n              leading={<Globe size={18} color={colors.textSecondary} />}\n              accessibilityLabel={t('settings.aboutScreen.website', '{{productName}} website')}\n              onPress={() => openLink(PRODUCT_PUBLIC_LINKS.website)}\n            />\n          )}\n          {PRODUCT_PUBLIC_LINKS.source && (\n            <ListRow\n              key=\"source\"\n              title={PRODUCT_PUBLIC_LINKS.source}\n              leading={<GithubIcon size={18} />}\n              accessibilityLabel={t(\n                'settings.aboutScreen.sourceCode',\n                '{{productName}} source code'\n              )}\n              onPress={() => openLink(PRODUCT_PUBLIC_LINKS.source)}\n            />\n          )}\n          {PRODUCT_PUBLIC_LINKS.social && (\n            <ListRow\n              key=\"social\"\n              title={PRODUCT_PUBLIC_LINKS.social}\n              leading={<XIcon size={18} />}\n              accessibilityLabel={t('settings.aboutScreen.socialProfile', '{{productName}} on X')}\n              onPress={() => openLink(PRODUCT_PUBLIC_LINKS.social)}\n            />\n          )}\n        </SettingsSection>\n      )}\n\n      <Text style={styles.versionText}>{versionLabel}</Text>\n      {error && (\n        <Text accessibilityRole=\"alert\" style={styles.errorText}>\n          {t('settings.aboutScreen.openLinkFailed', 'Could not open the link. Try again.')}\n        </Text>\n      )}\n    </SettingsScreen>\n  )\n}\n\nconst styles = themedStyleSheet(() => ({\n  brand: {\n    alignItems: 'center',\n    paddingVertical: spacing.xl\n  },\n  brandName: {\n    fontSize: 22,\n    fontWeight: '800',\n    color: colors.textPrimary,\n    marginTop: spacing.sm\n  },\n  brandSub: {\n    fontSize: 13,\n    color: colors.textMuted,\n    marginTop: spacing.xs\n  },\n  versionText: {\n    marginTop: spacing.lg,\n    textAlign: 'center',\n    fontSize: typography.metaSize,\n    color: colors.textMuted\n  },\n  errorText: {\n    marginTop: spacing.sm,\n    textAlign: 'center',\n    fontSize: typography.metaSize,\n    color: colors.statusRed\n  }\n}))\n",
         "reason": "reviewed lint curly/prefer-template fixes after semantic transformation"
       }
     },
@@ -241,7 +241,7 @@
       "replacements": [
         {
           "before": "...(config.watchFolders ?? []), sharedRoot",
-          "after": "...(config.watchFolders ?? []), sharedRoot, path.resolve(projectRoot, '..', 'resources', 'unity')",
+          "after": "...(config.watchFolders ?? []), sharedRoot, path.resolve(projectRoot, '..', 'resources', 'border')",
           "count": 1,
           "kind": "adapter"
         }
@@ -253,7 +253,7 @@
       "replacements": [
         {
           "before": "import i18next",
-          "after": "import { PRODUCT_NAME } from '../unity/branding/product-identity'\nimport i18next",
+          "after": "import { PRODUCT_NAME } from '../border/branding/product-identity'\nimport i18next",
           "count": 1,
           "kind": "adapter"
         },
@@ -271,7 +271,7 @@
       "replacements": [
         {
           "before": "import i18next",
-          "after": "import { PRODUCT_NAME } from '../../../src/shared/unity/branding/product-identity'\nimport i18next",
+          "after": "import { PRODUCT_NAME } from '../../../src/shared/border/branding/product-identity'\nimport i18next",
           "count": 1,
           "kind": "adapter"
         },
@@ -291,7 +291,7 @@
         {
           "key": "bots.new.wslSetup.installing",
           "before": "Orcas Server wird in ~/.orca-remote installiert",
-          "after": "Der Server von {{productName}} wird in ~/.unity-remote installiert",
+          "after": "Der Server von {{productName}} wird in ~/.border-remote installiert",
           "optional": true
         }
       ]
@@ -389,12 +389,12 @@
         {
           "key": "auto.components.settings.SshTargetForm.allowRemoteCliControlHelp",
           "before": "새 호스트에서는 기본적으로 켜져 있습니다. 이 호스트의 에이전트와 orca 명령은 이 호스트의 작업 공간에서만, 연결되어 있는 동안에만 이 데스크톱의 Orca 브라우저 탭을 열고 읽고 사용할 수 있습니다. 제어 중인 탭에는 호스트 이름이 표시됩니다. 이 호스트에서 이전 버전의 Orca가 시작한 터미널에서 orca 오케스트레이션 명령을 실행하려면 이 설정도 켜져 있어야 합니다. 파일, 클립보드, 쿠키는 읽을 수 없습니다.",
-          "after": "새 호스트에서는 기본적으로 켜져 있습니다. 이 호스트의 에이전트와 unity 명령은 이 호스트의 워크스페이스에서만, 연결되어 있는 동안에만 이 데스크톱의 {{productName}} 브라우저 탭을 열고 읽고 사용할 수 있습니다. 제어 중인 탭에는 호스트 이름이 표시됩니다. 이 호스트에서 이전 버전의 {{productName}}가 시작한 터미널에서 unity 오케스트레이션 명령을 실행하려면 이 설정도 켜져 있어야 합니다. 파일, 클립보드, 쿠키는 읽을 수 없습니다.",
+          "after": "새 호스트에서는 기본적으로 켜져 있습니다. 이 호스트의 에이전트와 border 명령은 이 호스트의 워크스페이스에서만, 연결되어 있는 동안에만 이 데스크톱의 {{productName}} 브라우저 탭을 열고 읽고 사용할 수 있습니다. 제어 중인 탭에는 호스트 이름이 표시됩니다. 이 호스트에서 이전 버전의 {{productName}}가 시작한 터미널에서 border 오케스트레이션 명령을 실행하려면 이 설정도 켜져 있어야 합니다. 파일, 클립보드, 쿠키는 읽을 수 없습니다.",
           "cliEnvIdentity": true,
           "variants": [
             {
               "before": "새 호스트에서는 기본적으로 켜져 있습니다. 이 호스트의 에이전트와 orca 명령은 이 호스트의 워크스페이스에서만, 연결되어 있는 동안에만 이 데스크톱의 Orca 브라우저 탭을 열고 읽고 사용할 수 있습니다. 제어 중인 탭에는 호스트 이름이 표시됩니다. 이 호스트에서 이전 버전의 Orca가 시작한 터미널에서 orca 오케스트레이션 명령을 실행하려면 이 설정도 켜져 있어야 합니다. 파일, 클립보드, 쿠키는 읽을 수 없습니다.",
-              "after": "새 호스트에서는 기본적으로 켜져 있습니다. 이 호스트의 에이전트와 unity 명령은 이 호스트의 워크스페이스에서만, 연결되어 있는 동안에만 이 데스크톱의 {{productName}} 브라우저 탭을 열고 읽고 사용할 수 있습니다. 제어 중인 탭에는 호스트 이름이 표시됩니다. 이 호스트에서 이전 버전의 {{productName}}가 시작한 터미널에서 unity 오케스트레이션 명령을 실행하려면 이 설정도 켜져 있어야 합니다. 파일, 클립보드, 쿠키는 읽을 수 없습니다."
+              "after": "새 호스트에서는 기본적으로 켜져 있습니다. 이 호스트의 에이전트와 border 명령은 이 호스트의 워크스페이스에서만, 연결되어 있는 동안에만 이 데스크톱의 {{productName}} 브라우저 탭을 열고 읽고 사용할 수 있습니다. 제어 중인 탭에는 호스트 이름이 표시됩니다. 이 호스트에서 이전 버전의 {{productName}}가 시작한 터미널에서 border 오케스트레이션 명령을 실행하려면 이 설정도 켜져 있어야 합니다. 파일, 클립보드, 쿠키는 읽을 수 없습니다."
             }
           ]
         }
@@ -559,12 +559,12 @@
         {
           "key": "auto.components.settings.SshTargetForm.allowRemoteCliControlHelp",
           "before": "新主机默认开启。此主机上的智能体和 orca 命令可以打开、读取和使用此桌面上的 Orca 浏览器标签页，但仅限此主机的工作区，且仅在主机连接期间。它控制的标签页会显示其名称。此主机上由旧版 Orca 启动的终端也需要开启此项才能运行 orca 编排命令。它无法读取你的文件、剪贴板或 Cookie。",
-          "after": "新主机默认开启。此主机上的智能体和 unity 命令可以打开、读取和使用此桌面上的 {{productName}} 浏览器标签页，但仅限此主机的工作区，且仅在主机连接期间。它控制的标签页会显示其名称。此主机上由旧版 {{productName}} 启动的终端也需要开启此项才能运行 unity 编排命令。它无法读取你的文件、剪贴板或 Cookie",
+          "after": "新主机默认开启。此主机上的智能体和 border 命令可以打开、读取和使用此桌面上的 {{productName}} 浏览器标签页，但仅限此主机的工作区，且仅在主机连接期间。它控制的标签页会显示其名称。此主机上由旧版 {{productName}} 启动的终端也需要开启此项才能运行 border 编排命令。它无法读取你的文件、剪贴板或 Cookie",
           "cliEnvIdentity": true,
           "variants": [
             {
               "before": "新主机默认开启。此主机上的智能体和 orca 命令可以打开、读取和使用此桌面上的 Orca 浏览器标签页，但仅限此主机的工作区，且仅在主机连接期间。它控制的标签页会显示其名称。此主机上由旧版 Orca 启动的终端也需要开启此项才能运行 orca 编排命令。它无法读取你的文件、剪贴板或 Cookie",
-              "after": "新主机默认开启。此主机上的智能体和 unity 命令可以打开、读取和使用此桌面上的 {{productName}} 浏览器标签页，但仅限此主机的工作区，且仅在主机连接期间。它控制的标签页会显示其名称。此主机上由旧版 {{productName}} 启动的终端也需要开启此项才能运行 unity 编排命令。它无法读取你的文件、剪贴板或 Cookie"
+              "after": "新主机默认开启。此主机上的智能体和 border 命令可以打开、读取和使用此桌面上的 {{productName}} 浏览器标签页，但仅限此主机的工作区，且仅在主机连接期间。它控制的标签页会显示其名称。此主机上由旧版 {{productName}} 启动的终端也需要开启此项才能运行 border 编排命令。它无法读取你的文件、剪贴板或 Cookie"
             }
           ]
         }
@@ -976,7 +976,7 @@
       "replacements": [
         {
           "before": "const bundleId = process.env.ORCA_COMPUTER_MACOS_BUNDLE_ID ?? 'com.stablyai.orca.computer-use'",
-          "after": "const productIdentity = JSON.parse(readFileSync(path.join(repoRoot, 'src/shared/unity/branding/product-identity.json'), 'utf8'))\nconst bundleId = process.env.ORCA_COMPUTER_MACOS_BUNDLE_ID ?? productIdentity.bundleIds.computerUse",
+          "after": "const productIdentity = JSON.parse(readFileSync(path.join(repoRoot, 'src/shared/border/branding/product-identity.json'), 'utf8'))\nconst bundleId = process.env.ORCA_COMPUTER_MACOS_BUNDLE_ID ?? productIdentity.bundleIds.computerUse",
           "count": 1,
           "kind": "adapter"
         },
@@ -1000,7 +1000,7 @@
         },
         {
           "before": "const bundleId = readArg('--bundle-id') ?? 'com.stablyai.orca'",
-          "after": "const productIdentity = JSON.parse(readFileSync(path.join(repoRoot, 'src/shared/unity/branding/product-identity.json'), 'utf8'))\nconst bundleId = readArg('--bundle-id') ?? productIdentity.appId",
+          "after": "const productIdentity = JSON.parse(readFileSync(path.join(repoRoot, 'src/shared/border/branding/product-identity.json'), 'utf8'))\nconst bundleId = readArg('--bundle-id') ?? productIdentity.appId",
           "count": 1,
           "kind": "adapter"
         }
@@ -1012,7 +1012,7 @@
       "replacements": [
         {
           "before": "<title>Orca</title>",
-          "after": "<title>%UNITY_PRODUCT_NAME%</title>",
+          "after": "<title>%BORDER_PRODUCT_NAME%</title>",
           "count": 1,
           "kind": "adapter"
         }
@@ -1024,13 +1024,13 @@
       "replacements": [
         {
           "before": "import { markdownParserAliases }",
-          "after": "import { PRODUCT_NAME } from './src/shared/unity/branding/product-identity'\nimport { markdownParserAliases }",
+          "after": "import { PRODUCT_NAME } from './src/shared/border/branding/product-identity'\nimport { markdownParserAliases }",
           "count": 1,
           "kind": "adapter"
         },
         {
           "before": "    plugins: [\n      react(reactPluginOptions()),",
-          "after": "    plugins: [\n      {\n        name: 'unity-product-title',\n        transformIndexHtml(html) {\n          const escaped = PRODUCT_NAME.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('\"', '&quot;').replaceAll(\"'\", '&#39;')\n          return html.replaceAll('%UNITY_PRODUCT_NAME%', escaped)\n        }\n      },\n      react(reactPluginOptions()),",
+          "after": "    plugins: [\n      {\n        name: 'border-product-title',\n        transformIndexHtml(html) {\n          const escaped = PRODUCT_NAME.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('\"', '&quot;').replaceAll(\"'\", '&#39;')\n          return html.replaceAll('%BORDER_PRODUCT_NAME%', escaped)\n        }\n      },\n      react(reactPluginOptions()),",
           "count": 1,
           "kind": "adapter"
         }
@@ -1060,7 +1060,7 @@
       "replacements": [
         {
           "before": "import { LOCAL_BUILD_COMPATIBILITY_CONTRACT } from '../../../shared/remote-runtime/orcad-distribution/local-build-compatibility-contract'",
-          "after": "import { PRODUCT_APP_ID } from '../../../shared/unity/branding/product-identity'",
+          "after": "import { PRODUCT_APP_ID } from '../../../shared/border/branding/product-identity'",
           "count": 1,
           "kind": "adapter"
         },
@@ -1078,7 +1078,7 @@
       "replacements": [
         {
           "before": "import { createHash }",
-          "after": "import { PRODUCT_NAME, PRODUCT_COMMAND, PRODUCT_SERVE_SERVICE_NAME, envVar } from '../../../../shared/unity/branding/product-identity'\nimport { createHash }",
+          "after": "import { PRODUCT_NAME, PRODUCT_COMMAND, PRODUCT_SERVE_SERVICE_NAME, envVar } from '../../../../shared/border/branding/product-identity'\nimport { createHash }",
           "count": 1,
           "kind": "adapter"
         },
@@ -1114,7 +1114,7 @@
       "replacements": [
         {
           "before": "import { existsSync, mkdirSync, writeFileSync }",
-          "after": "import { writeOwnedServeService } from '../../shared/unity/branding/serve-service-ownership'\nimport { existsSync, mkdirSync }",
+          "after": "import { writeOwnedServeService } from '../../shared/border/branding/serve-service-ownership'\nimport { existsSync, mkdirSync }",
           "count": 1,
           "kind": "adapter"
         },
@@ -1150,22 +1150,22 @@
       "replacements": [
         {
           "before": "import { access, readdir, rm } from 'node:fs/promises'\nimport { join } from 'node:path'\nimport { runProcess } from '@orca/process-host'\nimport { SERVE_LAUNCHD_LABEL_PREFIX } from './serve-bundle-coordination'\n\n/** One `orca serve service install` unit; profiles other than the default carry a hash suffix. */\nexport type InstalledServeServiceUnit = {\n  manager: 'launchd' | 'systemd'\n  name: string\n  unitPath: string\n}\n\nexport type ServeServiceRun = (\n  program: string,\n  args: string[]\n) => Promise<{ code: number | null; out: string }>\n\nexport const runServeServiceManager: ServeServiceRun = async (program, args) => {\n  try {\n    const result = await runProcess({ program, args, timeoutMs: 20_000 })\n    return { code: result.timedOut ? null : result.code, out: `${result.stdout}${result.stderr}` }\n  } catch (error) {\n    return { code: null, out: error instanceof Error ? error.message : String(error) }\n  }\n}\n\nfunction launchdDir(homeDir: string): string {\n  return join(homeDir, 'Library', 'LaunchAgents')\n}\n\nfunction systemdDir(homeDir: string): string {\n  return join(homeDir, '.config', 'systemd', 'user')\n}\n\nasync function listNames(dir: string, matches: (file: string) => boolean): Promise<string[]> {\n  try {\n    return (await readdir(dir)).filter(matches)\n  } catch {\n    return []\n  }\n}\n\nexport async function listInstalledServeServiceUnits(\n  platform: NodeJS.Platform,\n  homeDir: string\n): Promise<InstalledServeServiceUnit[]> {\n  if (platform === 'darwin') {\n    const dir = launchdDir(homeDir)\n    const label = new RegExp(\n      `^${SERVE_LAUNCHD_LABEL_PREFIX.replace(/\\./g, '\\\\.')}(\\\\.[0-9a-f]{8})?\\\\.plist$`\n    )\n    return (await listNames(dir, (file) => label.test(file))).map(\n      (file): InstalledServeServiceUnit => ({\n        manager: 'launchd',\n        name: file.slice(0, -'.plist'.length),\n        unitPath: join(dir, file)\n      })\n    )\n  }\n  if (platform === 'linux') {\n    const dir = systemdDir(homeDir)\n    return (await listNames(dir, (file) => /^orca-serve(-[0-9a-f]{8})?\\.service$/.test(file))).map(\n      (file): InstalledServeServiceUnit => ({\n        manager: 'systemd',\n        name: file,\n        unitPath: join(dir, file)\n      })\n    )\n  }\n  return []\n}\n\n/** Stops the unit, then deletes it; true when a unit file was there. */\nexport async function removeServeServiceUnit(\n  unit: InstalledServeServiceUnit,\n  run: ServeServiceRun,\n  uid: number\n): Promise<boolean> {\n  await (unit.manager === 'launchd'\n    ? run('launchctl', ['bootout', `gui/${uid}/${unit.name}`])\n    : run('systemctl', ['--user', 'disable', '--now', unit.name]))\n  const existed = await access(unit.unitPath).then(\n    () => true,\n    () => false\n  )\n  await rm(unit.unitPath, { force: true })\n  if (unit.manager === 'systemd') {\n    await run('systemctl', ['--user', 'daemon-reload'])\n  }\n  return existed\n}\n",
-          "after": "import { readdir } from 'node:fs/promises'\nimport { join } from 'node:path'\nimport { runProcess } from '@orca/process-host'\nimport { PRODUCT_SERVE_SERVICE_NAME } from '../../unity/branding/product-identity'\nimport {\n  assertServicePathWithoutLinks,\n  verifyServeServiceOwnership,\n  withServeServiceOwnershipLock,\n  removeOwnedServeServiceFile\n} from '../../unity/branding/serve-service-ownership'\nimport { SERVE_LAUNCHD_LABEL_PREFIX } from './serve-bundle-coordination'\n\nexport type InstalledServeServiceUnit = {\n  manager: 'launchd' | 'systemd'\n  name: string\n  unitPath: string\n}\n\nexport type ServeServiceRun = (\n  program: string,\n  args: string[]\n) => Promise<{ code: number | null; out: string }>\n\nexport const runServeServiceManager: ServeServiceRun = async (program, args) => {\n  try {\n    const result = await runProcess({ program, args, timeoutMs: 20_000 })\n    return { code: result.timedOut ? null : result.code, out: `${result.stdout}${result.stderr}` }\n  } catch (error) {\n    return { code: null, out: error instanceof Error ? error.message : String(error) }\n  }\n}\n\nexport async function listInstalledServeServiceUnits(\n  platform: NodeJS.Platform,\n  homeDir: string\n): Promise<InstalledServeServiceUnit[]> {\n  if (platform !== 'darwin' && platform !== 'linux') return []\n  const manager = platform === 'darwin' ? 'launchd' : 'systemd'\n  const dir =\n    manager === 'launchd'\n      ? join(homeDir, 'Library', 'LaunchAgents')\n      : join(homeDir, '.config', 'systemd', 'user')\n  assertServicePathWithoutLinks(homeDir, dir)\n  const prefix = manager === 'launchd' ? SERVE_LAUNCHD_LABEL_PREFIX : PRODUCT_SERVE_SERVICE_NAME\n  const escaped = prefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&')\n  const pattern = new RegExp(\n    manager === 'launchd'\n      ? `^${escaped}(\\\\.[0-9a-f]{8})?\\\\.plist$`\n      : `^${escaped}(-[0-9a-f]{8})?\\\\.service$`\n  )\n  let names: string[]\n  try {\n    names = await readdir(dir)\n  } catch (error) {\n    if (error instanceof Error && 'code' in error && error.code === 'ENOENT') return []\n    throw error\n  }\n  const owned: InstalledServeServiceUnit[] = []\n  for (const name of names.filter((value) => pattern.test(value))) {\n    const unit: InstalledServeServiceUnit = {\n      manager,\n      name: manager === 'launchd' ? name.slice(0, -6) : name,\n      unitPath: join(dir, name)\n    }\n    if (!verifyServeServiceOwnership(homeDir, unit))\n      throw new Error(`Service ownership is unverified; preserved: ${name}`)\n    owned.push(unit)\n  }\n  return owned\n}\n\nexport async function removeServeServiceUnit(\n  unit: InstalledServeServiceUnit,\n  run: ServeServiceRun,\n  uid: number,\n  homeDir: string\n): Promise<boolean> {\n  return withServeServiceOwnershipLock(homeDir, unit, async () => {\n    const expected = verifyServeServiceOwnership(homeDir, unit)\n    if (!expected) return false\n    const result = await (unit.manager === 'launchd'\n      ? run('launchctl', ['bootout', `gui/${uid}/${unit.name}`])\n      : run('systemctl', ['--user', 'disable', '--now', unit.name]))\n    if (result.code !== 0) throw new Error(`Service manager did not confirm stop: ${result.out}`)\n    removeOwnedServeServiceFile(homeDir, unit, expected)\n    if (unit.manager === 'systemd') {\n      const reload = await run('systemctl', ['--user', 'daemon-reload'])\n      if (reload.code !== 0) throw new Error(`Service manager reload failed: ${reload.out}`)\n    }\n    return true\n  })\n}\n",
+          "after": "import { readdir } from 'node:fs/promises'\nimport { join } from 'node:path'\nimport { runProcess } from '@orca/process-host'\nimport { PRODUCT_SERVE_SERVICE_NAME } from '../../border/branding/product-identity'\nimport {\n  assertServicePathWithoutLinks,\n  verifyServeServiceOwnership,\n  withServeServiceOwnershipLock,\n  removeOwnedServeServiceFile\n} from '../../border/branding/serve-service-ownership'\nimport { SERVE_LAUNCHD_LABEL_PREFIX } from './serve-bundle-coordination'\n\nexport type InstalledServeServiceUnit = {\n  manager: 'launchd' | 'systemd'\n  name: string\n  unitPath: string\n}\n\nexport type ServeServiceRun = (\n  program: string,\n  args: string[]\n) => Promise<{ code: number | null; out: string }>\n\nexport const runServeServiceManager: ServeServiceRun = async (program, args) => {\n  try {\n    const result = await runProcess({ program, args, timeoutMs: 20_000 })\n    return { code: result.timedOut ? null : result.code, out: `${result.stdout}${result.stderr}` }\n  } catch (error) {\n    return { code: null, out: error instanceof Error ? error.message : String(error) }\n  }\n}\n\nexport async function listInstalledServeServiceUnits(\n  platform: NodeJS.Platform,\n  homeDir: string\n): Promise<InstalledServeServiceUnit[]> {\n  if (platform !== 'darwin' && platform !== 'linux') return []\n  const manager = platform === 'darwin' ? 'launchd' : 'systemd'\n  const dir =\n    manager === 'launchd'\n      ? join(homeDir, 'Library', 'LaunchAgents')\n      : join(homeDir, '.config', 'systemd', 'user')\n  assertServicePathWithoutLinks(homeDir, dir)\n  const prefix = manager === 'launchd' ? SERVE_LAUNCHD_LABEL_PREFIX : PRODUCT_SERVE_SERVICE_NAME\n  const escaped = prefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&')\n  const pattern = new RegExp(\n    manager === 'launchd'\n      ? `^${escaped}(\\\\.[0-9a-f]{8})?\\\\.plist$`\n      : `^${escaped}(-[0-9a-f]{8})?\\\\.service$`\n  )\n  let names: string[]\n  try {\n    names = await readdir(dir)\n  } catch (error) {\n    if (error instanceof Error && 'code' in error && error.code === 'ENOENT') return []\n    throw error\n  }\n  const owned: InstalledServeServiceUnit[] = []\n  for (const name of names.filter((value) => pattern.test(value))) {\n    const unit: InstalledServeServiceUnit = {\n      manager,\n      name: manager === 'launchd' ? name.slice(0, -6) : name,\n      unitPath: join(dir, name)\n    }\n    if (!verifyServeServiceOwnership(homeDir, unit))\n      throw new Error(`Service ownership is unverified; preserved: ${name}`)\n    owned.push(unit)\n  }\n  return owned\n}\n\nexport async function removeServeServiceUnit(\n  unit: InstalledServeServiceUnit,\n  run: ServeServiceRun,\n  uid: number,\n  homeDir: string\n): Promise<boolean> {\n  return withServeServiceOwnershipLock(homeDir, unit, async () => {\n    const expected = verifyServeServiceOwnership(homeDir, unit)\n    if (!expected) return false\n    const result = await (unit.manager === 'launchd'\n      ? run('launchctl', ['bootout', `gui/${uid}/${unit.name}`])\n      : run('systemctl', ['--user', 'disable', '--now', unit.name]))\n    if (result.code !== 0) throw new Error(`Service manager did not confirm stop: ${result.out}`)\n    removeOwnedServeServiceFile(homeDir, unit, expected)\n    if (unit.manager === 'systemd') {\n      const reload = await run('systemctl', ['--user', 'daemon-reload'])\n      if (reload.code !== 0) throw new Error(`Service manager reload failed: ${reload.out}`)\n    }\n    return true\n  })\n}\n",
           "count": 1,
           "kind": "adapter"
         }
       ],
       "finalAdapter": {
         "beforeSha256": "5d016ecc410b9f33871571a29abf9d84c86e176a76bddfd02d900a81d3279e1e",
-        "after": "import { readdir } from 'node:fs/promises'\nimport { join } from 'node:path'\nimport { runProcess } from '@orca/process-host'\nimport { PRODUCT_SERVE_SERVICE_NAME } from '../../unity/branding/product-identity'\nimport {\n  assertServicePathWithoutLinks,\n  verifyServeServiceOwnership,\n  withServeServiceOwnershipLock,\n  removeOwnedServeServiceFile\n} from '../../unity/branding/serve-service-ownership'\nimport { SERVE_LAUNCHD_LABEL_PREFIX } from './serve-bundle-coordination'\n\nexport type InstalledServeServiceUnit = {\n  manager: 'launchd' | 'systemd'\n  name: string\n  unitPath: string\n}\n\nexport type ServeServiceRun = (\n  program: string,\n  args: string[]\n) => Promise<{ code: number | null; out: string }>\n\nexport const runServeServiceManager: ServeServiceRun = async (program, args) => {\n  try {\n    const result = await runProcess({ program, args, timeoutMs: 20_000 })\n    return { code: result.timedOut ? null : result.code, out: `${result.stdout}${result.stderr}` }\n  } catch (error) {\n    return { code: null, out: error instanceof Error ? error.message : String(error) }\n  }\n}\n\nexport async function listInstalledServeServiceUnits(\n  platform: NodeJS.Platform,\n  homeDir: string\n): Promise<InstalledServeServiceUnit[]> {\n  if (platform !== 'darwin' && platform !== 'linux') {\n    return []\n  }\n  const manager = platform === 'darwin' ? 'launchd' : 'systemd'\n  const dir =\n    manager === 'launchd'\n      ? join(homeDir, 'Library', 'LaunchAgents')\n      : join(homeDir, '.config', 'systemd', 'user')\n  assertServicePathWithoutLinks(homeDir, dir)\n  const prefix = manager === 'launchd' ? SERVE_LAUNCHD_LABEL_PREFIX : PRODUCT_SERVE_SERVICE_NAME\n  const escaped = prefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&')\n  const pattern = new RegExp(\n    manager === 'launchd'\n      ? `^${escaped}(\\\\.[0-9a-f]{8})?\\\\.plist$`\n      : `^${escaped}(-[0-9a-f]{8})?\\\\.service$`\n  )\n  let names: string[]\n  try {\n    names = await readdir(dir)\n  } catch (error) {\n    if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {\n      return []\n    }\n    throw error\n  }\n  const owned: InstalledServeServiceUnit[] = []\n  for (const name of names.filter((value) => pattern.test(value))) {\n    const unit: InstalledServeServiceUnit = {\n      manager,\n      name: manager === 'launchd' ? name.slice(0, -6) : name,\n      unitPath: join(dir, name)\n    }\n    if (!verifyServeServiceOwnership(homeDir, unit)) {\n      throw new Error(`Service ownership is unverified; preserved: ${name}`)\n    }\n    owned.push(unit)\n  }\n  return owned\n}\n\nexport async function removeServeServiceUnit(\n  unit: InstalledServeServiceUnit,\n  run: ServeServiceRun,\n  uid: number,\n  homeDir: string\n): Promise<boolean> {\n  return withServeServiceOwnershipLock(homeDir, unit, async () => {\n    const expected = verifyServeServiceOwnership(homeDir, unit)\n    if (!expected) {\n      return false\n    }\n    const result = await (unit.manager === 'launchd'\n      ? run('launchctl', ['bootout', `gui/${uid}/${unit.name}`])\n      : run('systemctl', ['--user', 'disable', '--now', unit.name]))\n    if (result.code !== 0) {\n      throw new Error(`Service manager did not confirm stop: ${result.out}`)\n    }\n    removeOwnedServeServiceFile(homeDir, unit, expected)\n    if (unit.manager === 'systemd') {\n      const reload = await run('systemctl', ['--user', 'daemon-reload'])\n      if (reload.code !== 0) {\n        throw new Error(`Service manager reload failed: ${reload.out}`)\n      }\n    }\n    return true\n  })\n}\n",
+        "after": "import { readdir } from 'node:fs/promises'\nimport { join } from 'node:path'\nimport { runProcess } from '@orca/process-host'\nimport { PRODUCT_SERVE_SERVICE_NAME } from '../../border/branding/product-identity'\nimport {\n  assertServicePathWithoutLinks,\n  verifyServeServiceOwnership,\n  withServeServiceOwnershipLock,\n  removeOwnedServeServiceFile\n} from '../../border/branding/serve-service-ownership'\nimport { SERVE_LAUNCHD_LABEL_PREFIX } from './serve-bundle-coordination'\n\nexport type InstalledServeServiceUnit = {\n  manager: 'launchd' | 'systemd'\n  name: string\n  unitPath: string\n}\n\nexport type ServeServiceRun = (\n  program: string,\n  args: string[]\n) => Promise<{ code: number | null; out: string }>\n\nexport const runServeServiceManager: ServeServiceRun = async (program, args) => {\n  try {\n    const result = await runProcess({ program, args, timeoutMs: 20_000 })\n    return { code: result.timedOut ? null : result.code, out: `${result.stdout}${result.stderr}` }\n  } catch (error) {\n    return { code: null, out: error instanceof Error ? error.message : String(error) }\n  }\n}\n\nexport async function listInstalledServeServiceUnits(\n  platform: NodeJS.Platform,\n  homeDir: string\n): Promise<InstalledServeServiceUnit[]> {\n  if (platform !== 'darwin' && platform !== 'linux') {\n    return []\n  }\n  const manager = platform === 'darwin' ? 'launchd' : 'systemd'\n  const dir =\n    manager === 'launchd'\n      ? join(homeDir, 'Library', 'LaunchAgents')\n      : join(homeDir, '.config', 'systemd', 'user')\n  assertServicePathWithoutLinks(homeDir, dir)\n  const prefix = manager === 'launchd' ? SERVE_LAUNCHD_LABEL_PREFIX : PRODUCT_SERVE_SERVICE_NAME\n  const escaped = prefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&')\n  const pattern = new RegExp(\n    manager === 'launchd'\n      ? `^${escaped}(\\\\.[0-9a-f]{8})?\\\\.plist$`\n      : `^${escaped}(-[0-9a-f]{8})?\\\\.service$`\n  )\n  let names: string[]\n  try {\n    names = await readdir(dir)\n  } catch (error) {\n    if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {\n      return []\n    }\n    throw error\n  }\n  const owned: InstalledServeServiceUnit[] = []\n  for (const name of names.filter((value) => pattern.test(value))) {\n    const unit: InstalledServeServiceUnit = {\n      manager,\n      name: manager === 'launchd' ? name.slice(0, -6) : name,\n      unitPath: join(dir, name)\n    }\n    if (!verifyServeServiceOwnership(homeDir, unit)) {\n      throw new Error(`Service ownership is unverified; preserved: ${name}`)\n    }\n    owned.push(unit)\n  }\n  return owned\n}\n\nexport async function removeServeServiceUnit(\n  unit: InstalledServeServiceUnit,\n  run: ServeServiceRun,\n  uid: number,\n  homeDir: string\n): Promise<boolean> {\n  return withServeServiceOwnershipLock(homeDir, unit, async () => {\n    const expected = verifyServeServiceOwnership(homeDir, unit)\n    if (!expected) {\n      return false\n    }\n    const result = await (unit.manager === 'launchd'\n      ? run('launchctl', ['bootout', `gui/${uid}/${unit.name}`])\n      : run('systemctl', ['--user', 'disable', '--now', unit.name]))\n    if (result.code !== 0) {\n      throw new Error(`Service manager did not confirm stop: ${result.out}`)\n    }\n    removeOwnedServeServiceFile(homeDir, unit, expected)\n    if (unit.manager === 'systemd') {\n      const reload = await run('systemctl', ['--user', 'daemon-reload'])\n      if (reload.code !== 0) {\n        throw new Error(`Service manager reload failed: ${reload.out}`)\n      }\n    }\n    return true\n  })\n}\n",
         "reason": "reviewed lint curly/prefer-template fixes after semantic transformation"
       }
     },
     {
-      "path": "src/shared/unity/branding/serve-service-ownership.ts",
+      "path": "src/shared/border/branding/serve-service-ownership.ts",
       "sha256": null,
       "replacements": [],
-      "create": "import { createHash } from 'node:crypto'\nimport {\n  closeSync,\n  existsSync,\n  lstatSync,\n  mkdirSync,\n  openSync,\n  readFileSync,\n  realpathSync,\n  renameSync,\n  unlinkSync,\n  writeFileSync\n} from 'node:fs'\nimport { dirname, isAbsolute, join, relative, resolve } from 'node:path'\nimport {\n  PRODUCT_APP_ID,\n  PRODUCT_STATE_DIR,\n  PRODUCT_SERVE_SERVICE_NAME,\n  PRODUCT_BUNDLE_IDS\n} from './product-identity'\n\ntype Unit = { manager: 'launchd' | 'systemd'; name: string; unitPath: string }\nconst digest = (value: string | Buffer): string => createHash('sha256').update(value).digest('hex')\n\nfunction checkedPath(home: string, unit: Unit): string {\n  const base =\n    unit.manager === 'launchd'\n      ? join(home, 'Library', 'LaunchAgents')\n      : join(home, '.config', 'systemd', 'user')\n  const suffix = unit.manager === 'launchd' ? '.plist' : ''\n  const prefix =\n    unit.manager === 'launchd'\n      ? PRODUCT_BUNDLE_IDS.serveLaunchdLabelPrefix\n      : PRODUCT_SERVE_SERVICE_NAME\n  const name = unit.manager === 'launchd' ? unit.name : unit.name.replace(/\\.service$/, '')\n  if (unit.manager === 'systemd' && !unit.name.endsWith('.service')) {\n    throw new Error('Invalid systemd unit extension')\n  }\n  const separator = unit.manager === 'launchd' ? '.' : '-'\n  const rest = name.slice(prefix.length)\n  if (\n    !name.startsWith(prefix) ||\n    (rest !== '' && !(rest.startsWith(separator) && /^[0-9a-f]{8}$/.test(rest.slice(1))))\n  ) {\n    throw new Error('Not a Unity service name')\n  }\n  const expected = resolve(base, unit.name + suffix)\n  if (resolve(unit.unitPath) !== expected) {\n    throw new Error('Unexpected service path')\n  }\n  assertServicePathWithoutLinks(home, expected)\n  if (existsSync(expected) && !lstatSync(expected).isFile()) {\n    throw new Error('Service unit is not a regular file')\n  }\n  return expected\n}\n\nexport function assertServicePathWithoutLinks(home: string, target: string): void {\n  const root = realpathSync(home)\n  if (resolve(home) !== root) {\n    throw new Error('Symlinked home is not eligible for automatic service management')\n  }\n  let path = resolve(target)\n  const rel = relative(root, path)\n  if (isAbsolute(rel) || rel === '..' || rel.startsWith('../') || rel.startsWith('..\\\\')) {\n    throw new Error('Service path outside home')\n  }\n  while (path !== root) {\n    if (existsSync(path)) {\n      const stat = lstatSync(path)\n      if (stat.isSymbolicLink() || (stat.isFile() && stat.nlink !== 1)) {\n        throw new Error('Aliased service state')\n      }\n    }\n    path = dirname(path)\n  }\n}\n\nfunction receiptPath(home: string, path: string): string {\n  const receipt = join(home, PRODUCT_STATE_DIR, 'service-ownership', `${digest(path)}.json`)\n  assertServicePathWithoutLinks(home, receipt)\n  return receipt\n}\n\nexport function verifyServeServiceOwnership(home: string, unit: Unit): string | null {\n  const path = checkedPath(home, unit)\n  const receipt = receiptPath(home, path)\n  if (!existsSync(receipt)) {\n    return null\n  }\n  if (!lstatSync(receipt).isFile() || lstatSync(receipt).size > 16384) {\n    throw new Error('Invalid service receipt file')\n  }\n  const record: unknown = JSON.parse(readFileSync(receipt, 'utf8'))\n  if (\n    typeof record !== 'object' ||\n    record === null ||\n    !('owner' in record) ||\n    record.owner !== PRODUCT_APP_ID ||\n    !('path' in record) ||\n    record.path !== path ||\n    !('sha256' in record) ||\n    typeof record.sha256 !== 'string'\n  ) {\n    throw new Error('Invalid Unity service ownership receipt')\n  }\n  if (!existsSync(path)) {\n    return null\n  }\n  const current = digest(readFileSync(path))\n  if (current !== record.sha256) {\n    throw new Error('Unity service changed since installation; preserved')\n  }\n  return current\n}\n\nexport function writeOwnedServeService(home: string, unit: Unit & { content: string }): void {\n  const release = lockService(home, unit)\n  try {\n    writeService(home, unit)\n  } finally {\n    release()\n  }\n}\n\nfunction lockService(home: string, unit: Unit): () => void {\n  const path = `${receiptPath(home, checkedPath(home, unit))}.lock`\n  mkdirSync(dirname(path), { recursive: true, mode: 0o700 })\n  const fd = openSync(path, 'wx', 0o600)\n  closeSync(fd)\n  return () => unlinkSync(path)\n}\n\nexport async function withServeServiceOwnershipLock<T>(\n  home: string,\n  unit: Unit,\n  action: () => Promise<T>\n): Promise<T> {\n  const release = lockService(home, unit)\n  try {\n    return await action()\n  } finally {\n    release()\n  }\n}\n\nfunction writeService(home: string, unit: Unit & { content: string }): void {\n  const path = checkedPath(home, unit)\n  if (existsSync(path) && !verifyServeServiceOwnership(home, unit)) {\n    throw new Error('Existing service ownership is unknown; preserved')\n  }\n  const receipt = receiptPath(home, path)\n  mkdirSync(dirname(path), { recursive: true })\n  mkdirSync(dirname(receipt), { recursive: true, mode: 0o700 })\n  if (!existsSync(path)) {\n    writeFileSync(path, unit.content, { flag: 'wx', mode: 0o644 })\n  } else {\n    writeFileSync(path, unit.content)\n  }\n  const temporary = `${receipt}.${process.pid}.tmp`\n  writeFileSync(\n    temporary,\n    JSON.stringify({ owner: PRODUCT_APP_ID, path, sha256: digest(unit.content) }),\n    { flag: 'wx', mode: 0o600 }\n  )\n  renameSync(temporary, receipt)\n}\n\nexport function removeOwnedServeServiceFile(home: string, unit: Unit, expected: string): void {\n  if (verifyServeServiceOwnership(home, unit) !== expected) {\n    throw new Error('Service ownership changed during removal')\n  }\n  unlinkSync(unit.unitPath)\n  unlinkSync(receiptPath(home, resolve(unit.unitPath)))\n}\n"
+      "create": "import { createHash } from 'node:crypto'\nimport {\n  closeSync,\n  existsSync,\n  lstatSync,\n  mkdirSync,\n  openSync,\n  readFileSync,\n  realpathSync,\n  renameSync,\n  unlinkSync,\n  writeFileSync\n} from 'node:fs'\nimport { dirname, isAbsolute, join, relative, resolve } from 'node:path'\nimport {\n  PRODUCT_APP_ID,\n  PRODUCT_STATE_DIR,\n  PRODUCT_SERVE_SERVICE_NAME,\n  PRODUCT_BUNDLE_IDS\n} from './product-identity'\n\ntype Unit = { manager: 'launchd' | 'systemd'; name: string; unitPath: string }\nconst digest = (value: string | Buffer): string => createHash('sha256').update(value).digest('hex')\n\nfunction checkedPath(home: string, unit: Unit): string {\n  const base =\n    unit.manager === 'launchd'\n      ? join(home, 'Library', 'LaunchAgents')\n      : join(home, '.config', 'systemd', 'user')\n  const suffix = unit.manager === 'launchd' ? '.plist' : ''\n  const prefix =\n    unit.manager === 'launchd'\n      ? PRODUCT_BUNDLE_IDS.serveLaunchdLabelPrefix\n      : PRODUCT_SERVE_SERVICE_NAME\n  const name = unit.manager === 'launchd' ? unit.name : unit.name.replace(/\\.service$/, '')\n  if (unit.manager === 'systemd' && !unit.name.endsWith('.service')) {\n    throw new Error('Invalid systemd unit extension')\n  }\n  const separator = unit.manager === 'launchd' ? '.' : '-'\n  const rest = name.slice(prefix.length)\n  if (\n    !name.startsWith(prefix) ||\n    (rest !== '' && !(rest.startsWith(separator) && /^[0-9a-f]{8}$/.test(rest.slice(1))))\n  ) {\n    throw new Error('Not a Border service name')\n  }\n  const expected = resolve(base, unit.name + suffix)\n  if (resolve(unit.unitPath) !== expected) {\n    throw new Error('Unexpected service path')\n  }\n  assertServicePathWithoutLinks(home, expected)\n  if (existsSync(expected) && !lstatSync(expected).isFile()) {\n    throw new Error('Service unit is not a regular file')\n  }\n  return expected\n}\n\nexport function assertServicePathWithoutLinks(home: string, target: string): void {\n  const root = realpathSync(home)\n  if (resolve(home) !== root) {\n    throw new Error('Symlinked home is not eligible for automatic service management')\n  }\n  let path = resolve(target)\n  const rel = relative(root, path)\n  if (isAbsolute(rel) || rel === '..' || rel.startsWith('../') || rel.startsWith('..\\\\')) {\n    throw new Error('Service path outside home')\n  }\n  while (path !== root) {\n    if (existsSync(path)) {\n      const stat = lstatSync(path)\n      if (stat.isSymbolicLink() || (stat.isFile() && stat.nlink !== 1)) {\n        throw new Error('Aliased service state')\n      }\n    }\n    path = dirname(path)\n  }\n}\n\nfunction receiptPath(home: string, path: string): string {\n  const receipt = join(home, PRODUCT_STATE_DIR, 'service-ownership', `${digest(path)}.json`)\n  assertServicePathWithoutLinks(home, receipt)\n  return receipt\n}\n\nexport function verifyServeServiceOwnership(home: string, unit: Unit): string | null {\n  const path = checkedPath(home, unit)\n  const receipt = receiptPath(home, path)\n  if (!existsSync(receipt)) {\n    return null\n  }\n  if (!lstatSync(receipt).isFile() || lstatSync(receipt).size > 16384) {\n    throw new Error('Invalid service receipt file')\n  }\n  const record: unknown = JSON.parse(readFileSync(receipt, 'utf8'))\n  if (\n    typeof record !== 'object' ||\n    record === null ||\n    !('owner' in record) ||\n    record.owner !== PRODUCT_APP_ID ||\n    !('path' in record) ||\n    record.path !== path ||\n    !('sha256' in record) ||\n    typeof record.sha256 !== 'string'\n  ) {\n    throw new Error('Invalid Border service ownership receipt')\n  }\n  if (!existsSync(path)) {\n    return null\n  }\n  const current = digest(readFileSync(path))\n  if (current !== record.sha256) {\n    throw new Error('Border service changed since installation; preserved')\n  }\n  return current\n}\n\nexport function writeOwnedServeService(home: string, unit: Unit & { content: string }): void {\n  const release = lockService(home, unit)\n  try {\n    writeService(home, unit)\n  } finally {\n    release()\n  }\n}\n\nfunction lockService(home: string, unit: Unit): () => void {\n  const path = `${receiptPath(home, checkedPath(home, unit))}.lock`\n  mkdirSync(dirname(path), { recursive: true, mode: 0o700 })\n  const fd = openSync(path, 'wx', 0o600)\n  closeSync(fd)\n  return () => unlinkSync(path)\n}\n\nexport async function withServeServiceOwnershipLock<T>(\n  home: string,\n  unit: Unit,\n  action: () => Promise<T>\n): Promise<T> {\n  const release = lockService(home, unit)\n  try {\n    return await action()\n  } finally {\n    release()\n  }\n}\n\nfunction writeService(home: string, unit: Unit & { content: string }): void {\n  const path = checkedPath(home, unit)\n  if (existsSync(path) && !verifyServeServiceOwnership(home, unit)) {\n    throw new Error('Existing service ownership is unknown; preserved')\n  }\n  const receipt = receiptPath(home, path)\n  mkdirSync(dirname(path), { recursive: true })\n  mkdirSync(dirname(receipt), { recursive: true, mode: 0o700 })\n  if (!existsSync(path)) {\n    writeFileSync(path, unit.content, { flag: 'wx', mode: 0o644 })\n  } else {\n    writeFileSync(path, unit.content)\n  }\n  const temporary = `${receipt}.${process.pid}.tmp`\n  writeFileSync(\n    temporary,\n    JSON.stringify({ owner: PRODUCT_APP_ID, path, sha256: digest(unit.content) }),\n    { flag: 'wx', mode: 0o600 }\n  )\n  renameSync(temporary, receipt)\n}\n\nexport function removeOwnedServeServiceFile(home: string, unit: Unit, expected: string): void {\n  if (verifyServeServiceOwnership(home, unit) !== expected) {\n    throw new Error('Service ownership changed during removal')\n  }\n  unlinkSync(unit.unitPath)\n  unlinkSync(receiptPath(home, resolve(unit.unitPath)))\n}\n"
     },
     {
       "path": "src/renderer/src/web/pairing/WebConnect.tsx",
@@ -1374,7 +1374,7 @@
           "rejectedValue": "The {{productName}} app is not on any of your repositories yet.",
           "role": "E-connector",
           "callee": "t",
-          "removedUnityFallback": ""
+          "removedBorderFallback": ""
         },
         {
           "key": "bots.github.connect.requested",
@@ -1382,7 +1382,7 @@
           "rejectedValue": "An owner of the organization has been asked to approve the {{productName}} app.",
           "role": "E-connector",
           "callee": "t",
-          "removedUnityFallback": ""
+          "removedBorderFallback": ""
         }
       ]
     },
@@ -1506,7 +1506,7 @@
       "replacements": [
         {
           "before": "import { useEffect, useRef } from 'react'\n",
-          "after": "import { PRODUCT_NAME } from '../../../src/shared/unity/branding/product-identity'\nimport { useEffect, useRef } from 'react'\n",
+          "after": "import { PRODUCT_NAME } from '../../../src/shared/border/branding/product-identity'\nimport { useEffect, useRef } from 'react'\n",
           "count": 1,
           "kind": "adapter"
         },
@@ -1524,7 +1524,7 @@
       "replacements": [
         {
           "before": "import { useCallback, useMemo, useRef, useState } from 'react'\n",
-          "after": "import { PRODUCT_NAME } from '../../src/shared/unity/branding/product-identity'\nimport { useCallback, useMemo, useRef, useState } from 'react'\n",
+          "after": "import { PRODUCT_NAME } from '../../src/shared/border/branding/product-identity'\nimport { useCallback, useMemo, useRef, useState } from 'react'\n",
           "count": 1,
           "kind": "adapter"
         },
@@ -1542,15 +1542,15 @@
       "replacements": [
         {
           "before": "import Svg, { G, Path, Defs } from 'react-native-svg'\nimport { colors } from '../../theme/mobile-theme'\nimport { useMobileColorScheme } from '../../theme/use-mobile-color-scheme'\n\ntype Props = {\n  size?: number\n  color?: string\n}\n\nexport function OrcaLogo({ size = 24, color = colors.textPrimary }: Props) {\n  useMobileColorScheme()\n  const aspectRatio = 318.6 / 202.67\n  const width = size * aspectRatio\n  return (\n    <Svg width={width} height={size} viewBox=\"0 0 318.60232 202.66667\">\n      <Defs />\n      <G transform=\"translate(-6.6666669,-70.666669)\">\n        <Path\n          fill={color}\n          d=\"m 177.81311,248.33334 c 23.82304,-41.29793 40.54045,-66.84626 49.51207,-75.66667 6.81685,-6.70196 10.07373,-8.7374 20.07265,-12.54475 34.57822,-13.16655 61.04674,-26.78733 72.37222,-37.24295 9.62924,-8.88966 9.34286,-9.01142 -23.43671,-9.964 -35.71756,-1.03796 -43.72989,0.42119 -62.17546,11.323 -16.72118,9.88265 -34.20103,30.11225 -42.74704,49.47157 -2.57353,5.82985 -14.81294,44.3056 -27.96399,87.90747 -2.86036,9.48343 -3.02466,11.71633 -0.86213,11.71633 0.44382,0 7.29659,-11.25 15.22839,-25 z m -65.14644,-8.32267 C 120,239.3326 130.5,237.50979 136,235.95998 c 5.5,-1.5498 12.25,-3.13783 15,-3.52895 2.75,-0.39111 5,-0.95485 5,-1.25275 0,-0.29789 2.15135,-7.58487 4.78078,-16.19328 8.49209,-27.80201 12.21334,-40.41629 21.13747,-71.65166 4.81891,-16.86667 11.23502,-39.185 14.25802,-49.596301 5.12803,-17.66103 5.74763,-23.07037 2.64253,-23.07037 -1.84887,0 -4.07048,6.908293 -16.72243,52.000001 -21.78975,77.65896 -20.80806,74.74393 -26.84794,79.72251 -7.5925,6.25838 -25.03916,14.82524 -36.10856,17.73044 -17.0947,4.48656 -33.410599,3.86724 -53.116765,-2.01622 -18.569242,-5.54403 -23.142662,-5.80284 -33.639754,-1.9037 -5.875424,2.18242 -9.864152,5.04363 -16.716684,11.99127 -4.95,5.0187 -9.0000001,10.02884 -9.0000001,11.13364 0,1.75174 5.9276921,2.00299 46.3333351,1.96383 25.483334,-0.0247 52.333338,-0.59969 59.666668,-1.27777 z M 252.69513,104.63708 c 12.18267,-3.48651 15.77304,-7.895503 9.63821,-11.835773 -10.19296,-6.546726 -36.19849,-1.77301 -41.19436,7.561863 -1.2556,2.3461 -0.98698,3.2037 1.68353,5.375 2.69471,2.19098 4.59991,2.47691 12.53928,1.88189 5.14899,-0.3859 12.94899,-1.72824 17.33334,-2.98298 z\"\n        />\n      </G>\n    </Svg>\n  )\n}\n",
-          "after": "import Svg, { G, Path, Defs, Mask, Rect } from 'react-native-svg'\nimport { colors } from '../../theme/mobile-theme'\nimport { useMobileColorScheme } from '../../theme/use-mobile-color-scheme'\n\ntype Props = { size?: number; color?: string }\n\nexport function OrcaLogo({ size = 24, color = colors.textPrimary }: Props) {\n  useMobileColorScheme()\n  return (\n    <Svg width={size * (646 / 656)} height={size} viewBox=\"189 204 646 656\">\n      <Defs>\n        <Mask id=\"unity-seam\" maskUnits=\"userSpaceOnUse\" x={0} y={0} width={1024} height={1024}>\n          <Rect width={1024} height={1024} fill=\"white\" />\n          <Path d=\"M 577.5 650.45 C 507.5 676.45 394.36 704.19 360.36 822.19\" fill=\"none\" stroke=\"black\" strokeWidth={16} />\n        </Mask>\n      </Defs>\n      <G mask=\"url(#unity-seam)\"><Path d=\"M 189 210 Q 189 204 195 204 L 375 204 Q 381 204 381 210 L 381 537 A 131 131 0 0 0 643 537 L 643 210 Q 643 204 649 204 L 829 204 Q 835 204 835 210 L 835 537 A 323 323 0 0 1 189 537 Z\" fill={color} /></G>\n    </Svg>\n  )\n}\n",
+          "after": "import Svg, { G, Path, Defs, Mask, Rect } from 'react-native-svg'\nimport { colors } from '../../theme/mobile-theme'\nimport { useMobileColorScheme } from '../../theme/use-mobile-color-scheme'\n\ntype Props = { size?: number; color?: string }\n\nexport function OrcaLogo({ size = 24, color = colors.textPrimary }: Props) {\n  useMobileColorScheme()\n  return (\n    <Svg width={size * (646 / 656)} height={size} viewBox=\"189 204 646 656\">\n      <Defs>\n        <Mask id=\"border-seam\" maskUnits=\"userSpaceOnUse\" x={0} y={0} width={1024} height={1024}>\n          <Rect width={1024} height={1024} fill=\"white\" />\n          <Path d=\"M 577.5 650.45 C 507.5 676.45 394.36 704.19 360.36 822.19\" fill=\"none\" stroke=\"black\" strokeWidth={16} />\n        </Mask>\n      </Defs>\n      <G mask=\"url(#border-seam)\"><Path d=\"M 189 210 Q 189 204 195 204 L 375 204 Q 381 204 381 210 L 381 537 A 131 131 0 0 0 643 537 L 643 210 Q 643 204 649 204 L 829 204 Q 835 204 835 210 L 835 537 A 323 323 0 0 1 189 537 Z\" fill={color} /></G>\n    </Svg>\n  )\n}\n",
           "count": 1,
           "kind": "adapter"
         }
       ],
       "referenceAsset": {
-        "path": "resources/unity/icon-source/unity-mark-mono.svg",
+        "path": "resources/border/icon-source/border-mark-mono.svg",
         "sha256": "321df02530c0419a6687e70f12795927b19e58af25022cbe85aee51a5bd10797",
-        "reason": "React Native SVG geometry faithfully derived from existing canonical Unity mark; exported symbol retained for callers"
+        "reason": "React Native SVG geometry faithfully derived from existing canonical Border mark; exported symbol retained for callers"
       }
     },
     {

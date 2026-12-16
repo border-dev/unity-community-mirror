@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "about": "Generic Orca -> Unity mapping applied by sync.py merge to base, Unity and upstream trees (paths and text). Unity values come only from the identity file; this file names the upstream identity it replaces and the short exception list. See generic-rename.mjs.",
-  "identity": "src/shared/unity/branding/product-identity.json",
+  "about": "Generic Orca -> Border mapping applied by sync.py merge to base, Border and upstream trees (paths and text). Border values come only from the identity file; this file names the upstream identity it replaces and the short exception list. See generic-rename.mjs.",
+  "identity": "src/shared/border/branding/product-identity.json",
   "upstreamIdentity": {
     "name": "Orca",
     "appId": "com.stablyai.orca",
@@ -33,11 +33,11 @@
       "id": "license-attribution",
       "pattern": "(?:^|/)(?:LICEN[CS]E|NOTICE|COPYING|AUTHORS|COPYRIGHT)(?:[._-][A-Za-z0-9.]+)?$|^resources/licenses/",
       "paths": "directory",
-      "reason": "Legal files and third-party license texts at every depth are never rewritten: bytes and file name stay. Their directories follow the rename like their siblings', so a license stays with what it licenses (the bundled themes' LICENSE moves with stablyai.orca-* -> orbty-ai.unity-*); a directory kept whole by another exception keeps the whole path"
+      "reason": "Legal files and third-party license texts at every depth are never rewritten: bytes and file name stay. Their directories follow the rename like their siblings', so a license stays with what it licenses (the bundled themes' LICENSE moves with stablyai.orca-* -> border-dev.border-*); a directory kept whole by another exception keeps the whole path"
     },
     {
       "id": "sync-engine-provenance",
-      "pattern": "^scripts/unity/upstream-sync/",
+      "pattern": "^scripts/border/upstream-sync/",
       "reason": "The sync engine names the upstream vocabulary it translates (rules, pins, policies); renaming it would break the engine"
     },
     {
@@ -48,23 +48,23 @@
     {
       "id": "fork-process-records",
       "pattern": "^docs/plans/",
-      "reason": "Unity's own fork planning records, which describe the upstream by name"
+      "reason": "Border's own fork planning records, which describe the upstream by name"
     },
     {
       "id": "fork-governance-records",
-      "pattern": "^docs/unity/",
-      "reason": "Unity-authored governance of the fork (migration contract, release channel): every old-name token there names the real upstream (its repository, releases, commits) as the sync source or as forbidden to write to, so none is rewritten"
+      "pattern": "^docs/border/",
+      "reason": "Border-authored governance of the fork (migration contract, release channel): every old-name token there names the real upstream (its repository, releases, commits) as the sync source or as forbidden to write to, so none is rewritten"
     },
     {
       "id": "foreign-identity-guards",
-      "pattern": "^src/(?:main|shared)/unity/branding/",
-      "reason": "Unity's own guards that name the upstream company's real product to stay apart from it (its ~/.orca state, launchers, ORCA_* environment, service hosts). Their string, regex and comment contents are kept; their code and module imports follow the rename",
+      "pattern": "^src/(?:main|shared)/border/branding/",
+      "reason": "Border's own guards that name the upstream company's real product to stay apart from it (its ~/.orca state, launchers, ORCA_* environment, service hosts). Their string, regex and comment contents are kept; their code and module imports follow the rename",
       "mode": "literals"
     },
     {
       "id": "orca-app-migration",
-      "pattern": "^scripts/unity/migrate-from-orca/",
-      "reason": "Owner-kept tool that reads the real Orca app's data: its Orca side is the external app; its Unity side is updated with the rename"
+      "pattern": "^scripts/border/migrate-from-orca/",
+      "reason": "Owner-kept tool that reads the real Orca app's data: its Orca side is the external app; its Border side is updated with the rename"
     },
     {
       "id": "frozen-external-fixtures",
@@ -106,7 +106,7 @@
     {
       "id": "orca-cloud-infrastructure",
       "pattern": "(?:[a-z0-9-]+@)?onorca-cloud[A-Za-z0-9.-]*",
-      "reason": "Names of the upstream company's GCP/Firebase project, buckets and service accounts, which cannot be renamed; Unity code must not use them (push and data backends are off)"
+      "reason": "Names of the upstream company's GCP/Firebase project, buckets and service accounts, which cannot be renamed; Border code must not use them (push and data backends are off)"
     },
     {
       "id": "external-references",
@@ -185,7 +185,7 @@
     }
   },
   "internalNameCompounds": {
-    "about": "Internal process, scope and temporary names that another product's server would also create on the same host: the token before these suffixes takes the command name (orca-daemon- -> weunity-daemon-, .orca-daemon- -> .weunity-daemon-, orca_ptys_ -> weunity_ptys_). Only what the user sees keeps the visible name. Owner decision 2026-12-06 (item 561, D06): no compatibility with the earlier unity- names; an in-place upgrade stops the server and its terminal daemon first.",
+    "about": "Internal process, scope and temporary names that another product's server would also create on the same host: the token before these suffixes takes the command name (orca-daemon- -> border-daemon-, .orca-daemon- -> .border-daemon-, orca_ptys_ -> border_ptys_). Only what the user sees keeps the visible name. Owner decision 2026-12-06 (item 561, D06): no compatibility with the earlier border- names; an in-place upgrade stops the server and its terminal daemon first.",
     "suffixes": ["-daemon", "-jcode", "_ptys", "_pty"]
   },
   "reviewedCompounds": {
@@ -301,49 +301,49 @@
   "producedReviewed": {
     "about": "Every external name the mapping produces (URL host + path prefix) with its decision. Unlisted produced names refuse the sync; this product's service domain and reserved example/loopback hosts need no entry.",
     "prefixes": {
-      "github.com/orbty-ai/unity": "owned: this product's repository (private until the owner publishes it)",
-      "github.com/orbty-ai/unity-releases": "owned: this product's public releases repository (identity updateFeed)",
-      "api.github.com/repos/orbty-ai/unity-releases": "owned: this product's public releases repository (identity updateFeed)",
-      "api.github.com/repos/orbty-ai/unity": "owned: this product's repository (private until the owner publishes it)",
-      "raw.githubusercontent.com/orbty-ai/unity": "owned: this product's repository (private until the owner publishes it)",
-      "badgen.net/github/license/orbty-ai/unity": "owned: this product's repository (private until the owner publishes it)",
-      "badgen.net/github/stars/orbty-ai/unity": "owned: this product's repository (private until the owner publishes it)",
-      "img.shields.io/github/stars/orbty-ai/unity": "owned: this product's repository (private until the owner publishes it)",
-      "github.com/orbty-ai.png": "owned: this product's repository (private until the owner publishes it)",
+      "github.com/border-dev/border": "owned: this product's repository (private until the owner publishes it)",
+      "github.com/border-dev/border-releases": "owned: this product's public releases repository (identity updateFeed)",
+      "api.github.com/repos/border-dev/border-releases": "owned: this product's public releases repository (identity updateFeed)",
+      "api.github.com/repos/border-dev/border": "owned: this product's repository (private until the owner publishes it)",
+      "raw.githubusercontent.com/border-dev/border": "owned: this product's repository (private until the owner publishes it)",
+      "badgen.net/github/license/border-dev/border": "owned: this product's repository (private until the owner publishes it)",
+      "badgen.net/github/stars/border-dev/border": "owned: this product's repository (private until the owner publishes it)",
+      "img.shields.io/github/stars/border-dev/border": "owned: this product's repository (private until the owner publishes it)",
+      "github.com/border-dev.png": "owned: this product's repository (private until the owner publishes it)",
       "contrib.rocks/image": "owned: this product's repository (private until the owner publishes it)",
-      "github.com/orbty-ai/unity-plugins": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
-      "github.com/orbty-ai/unity-community-plugins": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
-      "github.com/orbty-ai/unity-community-mirror": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
-      "github.com/orbty-ai/unity-multipass-recipes": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
-      "github.com/orbty-ai/unity-cloud": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/orbty-ai/unity-excalidraw": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/orbty-ai/unity-secrets": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/orbty-ai/unity-marketing-website": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/border-dev/border-plugins": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
+      "github.com/border-dev/border-community-plugins": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
+      "github.com/border-dev/border-community-mirror": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
+      "github.com/border-dev/border-multipass-recipes": "to create or disabled: an upstream company repository the product would fetch; it does not exist for this product yet, so the feature must fail closed until the owner creates it",
+      "github.com/border-dev/border-cloud": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/border-dev/border-excalidraw": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/border-dev/border-secrets": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/border-dev/border-marketing-website": "fixture: sample data in tests, fixtures or docs; never fetched",
       "github.com/acme/": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/fork/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/me/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/someone/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/mallory/unity-catalog": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/unity-bench/": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "weunity.atlassian.net/": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/fork/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/me/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/someone/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/mallory/border-catalog": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/border-bench/": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "border.atlassian.net/": "fixture: sample data in tests, fixtures or docs; never fetched",
       "linear.app/oauth/authorize": "fixture: sample data in tests, fixtures or docs; never fetched",
       "itunes.apple.com/lookup": "owned: App Store lookup of this product's own bundle id (no listing yet, answers empty)",
-      "github.com/orbty-ai/homebrew-unity": "to create or disabled: this product's Homebrew tap, not created yet",
-      "github.com/orbty-ai/unity-daily": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
-      "github.com/orbty-ai/unity-hourly": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
-      "github.com/orbty-ai/unity-adhoc": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
-      "github.com/orbty-ai/unity-": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
-      "linear.app/weunity/": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "desk/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/orbty-ai/unity-next": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
-      "github.com/orbty-ai/unity-old": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
-      "github.com/orbty-ai/unity-new": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
+      "github.com/border-dev/homebrew-border": "to create or disabled: this product's Homebrew tap, not created yet",
+      "github.com/border-dev/border-daily": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
+      "github.com/border-dev/border-hourly": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
+      "github.com/border-dev/border-adhoc": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
+      "github.com/border-dev/border-": "to create or disabled: this product's dev-channel release repository; not created, and the dev-channel updater is off (identity updateFeed has no channelRepos)",
+      "linear.app/border/": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "desk/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/border-dev/border-next": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
+      "github.com/border-dev/border-old": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
+      "github.com/border-dev/border-new": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
       "kagi.com/search": "external: a third-party search page in a test fixture; only its query word follows the rename",
-      "github.com/orbty-ai/unity-fork": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
-      "github.com/alice/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/fork-owner/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "github.com/someone-else/weunity": "fixture: sample data in tests, fixtures or docs; never fetched",
-      "gitlab.com/someone/weunity": "fixture: sample data in tests, fixtures or docs; never fetched"
+      "github.com/border-dev/border-fork": "test fixture: an upstream test names variants of its own repository (remote-url-probe)",
+      "github.com/alice/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/fork-owner/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "github.com/someone-else/border": "fixture: sample data in tests, fixtures or docs; never fetched",
+      "gitlab.com/someone/border": "fixture: sample data in tests, fixtures or docs; never fetched"
     }
   },
   "contextualOverrides": {
@@ -353,12 +353,12 @@
         "id": "cross-version-v2-baseline-pre-rename",
         "path": "tests/e2e/cross-version-wire/pairing/cross-version-paired-e2ee-handshake-core.unit.test.ts",
         "decision": "Zero compatibility with the upstream product (owner, via coordinator 2026-11-30): the direct-v2 case against the released (pre-rename, upstream) host asserts a clean typed refusal (close 4001, no reply, no transcript, nothing signed, no retry) instead of acceptance.",
-        "todo": "release-channel: when orbty-ai/unity-releases has its first v* tag, the cross-version baseline moves to this product's own previous release and the case returns to the accepted round trip."
+        "todo": "release-channel: when border-dev/border-releases has its first v* tag, the cross-version baseline moves to this product's own previous release and the case returns to the accepted round trip."
       }
     ]
   },
   "productNameContext": {
-    "about": "Translatable text names the product through the i18n placeholder, so the name follows the build (the dev build has its own name) and a string upstream adds later is covered without a rule: every value of a translation catalog, and in source the fallback literal after an i18n key literal. Both runtimes supply productName as a default interpolation variable (src/shared/i18n/orca-i18n-instance.ts, mobile/src/i18n/mobile-i18n.ts). The reviewed app values keep the upstream company's name; the named services (Unity Cloud, Unity Relay: owner decision, Unity-branded services) and the command spelling stay literal.",
+    "about": "Translatable text names the product through the i18n placeholder, so the name follows the build (the dev build has its own name) and a string upstream adds later is covered without a rule: every value of a translation catalog, and in source the fallback literal after an i18n key literal. Both runtimes supply productName as a default interpolation variable (src/shared/i18n/orca-i18n-instance.ts, mobile/src/i18n/mobile-i18n.ts). The reviewed app values keep the upstream company's name; the named services (Border Cloud, Border Relay: owner decision, Border-branded services) and the command spelling stay literal.",
     "placeholder": "{{productName}}",
     "serviceNames": ["Cloud", "Relay"],
     "sourceExtensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs"]
@@ -386,14 +386,14 @@
       "from": "ORCA-PENDING",
       "to": "UNTY-PENDING",
       "fixedWidth": true,
-      "reason": "Fixed-width JPEG APP9 signature of Image Markup's unsaved stand-in note (ORCA-PENDING\\0, 13 bytes); same UNTY stem and length as UNTY-MARKUP, so the signature keeps its width. The generic rule gave UNITY-PENDING (14 bytes). Issue orbty-ai/unity#65, 2026-12-05; no legacy compatibility."
+      "reason": "Fixed-width JPEG APP9 signature of Image Markup's unsaved stand-in note (ORCA-PENDING\\0, 13 bytes); same UNTY stem and length as UNTY-MARKUP, so the signature keeps its width. The generic rule gave BORDER-PENDING (14 bytes). Issue border-dev/border#65, 2026-12-05; no legacy compatibility."
     },
     {
       "from": "orca-plugin",
-      "to": "weunity-plugin",
+      "to": "border-plugin",
       "standalone": true,
       "fixedWidth": false,
-      "reason": "GitHub opt-in topic: unity-plugin collides with Unity Technologies game-engine plugins. Owner decision 2026-12-05. Match standalone topic only, never manifest filenames or protocol prefixes."
+      "reason": "GitHub opt-in topic: border-plugin collides with Border Technologies game-engine plugins. Owner decision 2026-12-05. Match standalone topic only, never manifest filenames or protocol prefixes."
     }
   ]
 }

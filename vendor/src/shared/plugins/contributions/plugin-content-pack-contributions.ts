@@ -50,7 +50,7 @@ export const pluginLanguagePackContributionSchema = lazyZodSchema(() =>
     .object({
       locale: pluginLocaleIdSchema.meta(
         pluginFieldDoc(
-          'BCP 47 locale the pack translates Unity into. Each locale appears once, ignoring case.',
+          'BCP 47 locale the pack translates Border into. Each locale appears once, ignoring case.',
           PLUGIN_SCHEMA_SINCE_V1,
           ['pt-BR']
         )
@@ -90,7 +90,7 @@ export const pluginKeybindingContributionSchema = lazyZodSchema(() =>
         .max(128)
         .meta(
           pluginFieldDoc(
-            'Key chord Unity recognizes, such as `Mod+Shift+K`. `Mod` is Cmd on macOS and Ctrl elsewhere. Each chord may be bound once on every platform.',
+            'Key chord Border recognizes, such as `Mod+Shift+K`. `Mod` is Cmd on macOS and Ctrl elsewhere. Each chord may be bound once on every platform.',
             PLUGIN_SCHEMA_SINCE_V1,
             ['Mod+Shift+K']
           )
@@ -101,7 +101,7 @@ export const pluginKeybindingContributionSchema = lazyZodSchema(() =>
             ctx.addIssue({ code: 'custom', message: normalized.error })
             return z.NEVER
           }
-          // Older Unity builds reject a literal `+` key (`Mod++`), so require the portable `Plus` spelling.
+          // Older Border builds reject a literal `+` key (`Mod++`), so require the portable `Plus` spelling.
           if (normalized.value.endsWith('+Plus') && !/\bplus\b/i.test(value)) {
             ctx.addIssue({ code: 'custom', message: 'write the + key as Plus, like Mod+Plus' })
             return z.NEVER

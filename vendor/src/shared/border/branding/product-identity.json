@@ -1,0 +1,79 @@
+{
+  "name": "Border",
+  "nativeHelpers": {
+    "computer-use-macos": "border-computer-use-macos",
+    "notification-status": "border-notification-status",
+    "keyboard-layout": "border-keyboard-layout",
+    "process-footprint": "border-process-footprint",
+    "socket-owner": "border-socket-owner",
+    "wayland-clipboard": "border-wayland-clipboard"
+  },
+  "nativeAddons": {
+    "menu_dead_key": "border_menu_dead_key",
+    "shipit_scheduling": "border_shipit_scheduling",
+    "windows_registry": "border_windows_registry"
+  },
+  "appId": "com.forge.border",
+  "command": "border",
+  "executableName": "border",
+  "publisher": "Orbty",
+  "devCommand": "border-dev",
+  "ideCommand": "border-ide",
+  "commandAlias": "",
+  "stateDirectory": ".border",
+  "remoteInstallDirectory": ".border-remote",
+  "relaySocketDirPrefix": "/tmp/.border-relay-",
+  "updateFeed": null,
+  "macTeamId": "9N833MQ38K",
+  "publicLinks": {
+    "website": null,
+    "source": "https://github.com/border-dev/border",
+    "social": null
+  },
+  "userDataDirectory": "border",
+  "devProfileDirectory": "border-dev",
+  "devWorktreeProfilesDirectory": "border-dev-wt",
+  "envPrefix": "BORDER_",
+  "urlScheme": "border",
+  "devDisplayName": "Border Dev",
+  "devDockTitlePrefix": "Border",
+  "computerUseAppName": "Border Computer Use",
+  "terminalHostAppName": "Border Agents",
+  "runtimeMetadataFile": "border-runtime.json",
+  "serveServiceName": "border-serve",
+  "serverDaemonName": "borderd",
+  "providerExecName": "border-provider-exec",
+  "serviceDomain": "border.dev",
+  "serviceBackends": {
+    "site": false,
+    "whatsNew": false,
+    "feedback": false,
+    "pluginStats": false,
+    "cloudSignIn": false,
+    "relay": false,
+    "push": false,
+    "connectors": false,
+    "share": false,
+    "telemetry": false
+  },
+  "agentModelRequirementsUrl": null,
+  "mobile": {
+    "appId": "com.forge.border.mobile",
+    "androidPackage": "com.forge.border.mobile",
+    "appStoreId": null,
+    "androidApkPublished": false,
+    "onGooglePlay": false,
+    "pushProject": null
+  },
+  "bundleIds": {
+    "helper": "forge.border.helper",
+    "dev": "forge.border.dev",
+    "devHelper": "forge.border.dev.helper",
+    "local": "forge.border.local",
+    "localHelper": "forge.border.local.helper",
+    "computerUse": "forge.border.computer-use",
+    "terminalHost": "forge.border.terminal-host",
+    "terminalJobLabelPrefix": "com.forge.border.terminal",
+    "serveLaunchdLabelPrefix": "com.forge.border.serve"
+  }
+}

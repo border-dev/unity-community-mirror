@@ -4,13 +4,13 @@ import { validRange } from 'semver'
 import { pluginMarketplaceGitSourceSchema } from '../plugins/catalog/plugin-marketplace'
 import { isQualifiedPluginKey } from '../plugins/manifest/plugin-manifest'
 import { isValidAppVersion } from '../app-lifecycle/identity/app-version'
-import type { UnityCloudCapabilities } from './unity-cloud-capabilities'
-import type { UnityProfileAuthStatus } from './unity-profiles'
+import type { BorderCloudCapabilities } from './border-cloud-capabilities'
+import type { BorderProfileAuthStatus } from './border-profiles'
 
-export const UNITY_CLOUD_TEAM_SETTINGS = 'team_settings'
-export const UNITY_CLOUD_DESKTOP_REPORTING = 'desktop.deviceReporting'
+export const BORDER_CLOUD_TEAM_SETTINGS = 'team_settings'
+export const BORDER_CLOUD_DESKTOP_REPORTING = 'desktop.deviceReporting'
 
-export const UNITY_CLOUD_TEAM_POLICY_FLAGS = {
+export const BORDER_CLOUD_TEAM_POLICY_FLAGS = {
   mobileRelay: 'relay.use',
   bots: 'desktop.bots',
   computerUse: 'desktop.computerUse',
@@ -22,38 +22,38 @@ export const UNITY_CLOUD_TEAM_POLICY_FLAGS = {
   allowMemberSources: 'plugins.memberSources'
 } as const
 
-export type UnityCloudTeamFeatureFlag =
-  (typeof UNITY_CLOUD_TEAM_POLICY_FLAGS)[keyof typeof UNITY_CLOUD_TEAM_POLICY_FLAGS]
+export type BorderCloudTeamFeatureFlag =
+  (typeof BORDER_CLOUD_TEAM_POLICY_FLAGS)[keyof typeof BORDER_CLOUD_TEAM_POLICY_FLAGS]
 
 export function getGoverningTeamCapabilities(
-  capabilities: UnityCloudCapabilities | undefined
-): UnityCloudCapabilities | undefined {
-  return capabilities?.flags[UNITY_CLOUD_TEAM_SETTINGS] === true &&
+  capabilities: BorderCloudCapabilities | undefined
+): BorderCloudCapabilities | undefined {
+  return capabilities?.flags[BORDER_CLOUD_TEAM_SETTINGS] === true &&
     capabilities.teamPolicy?.orgIds?.length
     ? capabilities
     : undefined
 }
 
 export function getDesktopReportingOrgIds(
-  capabilities: UnityCloudCapabilities | undefined
+  capabilities: BorderCloudCapabilities | undefined
 ): string[] {
-  if (capabilities?.flags[UNITY_CLOUD_DESKTOP_REPORTING] !== true) {
+  if (capabilities?.flags[BORDER_CLOUD_DESKTOP_REPORTING] !== true) {
     return []
   }
   const policy = getGoverningTeamCapabilities(capabilities)?.teamPolicy
   return policy?.reportingOrgIds?.filter((id) => policy.orgIds.includes(id)) ?? []
 }
 
-export function isUnityCloudTeamFeatureBlocked(
-  auth: UnityProfileAuthStatus | null,
-  flag: UnityCloudTeamFeatureFlag
+export function isBorderCloudTeamFeatureBlocked(
+  auth: BorderProfileAuthStatus | null,
+  flag: BorderCloudTeamFeatureFlag
 ): boolean {
-  return getUnityCloudTeamCapabilities(auth)?.flags[flag] === false
+  return getBorderCloudTeamCapabilities(auth)?.flags[flag] === false
 }
 
-export function getUnityCloudTeamCapabilities(
-  auth: UnityProfileAuthStatus | null
-): UnityCloudCapabilities | undefined {
+export function getBorderCloudTeamCapabilities(
+  auth: BorderProfileAuthStatus | null
+): BorderCloudCapabilities | undefined {
   return auth?.state === 'connected' && auth.cloud
     ? getGoverningTeamCapabilities(auth.capabilities)
     : undefined
@@ -71,7 +71,7 @@ const requiredPluginRuleSchema = lazyZodSchema(() =>
 )
 export type RequiredPluginRule = z.infer<typeof requiredPluginRuleSchema>
 
-export const unityCloudTeamPolicySchema = lazyZodSchema(() =>
+export const borderCloudTeamPolicySchema = lazyZodSchema(() =>
   z.object({
     orgIds: z.array(z.string().min(1)).min(1),
     reportingOrgIds: z.array(z.string().min(1)).optional(),
@@ -94,4 +94,4 @@ export const unityCloudTeamPolicySchema = lazyZodSchema(() =>
   })
 )
 
-export type UnityCloudTeamPolicy = z.infer<typeof unityCloudTeamPolicySchema>
+export type BorderCloudTeamPolicy = z.infer<typeof borderCloudTeamPolicySchema>

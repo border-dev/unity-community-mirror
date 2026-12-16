@@ -54,25 +54,25 @@ export const pluginCatalogReleaseSchema = z
     commit: z
       .string()
       .regex(/^[0-9a-f]{40}$/, 'must be a full lowercase SHA-1 commit')
-      .meta(pluginFieldDoc('Full SHA-1 commit Unity checks out for this release.', NEXT)),
+      .meta(pluginFieldDoc('Full SHA-1 commit Border checks out for this release.', NEXT)),
     contentHash: z
       .string()
       .regex(/^[0-9a-f]{64}$/, 'must be a lowercase SHA-256 hex digest')
       .meta(
         pluginFieldDoc(
-          "SHA-256 of the plugin's installed files, as Unity computes it at install.",
+          "SHA-256 of the plugin's installed files, as Border computes it at install.",
           NEXT
         )
       ),
     execution: pluginExecutionProfileSchema.meta(
       pluginFieldDoc("The manifest's `execution` profile.", NEXT, ['data'])
     ),
-    minimumUnity: z
+    minimumBorder: z
       .string()
       .regex(/^\d+\.\d+\.\d+$/, 'must be an x.y.z version')
       .meta(
         pluginFieldDoc(
-          "The manifest's `engines.weunity` without `>=`. Older Unity lists the plugin but will not install it.",
+          "The manifest's `engines.border` without `>=`. Older Border lists the plugin but will not install it.",
           NEXT,
           [NEXT]
         )
@@ -85,7 +85,7 @@ export const pluginCatalogReleaseSchema = z
       .optional()
       .meta({
         ...pluginFieldDoc(
-          'Optional; Unity derives it from `contributes` and `execution`. When present, every kind of contribution the release carries, matching its manifest exactly. `instructions` needs the `declarative` profile or higher, `panel` and `editor` need `sandboxed-ui`, and `worker` needs `trusted-worker`.',
+          'Optional; Border derives it from `contributes` and `execution`. When present, every kind of contribution the release carries, matching its manifest exactly. `instructions` needs the `declarative` profile or higher, `panel` and `editor` need `sandboxed-ui`, and `worker` needs `trusted-worker`.',
           NEXT,
           [['syntax']]
         ),
@@ -95,7 +95,7 @@ export const pluginCatalogReleaseSchema = z
       .optional()
       .meta(
         pluginFieldDoc(
-          "The manifest's `name`, so Unity can suggest the plugin before downloading it.",
+          "The manifest's `name`, so Border can suggest the plugin before downloading it.",
           NEXT,
           ['Gleam']
         )
@@ -142,7 +142,7 @@ export const pluginCatalogReleaseSchema = z
       .catch(undefined)
       .meta(
         pluginFieldDoc(
-          'What the release adds, as the listing shows it. Generate it with the catalog tooling; Unity refuses an install whose manifest says otherwise.',
+          'What the release adds, as the listing shows it. Generate it with the catalog tooling; Border refuses an install whose manifest says otherwise.',
           NEXT
         )
       ),
@@ -153,7 +153,7 @@ export const pluginCatalogReleaseSchema = z
       .catch(undefined)
       .meta(
         pluginFieldDoc(
-          'Every capability the release asks for. Unity refuses an install whose manifest asks for different ones.',
+          'Every capability the release asks for. Border refuses an install whose manifest asks for different ones.',
           NEXT,
           [['notifications:show']]
         )
@@ -167,7 +167,7 @@ export const pluginCatalogReleaseSchema = z
       .optional()
       .meta(
         pluginFieldDoc(
-          'Extensions, without the dot, that this release opens. Unity suggests the plugin when such a file has no viewer.',
+          'Extensions, without the dot, that this release opens. Border suggests the plugin when such a file has no viewer.',
           NEXT,
           [['gleam']]
         )
@@ -181,7 +181,7 @@ export const pluginCatalogReleaseSchema = z
       .optional()
       .meta(
         pluginFieldDoc(
-          'The `fileTypes` this release opens in a custom editor. Unity suggests the plugin for such a file even when it already opens it as text.',
+          'The `fileTypes` this release opens in a custom editor. Border suggests the plugin for such a file even when it already opens it as text.',
           NEXT,
           [['excalidraw']]
         )
@@ -201,7 +201,7 @@ export const pluginCatalogReleaseSchema = z
   })
   .meta({
     id: 'CatalogRelease',
-    description: 'The exact release the catalog vouches for. Unity refuses bytes that differ.'
+    description: 'The exact release the catalog vouches for. Border refuses bytes that differ.'
   })
 
 export type PluginCatalogRelease = z.infer<typeof pluginCatalogReleaseSchema>
@@ -223,7 +223,7 @@ export function pluginCatalogReleaseEntry(
     commit: pinned.commit,
     contentHash: pinned.contentHash,
     execution: manifest.execution,
-    minimumUnity: manifest.engines.weunity.replace(/^>=/, ''),
+    minimumBorder: manifest.engines.border.replace(/^>=/, ''),
     name: manifest.name,
     contributes: pluginContributionSummary(manifest),
     ...(capabilities.length > 0 ? { capabilities } : {}),
@@ -255,8 +255,8 @@ export function pluginCatalogReleaseError(input: {
   if (manifest.execution !== release.execution) {
     return 'execution profile does not match the catalog release'
   }
-  if (manifest.engines.weunity !== `>=${release.minimumUnity}`) {
-    return 'Unity compatibility does not match the catalog release'
+  if (manifest.engines.border !== `>=${release.minimumBorder}`) {
+    return 'Border compatibility does not match the catalog release'
   }
   if (
     release.types &&

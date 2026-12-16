@@ -1,4 +1,4 @@
-import { UNITY_CLOUD_TEAM_POLICY_FLAGS as flags } from '../../../shared/unity-profiles/unity-cloud-team-policy'
+import { BORDER_CLOUD_TEAM_POLICY_FLAGS as flags } from '../../../shared/border-profiles/border-cloud-team-policy'
 import { allowsTeamCatalogSource } from '../catalog/plugin-marketplace-team-policy'
 import type {
   PluginBlockNotice,
@@ -8,7 +8,7 @@ import type {
   PluginInstallSource,
   PluginLockEntry
 } from '../../../shared/plugins/installation/plugin-install-lockfile'
-import { getActiveTeamCapabilities } from '../../unity-profiles/cloud-auth/active-team-capabilities'
+import { getActiveTeamCapabilities } from '../../border-profiles/cloud-auth/active-team-capabilities'
 import { requiredPluginInstallError } from './required-plugin-release-policy'
 
 export function teamAllowsMemberPluginSource(): boolean {

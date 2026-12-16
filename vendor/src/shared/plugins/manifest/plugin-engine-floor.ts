@@ -1,7 +1,7 @@
 import { z, type RefinementCtx } from 'zod'
 import { formatPluginSchemaPath } from './plugin-schema-issues'
 import { PLUGIN_ENUM_SINCE_KEY } from './plugin-engine-floor-keys'
-import { unityEngineRangeSchema, satisfiesUnityEngineRange } from './plugin-manifest-engine-range'
+import { borderEngineRangeSchema, satisfiesBorderEngineRange } from './plugin-manifest-engine-range'
 import { isPluginJsonObject } from './plugin-json-object'
 
 type Floor = { version: string; path: readonly PropertyKey[] }
@@ -14,7 +14,7 @@ function newer(
   if (typeof version !== 'string') {
     return current
   }
-  return current === null || !satisfiesUnityEngineRange(current.version, `>=${version}`)
+  return current === null || !satisfiesBorderEngineRange(current.version, `>=${version}`)
     ? { version, path }
     : current
 }
@@ -26,7 +26,7 @@ function sinceOf(
   floor: Floor | null
 ) {
   const meta = z.globalRegistry.get(schema)
-  let next = newer(floor, meta?.['x-unity-since'], path)
+  let next = newer(floor, meta?.['x-border-since'], path)
   const enumSince = meta?.[PLUGIN_ENUM_SINCE_KEY]
   if (typeof value === 'string' && isPluginJsonObject(enumSince)) {
     next = newer(next, enumSince[value], path)
@@ -79,7 +79,7 @@ function walk(
   return current
 }
 
-/** The release a manifest must at least declare in engines.weunity, and the field that needs it. */
+/** The release a manifest must at least declare in engines.border, and the field that needs it. */
 export function pluginEngineFloor(
   schema: z.core.$ZodType,
   manifest: unknown
@@ -89,24 +89,24 @@ export function pluginEngineFloor(
   return floor ? { version: floor.version, field: formatPluginSchemaPath(floor.path) } : null
 }
 
-/** Why enforced: an older Unity reports "requires Unity >=X" only when engines.weunity covers every
+/** Why enforced: an older Border reports "requires Border >=X" only when engines.border covers every
  *  field the plugin uses, so authors may not under-declare it. */
 export function validatePluginEngineFloor(
   schema: z.core.$ZodType,
-  manifest: { engines: { weunity: string } },
+  manifest: { engines: { border: string } },
   ctx: RefinementCtx
 ): void {
   // Why: an unreadable range already has its own issue; a floor message on top is noise.
-  if (!unityEngineRangeSchema.safeParse(manifest.engines.weunity).success) {
+  if (!borderEngineRangeSchema.safeParse(manifest.engines.border).success) {
     return
   }
   const floor = pluginEngineFloor(schema, manifest)
-  const declared = manifest.engines.weunity.slice(2)
-  if (floor && !satisfiesUnityEngineRange(declared, `>=${floor.version}`)) {
+  const declared = manifest.engines.border.slice(2)
+  if (floor && !satisfiesBorderEngineRange(declared, `>=${floor.version}`)) {
     ctx.addIssue({
       code: 'custom',
-      path: ['engines', 'weunity'],
-      message: `must be at least >=${floor.version}, because ${floor.field} needs Unity ${floor.version}`
+      path: ['engines', 'border'],
+      message: `must be at least >=${floor.version}, because ${floor.field} needs Border ${floor.version}`
     })
   }
 }
